@@ -1,0 +1,31 @@
+{
+  "prereg": {
+    "file": "W6b_negbin.md",
+    "sha256": "200fb93dbdb466e61a439fed5ef25513c5c7f2135b47ac57fbe605ac95a61b72",
+    "frozen_utc": "2026-11-24T12:48:42+00:00",
+    "checked_utc": "2026-11-24T12:48:43+00:00"
+  },
+  "note": "final attempt per fit; 'r alone' not computable (other decision quantities folded, no draws saved)",
+  "fits": 180,
+  "excluded": 13,
+  "excluded_r_failing": 6,
+  "excluded_r_passing": 7,
+  "excluded_by_stream": {
+    "Y3": 13
+  },
+  "excluded_r_failing_by_stream": {
+    "Y3": 6
+  },
+  "reruns_x4": 31,
+  "reruns_x4_r_failing": 6,
+  "converged_r_failing": 0,
+  "excluded_max_rhat_range": [
+    1.005,
+    1.196
+  ],
+  "excluded_min_ess_range": [
+    10.6,
+    399.8
+  ],
+  "excluded_with_rhat_above_1_05": 1
+}

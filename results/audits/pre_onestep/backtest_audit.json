@@ -1,0 +1,258 @@
+{
+  "origins": [
+    "2018-01",
+    "2023-06"
+  ],
+  "n_origins": 66,
+  "B": 500,
+  "W": 60,
+  "D": 36,
+  "max_lag_cohorts": 24,
+  "phi_fit_origins": "<= 2020-12",
+  "coverage_origins": ">= 2021-01",
+  "variants": {
+    "multinomial": {
+      "phi_hat": {
+        "Y0": 6.330181417496425,
+        "Y1": 15.198404967304757,
+        "Y2": 9.36142497788812,
+        "Y3": 3.674026331696636,
+        "all": 6.584827053383277,
+        "severe": 11.551518942634083
+      },
+      "diagnostics": {
+        "Y0": {
+          "n": 900,
+          "sum_U2": 1028332562.1314713,
+          "sum_resid_var_net_of_bootstrap": 162449145.49987337,
+          "mean_bootstrap_var": 20.760178830047394,
+          "mean_sq_resid": 181319.36737182603
+        },
+        "Y1": {
+          "n": 900,
+          "sum_U2": 1117826.1761815762,
+          "sum_resid_var_net_of_bootstrap": 73548.91375682355,
+          "mean_bootstrap_var": 0.5300526716869932,
+          "mean_sq_resid": 106.89064675550632
+        },
+        "Y2": {
+          "n": 900,
+          "sum_U2": 850517.6740530918,
+          "sum_resid_var_net_of_bootstrap": 90853.4412295171,
+          "mean_bootstrap_var": 0.5098544823328697,
+          "mean_sq_resid": 124.03950921742667
+        },
+        "Y3": {
+          "n": 862,
+          "sum_U2": 4979.645236957636,
+          "sum_resid_var_net_of_bootstrap": 1355.3646020435776,
+          "mean_bootstrap_var": 0.09079366165957373,
+          "mean_sq_resid": 3.421541463461987
+        },
+        "all": {
+          "n": 900,
+          "sum_U2": 1156205235.4789248,
+          "sum_resid_var_net_of_bootstrap": 175586272.2142213,
+          "mean_bootstrap_var": 21.438595581972265,
+          "mean_sq_resid": 195963.96070444983
+        },
+        "severe": {
+          "n": 900,
+          "sum_U2": 4137646.537451083,
+          "sum_resid_var_net_of_bootstrap": 358190.6897265217,
+          "mean_bootstrap_var": 1.082598176201301,
+          "mean_sq_resid": 448.0867788308166
+        }
+      },
+      "pooled_coverage_by_stream": {
+        "Y0": {
+          "cov50": 0.6533333333333333,
+          "cov90": 0.9866666666666667,
+          "n": 150
+        },
+        "Y1": {
+          "cov50": 0.6333333333333333,
+          "cov90": 0.92,
+          "n": 150
+        },
+        "Y2": {
+          "cov50": 0.7066666666666667,
+          "cov90": 0.9733333333333334,
+          "n": 150
+        },
+        "Y3": {
+          "cov50": 0.7,
+          "cov90": 0.9133333333333333,
+          "n": 150
+        },
+        "all": {
+          "cov50": 0.6066666666666667,
+          "cov90": 0.9866666666666667,
+          "n": 150
+        },
+        "severe": {
+          "cov50": 0.6933333333333334,
+          "cov90": 0.98,
+          "n": 150
+        },
+        "__overall__": {
+          "cov50": 0.6655555555555556,
+          "cov90": 0.96,
+          "n": 900
+        }
+      },
+      "coverage_ok": false,
+      "bias_ok": true,
+      "per_cell_cov90_min": 0.8275862068965517,
+      "per_cell_cov90_max": 1.0,
+      "per_cell_cov90_mean": 0.9591735084838533,
+      "mean_abs_pooled_cov90_error": 0.06
+    },
+    "cohort": {
+      "phi_hat": {
+        "Y0": 6.417872094126426,
+        "Y1": 15.319454013325249,
+        "Y2": 9.419606163358836,
+        "Y3": 3.6908592402722027,
+        "all": 6.670305517222988,
+        "severe": 11.625503229063906
+      },
+      "diagnostics": {
+        "Y0": {
+          "n": 900,
+          "sum_U2": 1028332562.1314713,
+          "sum_resid_var_net_of_bootstrap": 160229519.5431818,
+          "mean_bootstrap_var": 2487.0112418206686,
+          "mean_sq_resid": 181319.36737182603
+        },
+        "Y1": {
+          "n": 900,
+          "sum_U2": 1117826.1761815762,
+          "sum_resid_var_net_of_bootstrap": 72967.7555877163,
+          "mean_bootstrap_var": 1.1757839706950333,
+          "mean_sq_resid": 106.89064675550632
+        },
+        "Y2": {
+          "n": 900,
+          "sum_U2": 850517.6740530918,
+          "sum_resid_var_net_of_bootstrap": 90292.27542033614,
+          "mean_bootstrap_var": 1.1333720480895006,
+          "mean_sq_resid": 124.03950921742667
+        },
+        "Y3": {
+          "n": 862,
+          "sum_U2": 4979.645236957636,
+          "sum_resid_var_net_of_bootstrap": 1349.1831881918058,
+          "mean_bootstrap_var": 0.09796467540872913,
+          "mean_sq_resid": 3.421541463461987
+        },
+        "all": {
+          "n": 900,
+          "sum_U2": 1156205235.4789248,
+          "sum_resid_var_net_of_bootstrap": 173336173.65704733,
+          "mean_bootstrap_var": 2521.5481035530424,
+          "mean_sq_resid": 195963.96070444983
+        },
+        "severe": {
+          "n": 900,
+          "sum_U2": 4137646.537451083,
+          "sum_resid_var_net_of_bootstrap": 355911.1769980773,
+          "mean_bootstrap_var": 3.6153900966949926,
+          "mean_sq_resid": 448.0867788308166
+        }
+      },
+      "pooled_coverage_by_stream": {
+        "Y0": {
+          "cov50": 0.6533333333333333,
+          "cov90": 0.98,
+          "n": 150
+        },
+        "Y1": {
+          "cov50": 0.6066666666666667,
+          "cov90": 0.92,
+          "n": 150
+        },
+        "Y2": {
+          "cov50": 0.7133333333333334,
+          "cov90": 0.9866666666666667,
+          "n": 150
+        },
+        "Y3": {
+          "cov50": 0.7,
+          "cov90": 0.9066666666666666,
+          "n": 150
+        },
+        "all": {
+          "cov50": 0.6333333333333333,
+          "cov90": 0.98,
+          "n": 150
+        },
+        "severe": {
+          "cov50": 0.7066666666666667,
+          "cov90": 0.98,
+          "n": 150
+        },
+        "__overall__": {
+          "cov50": 0.6688888888888889,
+          "cov90": 0.9588888888888889,
+          "n": 900
+        }
+      },
+      "coverage_ok": false,
+      "bias_ok": true,
+      "per_cell_cov90_min": 0.7931034482758621,
+      "per_cell_cov90_max": 1.0,
+      "per_cell_cov90_mean": 0.9580240831964969,
+      "mean_abs_pooled_cov90_error": 0.05888888888888886
+    }
+  },
+  "primary_bootstrap": "multinomial",
+  "bootstrap_choice_note": "Component (i) uses the multinomial (model-consistent) bootstrap. The outline's nonparametric cohort bootstrap is reported for comparison only: it resamples cohorts across a window over which the delay distribution drifts, and the resulting heterogeneity compounds through the 36-factor product in eq (5), widening intervals for reasons unrelated to sampling error. Pooled |cov90-0.90|: multinomial 0.060, cohort 0.059.",
+  "gate4": {
+    "bias_ok": true,
+    "coverage_ok": false,
+    "violations": [],
+    "pooled_coverage": {
+      "Y0": {
+        "cov50": 0.6533333333333333,
+        "cov90": 0.9866666666666667,
+        "n": 150
+      },
+      "Y1": {
+        "cov50": 0.6333333333333333,
+        "cov90": 0.92,
+        "n": 150
+      },
+      "Y2": {
+        "cov50": 0.7066666666666667,
+        "cov90": 0.9733333333333334,
+        "n": 150
+      },
+      "Y3": {
+        "cov50": 0.7,
+        "cov90": 0.9133333333333333,
+        "n": 150
+      },
+      "all": {
+        "cov50": 0.6066666666666667,
+        "cov90": 0.9866666666666667,
+        "n": 150
+      },
+      "severe": {
+        "cov50": 0.6933333333333334,
+        "cov90": 0.98,
+        "n": 150
+      },
+      "__overall__": {
+        "cov50": 0.6655555555555556,
+        "cov90": 0.96,
+        "n": 900
+      }
+    },
+    "per_cell_cov90_min": 0.8275862068965517,
+    "per_cell_cov90_max": 1.0,
+    "per_cell_cov90_mean": 0.9591735084838533,
+    "gate_evaluated_on": "pooled per-stream coverage (n=150 each)"
+  },
+  "elapsed_sec": 50.2
+}

@@ -1,0 +1,4 @@
+2026-11-23 23:10:47  W6b negative binomial start; prereg sha f0c01f944e60a4143b8289aa258e92607971fb8e1b2c65bf0632392467b7e48b; model C:/Users/nib37/AppData/Local/R/win-library/4.6/NobBS/JAGS/nowcastNB.txt size 675 sha b5169a45479581fb673861463e9cef69695320b5a839f981d911eacde88e364d 
+2026-11-23 23:10:47  versions: R R version 4.6.2 (2026-10-29 ucrt); rjags 5.5; NobBS 1.1.1; posterior 1.8.0 
+2026-11-23 23:10:47  jobs 180 on 16 workers; rung 13334; deadline 2026-11-24 09:00 
+2026-11-24 03:14:25  done: all jobs finished 

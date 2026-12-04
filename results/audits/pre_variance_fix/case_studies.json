@@ -1,0 +1,148 @@
+{
+  "rule": {
+    "z_threshold": 3.0,
+    "consecutive_months": 2,
+    "baseline": "same calendar month, prior 5 years",
+    "sigma_floor": "Poisson sd sqrt(mu)",
+    "correction": "severity-pooled F_hat for severe (Y>=1) consumer complaints, re-estimated at each cutoff"
+  },
+  "arms": [
+    "naive",
+    "naive_matched",
+    "nowcast"
+  ],
+  "primary_cases": [
+    {
+      "name": "Hyundai/Kia engine fires",
+      "makes": [
+        "HYUNDAI",
+        "KIA"
+      ],
+      "families": [
+        "ENGINE",
+        "ENGINE AND ENGINE COOLING"
+      ],
+      "window": [
+        "2017-01",
+        "2020-12"
+      ],
+      "peak_monthly_severe_complete": 24.0,
+      "total_severe_in_window": 613.0,
+      "status": "evaluated",
+      "tau_naive": "2018-11",
+      "tau_naive_p": 24226,
+      "tau_naive_matched": "2017-08",
+      "tau_naive_matched_p": 24211,
+      "tau_nowcast": "2017-05",
+      "tau_nowcast_p": 24208,
+      "delta_vs_naive_months": 18,
+      "delta_vs_naive_matched_months": 3,
+      "max_z": {
+        "naive": 4.7389940405247435,
+        "naive_matched": 12.118046823788454,
+        "nowcast": 11.276784801616664
+      }
+    },
+    {
+      "name": "Chevrolet Bolt battery fires",
+      "makes": [
+        "CHEVROLET"
+      ],
+      "families": [
+        "ELECTRICAL SYSTEM"
+      ],
+      "window": [
+        "2019-01",
+        "2022-12"
+      ],
+      "peak_monthly_severe_complete": 9.0,
+      "total_severe_in_window": 170.0,
+      "status": "evaluated",
+      "tau_naive": null,
+      "tau_naive_p": null,
+      "tau_naive_matched": null,
+      "tau_naive_matched_p": null,
+      "tau_nowcast": null,
+      "tau_nowcast_p": null,
+      "delta_vs_naive_months": "neither alarms",
+      "delta_vs_naive_matched_months": "neither alarms",
+      "max_z": {
+        "naive": 0.6527533657682197,
+        "naive_matched": 3.0,
+        "nowcast": 3.602746787204888
+      }
+    },
+    {
+      "name": "ARC inflator (all makes, air bags)",
+      "makes": null,
+      "families": [
+        "AIR BAGS"
+      ],
+      "window": [
+        "2021-01",
+        "2024-12"
+      ],
+      "peak_monthly_severe_complete": 88.0,
+      "total_severe_in_window": 1975.0,
+      "status": "evaluated",
+      "tau_naive": null,
+      "tau_naive_p": null,
+      "tau_naive_matched": null,
+      "tau_naive_matched_p": null,
+      "tau_nowcast": null,
+      "tau_nowcast_p": null,
+      "delta_vs_naive_months": "neither alarms",
+      "delta_vs_naive_matched_months": "neither alarms",
+      "max_z": {
+        "naive": -1.120284478796719,
+        "naive_matched": -0.02329679894853195,
+        "nowcast": -0.12062625602427887
+      }
+    }
+  ],
+  "stream_wide": {
+    "n_streams_screened": 371,
+    "n_streams_evaluated": 214,
+    "nowcast_only_alarms": 100,
+    "naive_only_alarms": 0,
+    "neither_alarms": 100,
+    "delta_vs_naive": {
+      "n": 14,
+      "mean": 2.642857142857143,
+      "median": 0.5,
+      "share_gain_ge_1": 0.5,
+      "share_zero": 0.5,
+      "share_negative": 0.0,
+      "p25": 0.0,
+      "p75": 2.0,
+      "max": 18.0,
+      "min": 0.0
+    },
+    "delta_vs_naive_matched": {
+      "n": 37,
+      "mean": 23.945945945945947,
+      "median": 3.0,
+      "share_gain_ge_1": 0.6216216216216216,
+      "share_zero": 0.3783783783783784,
+      "share_negative": 0.0,
+      "p25": 0.0,
+      "p75": 28.0,
+      "max": 158.0,
+      "min": 0.0
+    }
+  },
+  "gate5": {
+    "pass": true,
+    "primary_deltas_vs_naive": {
+      "Hyundai/Kia engine fires": 18,
+      "Chevrolet Bolt battery fires": "neither alarms",
+      "ARC inflator (all makes, air bags)": "neither alarms"
+    },
+    "primary_deltas_vs_naive_matched": {
+      "Hyundai/Kia engine fires": 3,
+      "Chevrolet Bolt battery fires": "neither alarms",
+      "ARC inflator (all makes, air bags)": "neither alarms"
+    },
+    "honest_negative": false
+  }
+}

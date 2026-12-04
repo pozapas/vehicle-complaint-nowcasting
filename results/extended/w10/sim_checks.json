@@ -1,0 +1,295 @@
+{
+  "prereg": {
+    "file": "W10_detection.md",
+    "sha256": "b2705ff528bb5290ca029839aac40500c7b8c4f0c2a1e6bb863d2786cff7777c",
+    "frozen_utc": "2026-11-23T23:29:57+00:00",
+    "checked_utc": "2026-11-23T23:32:05+00:00"
+  },
+  "all_checks_passed": true,
+  "checks": {
+    "identity_zA_equals_zN": {
+      "max_abs_diff": 5.684341886080802e-14,
+      "max_rel_diff": 1.0284320168738415e-15,
+      "criterion": "max |zA - zN| / max(1, |zN|) <= 1e-12 over all simulated months, h = 0..3, in-control and injected",
+      "pass": true
+    },
+    "MH_at_h0_equals_z0": {
+      "max_abs_diff": 2.842170943040401e-14,
+      "pass": true
+    },
+    "calibration_within_2pct": {
+      "n_chart_arms": 768,
+      "n_ok": 745,
+      "max_rel_dev_ok": 0.01994796183868175,
+      "n_discrete_limited": 23,
+      "discrete_limited": [
+        {
+          "delay_pmf": "drift",
+          "mu": 2.0,
+          "phi": 0.5,
+          "input": "z0",
+          "chart": "R1",
+          "arm": "U",
+          "value": 1.8000000000006366,
+          "rate": 0.007914236455008987
+        },
+        {
+          "delay_pmf": "drift",
+          "mu": 2.0,
+          "phi": 2.0,
+          "input": "z0",
+          "chart": "R2",
+          "arm": "E",
+          "value": 1.6000000000008185,
+          "rate": 0.007342441523026892
+        },
+        {
+          "delay_pmf": "drift",
+          "mu": 2.0,
+          "phi": 10.0,
+          "input": "z0",
+          "chart": "R1",
+          "arm": "E",
+          "value": 3.400000000001455,
+          "rate": 0.006460313265966268
+        },
+        {
+          "delay_pmf": "drift",
+          "mu": 2.0,
+          "phi": 10.0,
+          "input": "z0",
+          "chart": "R2",
+          "arm": "U",
+          "value": -2.4929074471606327,
+          "rate": 0.007181344722567624
+        },
+        {
+          "delay_pmf": "drift",
+          "mu": 2.0,
+          "phi": 1000000.0,
+          "input": "z0",
+          "chart": "R1",
+          "arm": "E",
+          "value": 3.200000000001637,
+          "rate": 0.006734251861019602
+        },
+        {
+          "delay_pmf": "drift",
+          "mu": 2.0,
+          "phi": 1000000.0,
+          "input": "z0",
+          "chart": "R2",
+          "arm": "E",
+          "value": 1.4000000000010004,
+          "rate": 0.006634148117139581
+        },
+        {
+          "delay_pmf": "drift",
+          "mu": 5.0,
+          "phi": 2.0,
+          "input": "z0",
+          "chart": "R1",
+          "arm": "E",
+          "value": 6.000000000003638,
+          "rate": 0.008157783246347026
+        },
+        {
+          "delay_pmf": "drift",
+          "mu": 5.0,
+          "phi": 1000000.0,
+          "input": "z0",
+          "chart": "R1",
+          "arm": "E",
+          "value": 3.4785054261874393,
+          "rate": 0.008108108108108109
+        },
+        {
+          "delay_pmf": "drift",
+          "mu": 5.0,
+          "phi": 1000000.0,
+          "input": "z0",
+          "chart": "R2",
+          "arm": "U",
+          "value": -2.9999999999995453,
+          "rate": 0.007162162162162162
+        },
+        {
+          "delay_pmf": "drift",
+          "mu": 5.0,
+          "phi": 1000000.0,
+          "input": "z0",
+          "chart": "R2",
+          "arm": "E",
+          "value": 1.6397831835001853,
+          "rate": 0.007459459459459459
+        },
+        {
+          "delay_pmf": "fixed",
+          "mu": 2.0,
+          "phi": 2.0,
+          "input": "z0",
+          "chart": "R1",
+          "arm": "U",
+          "value": -0.3999999999996362,
+          "rate": 0.008098772557967551
+        },
+        {
+          "delay_pmf": "fixed",
+          "mu": 2.0,
+          "phi": 2.0,
+          "input": "z0",
+          "chart": "R1",
+          "arm": "E",
+          "value": 4.0000000000009095,
+          "rate": 0.007845993564625725
+        },
+        {
+          "delay_pmf": "fixed",
+          "mu": 2.0,
+          "phi": 2.0,
+          "input": "z0",
+          "chart": "R2",
+          "arm": "E",
+          "value": 1.6000000000008185,
+          "rate": 0.0062509795967288385
+        },
+        {
+          "delay_pmf": "fixed",
+          "mu": 2.0,
+          "phi": 10.0,
+          "input": "z0",
+          "chart": "R1",
+          "arm": "U",
+          "value": -0.9999999999996589,
+          "rate": 0.007892531826904884
+        },
+        {
+          "delay_pmf": "fixed",
+          "mu": 2.0,
+          "phi": 10.0,
+          "input": "z0",
+          "chart": "R1",
+          "arm": "E",
+          "value": 3.200000000001637,
+          "rate": 0.008078339837339072
+        },
+        {
+          "delay_pmf": "fixed",
+          "mu": 2.0,
+          "phi": 10.0,
+          "input": "z0",
+          "chart": "R2",
+          "arm": "E",
+          "value": 1.4000000000010004,
+          "rate": 0.00702979685619461
+        },
+        {
+          "delay_pmf": "fixed",
+          "mu": 2.0,
+          "phi": 1000000.0,
+          "input": "z0",
+          "chart": "R1",
+          "arm": "E",
+          "value": 3.000000000001819,
+          "rate": 0.0076240037847083225
+        },
+        {
+          "delay_pmf": "fixed",
+          "mu": 2.0,
+          "phi": 1000000.0,
+          "input": "z0",
+          "chart": "R2",
+          "arm": "E",
+          "value": 1.4000000000010004,
+          "rate": 0.005649768914443757
+        },
+        {
+          "delay_pmf": "fixed",
+          "mu": 5.0,
+          "phi": 2.0,
+          "input": "z0",
+          "chart": "R2",
+          "arm": "E",
+          "value": 2.0000000000004547,
+          "rate": 0.007996033534661499
+        },
+        {
+          "delay_pmf": "fixed",
+          "mu": 5.0,
+          "phi": 10.0,
+          "input": "z0",
+          "chart": "R1",
+          "arm": "E",
+          "value": 3.8877095717521115,
+          "rate": 0.008045552422224826
+        },
+        {
+          "delay_pmf": "fixed",
+          "mu": 5.0,
+          "phi": 10.0,
+          "input": "z0",
+          "chart": "R2",
+          "arm": "E",
+          "value": 1.6431676725164834,
+          "rate": 0.007910408764516682
+        },
+        {
+          "delay_pmf": "fixed",
+          "mu": 5.0,
+          "phi": 1000000.0,
+          "input": "z0",
+          "chart": "R1",
+          "arm": "E",
+          "value": 3.4689095308681317,
+          "rate": 0.007927927927927928
+        },
+        {
+          "delay_pmf": "fixed",
+          "mu": 5.0,
+          "phi": 1000000.0,
+          "input": "z0",
+          "chart": "R2",
+          "arm": "E",
+          "value": 1.48841681507065,
+          "rate": 0.008126126126126126
+        }
+      ],
+      "n_not_calibratable": 0,
+      "tolerance_not_reached": [],
+      "not_calibratable": [],
+      "criterion": "every chart-arm in band, discrete_limited by the Amendment 1 item 2 test, or not calibratable",
+      "pass": true
+    },
+    "regression_case_z_traces": {
+      "rows_compared": 126,
+      "rows_in_file": 126,
+      "max_abs_diff_by_column": {
+        "obs": 0.0,
+        "nowcast": 7.105427357601002e-15,
+        "mu_naive": 0.0,
+        "sd_naive": 3.552713678800501e-15,
+        "z_naive": 8.881784197001252e-16,
+        "mu_naive_matched": 0.0,
+        "sd_naive_matched": 3.552713678800501e-15,
+        "z_naive_matched": 4.440892098500626e-16,
+        "mu_nowcast": 1.4210854715202004e-14,
+        "sd_nowcast": 3.552713678800501e-15,
+        "z_nowcast": 4.440892098500626e-16
+      },
+      "pass": true
+    }
+  },
+  "run_seconds_section7": 116.13829302787781,
+  "run_seconds_total": 119.07443523406982,
+  "implementation_choices": [
+    "Synthetic histories are placed on the real calendar 1999-01..2023-06 (294 months) so the real F_hat(T*) map and each cohort's national delay pmf apply; month 1 = 1999-01, onsets uniform in months 109..270 (2008-01..2021-06).",
+    "Drift pmf: empirical delay pmf (valid delay <= 36) of national severe consumer complaints of the cohort's own incident month. Fixed pmf: the pooled pmf of the same complaints over cohorts 1999-01..2023-06.",
+    "Thresholds calibrated separately in each of the 24 cells (mu x phi x delay pmf) on that cell's 500 in-control histories.",
+    "Surges use the Section 6 scheme with one realization per history: delta = 2 extra complaints Poisson(2 max(mu, 1) g(k)), delays drawn from the cell's pmf, nested binomial thinning (0.5 for delta = 1, then 0.5 again for delta = 0.5).",
+    "Detection = attributable detection of Section 6 against the paired in-control history; all 500 histories (no clean-set filter) in Section 7.",
+    "Negative-binomial draws by gamma(phi, mu/phi)-Poisson mixture; phi = 1e6 as given.",
+    "Calibration tolerance |rate/target - 1| <= 0.02; bisection up to 100 halvings or until the bracket width is <= 1e-12 x max(1, |hi|); endpoint accepted if within tolerance; 'not calibratable' if the bracket does not contain the target; brackets [0, 20] for L, [0, 50] for CUSUM H (Amendment 1 item 3), [-20, 20] for the U shift; discrete-limited rule and test of Amendment 1 item 2.",
+    "A single generator (seed 20261133) drives all of Section 7 in the loop order delay pmf, mu, phi; within a cell: counts, delays, onsets, surges (step, ramp).",
+    "Identity check criterion: max |zA - zN| / max(1, |zN|) <= 1e-12."
+  ]
+}

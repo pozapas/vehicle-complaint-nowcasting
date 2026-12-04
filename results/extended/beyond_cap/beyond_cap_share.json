@@ -1,0 +1,34 @@
+{
+  "definition": "consumer, valid delay, cohort 1995-01 to 2023-06, receipt <= cutoff (sample of the hazard model)",
+  "n": 1270331,
+  "beyond": 44423,
+  "share": 0.034969626026602516,
+  "by_severity": {
+    "Y0": {
+      "n": 1144561,
+      "beyond": 40895,
+      "share": 0.03572985625056244
+    },
+    "Y1": {
+      "n": 71529,
+      "beyond": 1766,
+      "share": 0.024689286862671085
+    },
+    "Y2": {
+      "n": 52034,
+      "beyond": 1510,
+      "share": 0.029019487258331093
+    },
+    "Y3": {
+      "n": 2207,
+      "beyond": 252,
+      "share": 0.11418214771182601
+    }
+  },
+  "fatality_over_max_other": 3.1957068875704926,
+  "pre1995_included": {
+    "share": 0.038072716569950135,
+    "Y3": 0.12952464020933274,
+    "source": "results/audits/build_audit.json (no lower cohort bound)"
+  }
+}

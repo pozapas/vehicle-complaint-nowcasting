@@ -1,0 +1,130 @@
+stream  h        method  n  rel_wis  scaled_mae  scaled_error  cov90
+    Y3  0         naive 28    1.475       0.741        -0.741    NaN
+    Y3  1         naive 28    2.284       0.595        -0.595    NaN
+    Y3 12         naive 28    1.504       0.176        -0.176    NaN
+    Y3  0       onestep 28    1.722       0.865         0.303    NaN
+    Y3  1       onestep 28    1.627       0.423        -0.029    NaN
+    Y3 12       onestep 28    2.094       0.246         0.041    NaN
+    Y3  0  chain_ladder 28    1.000       0.746         0.136  0.607
+    Y3  1  chain_ladder 28    1.000       0.421        -0.075  0.786
+    Y3 12  chain_ladder 28    1.000       0.238         0.029  0.893
+    Y3  0 gamma_poisson 28    0.386       0.420         0.075  0.929
+    Y3  1 gamma_poisson 28    0.579       0.351        -0.026  1.000
+    Y3 12 gamma_poisson 28    0.856       0.245         0.045  0.893
+    Y3  0         bayes 28    0.384       0.407         0.037  0.893
+    Y3  1         bayes 28    0.596       0.351        -0.081  0.964
+    Y3 12         bayes 28    0.869       0.255         0.098  0.893
+    Y1  0         naive 30   12.415       0.477        -0.477    NaN
+    Y1  1         naive 30   10.316       0.261        -0.261    NaN
+    Y1 12         naive 30    6.345       0.040        -0.040    NaN
+    Y1  0       onestep 30    2.017       0.078         0.009    NaN
+    Y1  1       onestep 30    2.175       0.055         0.014    NaN
+    Y1 12       onestep 30    2.496       0.016         0.013    NaN
+    Y1  0  chain_ladder 30    1.000       0.083        -0.029  0.900
+    Y1  1  chain_ladder 30    1.000       0.052        -0.015  0.867
+    Y1 12  chain_ladder 30    1.000       0.012         0.007  0.933
+    Y1  0 gamma_poisson 30    0.884       0.073        -0.005  0.967
+    Y1  1 gamma_poisson 30    0.954       0.052        -0.006  0.933
+    Y1 12 gamma_poisson 30    1.010       0.012         0.009  0.933
+    Y1  0         bayes 30    0.853       0.068        -0.006  0.800
+    Y1  1         bayes 30    0.953       0.049         0.000  0.767
+    Y1 12         bayes 30    1.100       0.013         0.010  0.867
+    Y2  0         naive 30    9.108       0.503        -0.503    NaN
+    Y2  1         naive 30    7.823       0.285        -0.285    NaN
+    Y2 12         naive 30    5.897       0.058        -0.058    NaN
+    Y2  0       onestep 30    2.278       0.126         0.114    NaN
+    Y2  1       onestep 30    1.968       0.072         0.062    NaN
+    Y2 12       onestep 30    2.583       0.026         0.018    NaN
+    Y2  0  chain_ladder 30    1.000       0.084         0.028  1.000
+    Y2  1  chain_ladder 30    1.000       0.045         0.009  0.967
+    Y2 12  chain_ladder 30    1.000       0.020         0.008  1.000
+    Y2  0 gamma_poisson 30    0.946       0.085         0.047  1.000
+    Y2  1 gamma_poisson 30    0.978       0.048         0.020  1.000
+    Y2 12 gamma_poisson 30    1.049       0.022         0.011  1.000
+    Y2  0         bayes 30    0.690       0.073         0.054  0.867
+    Y2  1         bayes 30    0.777       0.054         0.036  0.833
+    Y2 12         bayes 30    1.049       0.022         0.012  0.867
+severe  0         naive 30   15.101       0.491        -0.491    NaN
+severe  1         naive 30   12.671       0.275        -0.275    NaN
+severe 12         naive 30    7.875       0.049        -0.049    NaN
+severe  0       onestep 30    2.106       0.068         0.052    NaN
+severe  1       onestep 30    2.128       0.046         0.033    NaN
+severe 12       onestep 30    2.936       0.018         0.016    NaN
+severe  0  chain_ladder 30    1.000       0.056        -0.006  0.967
+severe  1  chain_ladder 30    1.000       0.033        -0.006  0.967
+severe 12  chain_ladder 30    1.000       0.013         0.008  0.967
+severe  0 gamma_poisson 30    0.983       0.058         0.007  1.000
+severe  1 gamma_poisson 30    0.993       0.036        -0.000  1.000
+severe 12 gamma_poisson 30    1.044       0.014         0.009  0.967
+severe  0         bayes 30    0.802       0.051         0.021  0.800
+severe  1         bayes 30    0.921       0.040         0.016  0.667
+severe 12         bayes 30    1.262       0.016         0.013  0.767
+    Y0  0         naive 28   14.723       0.476        -0.476    NaN
+    Y0  1         naive 28   11.197       0.296        -0.296    NaN
+    Y0 12         naive 28    4.890       0.063        -0.063    NaN
+    Y0  0       onestep 28    3.067       0.099         0.079    NaN
+    Y0  1       onestep 28    3.926       0.104         0.096    NaN
+    Y0 12       onestep 28    2.336       0.030         0.028    NaN
+    Y0  0  chain_ladder 28    1.000       0.067        -0.020  0.929
+    Y0  1  chain_ladder 28    1.000       0.052         0.004  0.929
+    Y0 12  chain_ladder 28    1.000       0.021         0.015  1.000
+    Y0  0 gamma_poisson 28    0.991       0.067        -0.019  0.929
+    Y0  1 gamma_poisson 28    0.996       0.053         0.004  0.893
+    Y0 12 gamma_poisson 28    0.999       0.021         0.015  1.000
+    Y0  0         bayes 28    1.837       0.074         0.037  0.214
+    Y0  1         bayes 28    2.213       0.069         0.056  0.179
+    Y0 12         bayes 28    1.507       0.024         0.020  0.179
+   all  0         naive 30   14.683       0.473        -0.473    NaN
+   all  1         naive 30   11.262       0.293        -0.293    NaN
+   all 12         naive 30    5.016       0.061        -0.061    NaN
+   all  0       onestep 30    3.271       0.105         0.087    NaN
+   all  1       onestep 30    3.952       0.103         0.096    NaN
+   all 12       onestep 30    2.457       0.030         0.028    NaN
+   all  0  chain_ladder 30    1.000       0.068        -0.011  0.933
+   all  1  chain_ladder 30    1.000       0.052         0.007  0.933
+   all 12  chain_ladder 30    1.000       0.021         0.015  1.000
+   all  0 gamma_poisson 30    1.023       0.069        -0.010  0.933
+   all  1 gamma_poisson 30    1.004       0.052         0.008  0.933
+   all 12 gamma_poisson 30    1.003       0.021         0.015  1.000
+   all  0         bayes 30    1.978       0.077         0.045  0.200
+   all  1         bayes 30    2.252       0.069         0.057  0.167
+   all 12         bayes 30    1.602       0.024         0.021  0.167
+stream        method  n_cells  n_origins  rel_wis     wis  rel_wis_log  origins_rel_wis_below_1  completed
+    Y3         naive      700         28    1.829     NaN          NaN                      NaN       True
+    Y3       onestep      700         28    2.133     NaN          NaN                      NaN       True
+    Y3  chain_ladder      700         28    1.000   0.487        1.000                      0.0       True
+    Y3 gamma_poisson      700         28    0.747   0.364        0.717                     28.0       True
+    Y3         bayes      700         28    0.745   0.363        0.741                     28.0       True
+    Y1         naive      750         30    7.217     NaN          NaN                      NaN       True
+    Y1       onestep      750         30    2.426     NaN          NaN                      NaN       True
+    Y1  chain_ladder      750         30    1.000   1.941        1.000                      0.0       True
+    Y1 gamma_poisson      750         30    0.988   1.916        0.981                     16.0       True
+    Y1         bayes      750         30    1.077   2.091        1.064                     17.0       True
+    Y2         naive      750         30    6.520     NaN          NaN                      NaN       True
+    Y2       onestep      750         30    2.346     NaN          NaN                      NaN       True
+    Y2  chain_ladder      750         30    1.000   1.739        1.000                      0.0       True
+    Y2 gamma_poisson      750         30    1.004   1.746        1.005                     20.0       True
+    Y2         bayes      750         30    0.935   1.626        0.926                     22.0       True
+severe         naive      750         30    8.835     NaN          NaN                      NaN       True
+severe       onestep      750         30    2.586     NaN          NaN                      NaN       True
+severe  chain_ladder      750         30    1.000   2.969        1.000                      0.0       True
+severe gamma_poisson      750         30    1.020   3.029        1.016                     10.0       True
+severe         bayes      750         30    1.150   3.414        1.133                     17.0       True
+    Y0         naive      700         28    7.227     NaN          NaN                      NaN       True
+    Y0       onestep      700         28    3.058     NaN          NaN                      NaN       True
+    Y0  chain_ladder      700         28    1.000  57.278        1.000                      0.0       True
+    Y0 gamma_poisson      700         28    1.008  57.727        1.007                      9.0       True
+    Y0         bayes      700         28    1.888 108.113        1.848                      0.0       True
+   all         naive      750         30    7.180     NaN          NaN                      NaN       True
+   all       onestep      750         30    3.105     NaN          NaN                      NaN       True
+   all  chain_ladder      750         30    1.000  60.690        1.000                      0.0       True
+   all gamma_poisson      750         30    1.000  60.678        1.000                     16.0       True
+   all         bayes      750         30    1.947 118.140        1.910                      2.0       True
+stream  converged  completed  cl_wis_excluded_cells  n_cells  rel_wis_bayes  rel_wis_gp_w6cells  origins_bayes_below_1  abs_se_h0_bayes  abs_se_h0_cl  abs_se_h1_bayes  abs_se_h1_cl  bayes_guard  bayes_qualifies  rel_wis_gp_w5  gp_qualifies_w5                       recommendation
+    Y3         28       True                  0.447      700          0.745               0.747                     28            0.037         0.136            0.081         0.075         True             True          0.745             True bayes (lower pooled WIS on W6 cells)
+    Y1         30       True                    NaN      750          1.077               0.988                     17            0.006         0.029            0.000         0.015         True            False          0.988            False                         chain_ladder
+    Y2         30       True                    NaN      750          0.935               1.004                     22            0.054         0.028            0.036         0.009        False            False          1.004            False                         chain_ladder
+severe         30       True                    NaN      750          1.150               1.020                     17            0.021         0.006            0.016         0.006        False            False          1.020            False                         chain_ladder
+    Y0         28       True                 78.480      700          1.888               1.008                      0            0.037         0.020            0.056         0.004        False            False          1.007            False                         chain_ladder
+   all         30       True                    NaN      750          1.947               1.000                      2            0.045         0.011            0.057         0.007        False            False          1.000            False                         chain_ladder
+{'fits_attempted': 180, 'fits_excluded': 4, 'excluded_fits': [{'origin': '2021-03', 'stream': 'Y0'}, {'origin': '2021-08', 'stream': 'Y3'}, {'origin': '2021-09', 'stream': 'Y0'}, {'origin': '2022-01', 'stream': 'Y3'}], 'converged_by_stream': {'Y3': 28, 'Y1': 30, 'Y2': 30, 'severe': 30, 'Y0': 28, 'all': 30}, 'completed': {'Y3': True, 'Y1': True, 'Y2': True, 'severe': True, 'Y0': True, 'all': True}, 'reruns_x4': 83, 'share_fits_beta_exceeds_section7': 1.0, 'share_fits_beta_exceeds_by_stream': {'Y0': 1.0, 'Y1': 1.0, 'Y2': 1.0, 'Y3': 1.0, 'all': 1.0, 'severe': 1.0}, 'seconds_median_by_stream': {'Y0': 337.7, 'Y1': 90.5, 'Y2': 92.4, 'Y3': 346.6, 'all': 337.1, 'severe': 94.1}, 'seconds_summed_over_fits': 47837.43271541596, 'cells_per_stream': {'Y0': 700, 'Y1': 750, 'Y2': 750, 'Y3': 700, 'all': 750, 'severe': 750}}

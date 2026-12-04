@@ -1,0 +1,1995 @@
+{
+  "prereg": {
+    "file": "W10_detection.md",
+    "sha256": "b2705ff528bb5290ca029839aac40500c7b8c4f0c2a1e6bb863d2786cff7777c",
+    "frozen_utc": "2026-11-23T23:29:57+00:00",
+    "checked_utc": "2026-11-23T23:35:41+00:00"
+  },
+  "sim_checks_all_passed": true,
+  "sim_checks_prereg_sha256": "b2705ff528bb5290ca029839aac40500c7b8c4f0c2a1e6bb863d2786cff7777c",
+  "n_candidate_streams": 371,
+  "n_streams": 214,
+  "seasonal_index": [
+    1.0361176838251709,
+    0.9366489575427475,
+    0.9795080137506139,
+    0.9346845841332202,
+    1.008973614893522,
+    1.018795481941158,
+    1.0659404437698112,
+    1.0618331175498905,
+    0.9764721639358901,
+    1.0123666235099782,
+    0.9679003526943166,
+    1.000758962453681
+  ],
+  "strict_operating_point_rate": 0.0018387399163013354,
+  "item4_recalibrations_cal120": {
+    "E_over_A_R2": "cal120_pair_EA_R2",
+    "E_over_U_R2": "cal120_pair_EU_R2"
+  },
+  "per_stream_sim_rate_quantiles_cal120": {
+    "z0_R1_U": {
+      "0.0": 0.0,
+      "0.1": 0.0005215960590279283,
+      "0.25": 0.002339372933770216,
+      "0.5": 0.005419425697348128,
+      "0.75": 0.011288605354201505,
+      "0.9": 0.021593695940240795,
+      "1.0": 0.10912962470055895
+    },
+    "z0_R1_E": {
+      "0.0": 0.0,
+      "0.1": 0.0,
+      "0.25": 0.00035682129415000606,
+      "0.5": 0.0018624468018830676,
+      "0.75": 0.006940959242897573,
+      "0.9": 0.018101195646365954,
+      "1.0": 0.08196253684510792
+    },
+    "z0_R1_A": {
+      "0.0": 0.0,
+      "0.1": 0.0006187117103334387,
+      "0.25": 0.002435737749407394,
+      "0.5": 0.005220985362689955,
+      "0.75": 0.010334443281442774,
+      "0.9": 0.02165803622289718,
+      "1.0": 0.09741815278147459
+    },
+    "z0_R1_N": {
+      "0.0": 0.0,
+      "0.1": 0.0006187117103334387,
+      "0.25": 0.002435737749407394,
+      "0.5": 0.005220985362689955,
+      "0.75": 0.010334443281442774,
+      "0.9": 0.02165803622289718,
+      "1.0": 0.09741815278147459
+    },
+    "z0_R2_U": {
+      "0.0": 0.0,
+      "0.1": 0.0009659491588731598,
+      "0.25": 0.002645382646558564,
+      "0.5": 0.005907520453025061,
+      "0.75": 0.01207488330173347,
+      "0.9": 0.022086043587456788,
+      "1.0": 0.11285600212935853
+    },
+    "z0_R2_E": {
+      "0.0": 0.0,
+      "0.1": 8.353120235892215e-05,
+      "0.25": 0.0008751455271673992,
+      "0.5": 0.003467189941991221,
+      "0.75": 0.010306493801887865,
+      "0.9": 0.019467540033510963,
+      "1.0": 0.07682799277360464
+    },
+    "z0_R2_A": {
+      "0.0": 0.0,
+      "0.1": 0.0008870464667733392,
+      "0.25": 0.0022643886279057764,
+      "0.5": 0.005649851861207264,
+      "0.75": 0.010853630064065447,
+      "0.9": 0.018155724506088617,
+      "1.0": 0.0662603734439834
+    },
+    "z0_R2_N": {
+      "0.0": 0.0,
+      "0.1": 0.0008870464667733392,
+      "0.25": 0.0022643886279057764,
+      "0.5": 0.005649851861207264,
+      "0.75": 0.010853630064065447,
+      "0.9": 0.018155724506088617,
+      "1.0": 0.0662603734439834
+    },
+    "z0_CUSUM_U": {
+      "0.0": 0.0,
+      "0.1": 0.00010823206881436076,
+      "0.25": 0.0010036738483873635,
+      "0.5": 0.004741426118063942,
+      "0.75": 0.014387608752871223,
+      "0.9": 0.027720888694445524,
+      "1.0": 0.12616449294649987
+    },
+    "z0_CUSUM_E": {
+      "0.0": 0.0,
+      "0.1": 0.0,
+      "0.25": 5.8555603277866e-05,
+      "0.5": 0.0012608778095836886,
+      "0.75": 0.009682554828409113,
+      "0.9": 0.022209659826671738,
+      "1.0": 0.09080536274603024
+    },
+    "z0_CUSUM_A": {
+      "0.0": 0.0,
+      "0.1": 7.06427411401082e-05,
+      "0.25": 0.000966325307808532,
+      "0.5": 0.004255252321140995,
+      "0.75": 0.011672927011780427,
+      "0.9": 0.024229884881963374,
+      "1.0": 0.09795049241416023
+    },
+    "z0_CUSUM_N": {
+      "0.0": 0.0,
+      "0.1": 7.06427411401082e-05,
+      "0.25": 0.000966325307808532,
+      "0.5": 0.004255252321140995,
+      "0.75": 0.011672927011780427,
+      "0.9": 0.024229884881963374,
+      "1.0": 0.09795049241416023
+    },
+    "z0_EWMA_U": {
+      "0.0": 0.0,
+      "0.1": 0.00016441441441441442,
+      "0.25": 0.0011519869176549336,
+      "0.5": 0.0051776393265760105,
+      "0.75": 0.013428382633385172,
+      "0.9": 0.02737412485387494,
+      "1.0": 0.13388341762044184
+    },
+    "z0_EWMA_E": {
+      "0.0": 0.0,
+      "0.1": 0.0,
+      "0.25": 0.00011874119016976159,
+      "0.5": 0.0015123929114365807,
+      "0.75": 0.009690615526860734,
+      "0.9": 0.022263047833453304,
+      "1.0": 0.09299229818389275
+    },
+    "z0_EWMA_A": {
+      "0.0": 0.0,
+      "0.1": 0.000180640012471735,
+      "0.25": 0.0012905917522560487,
+      "0.5": 0.004464162374189751,
+      "0.75": 0.010850376104440477,
+      "0.9": 0.023680044262854163,
+      "1.0": 0.107532605802502
+    },
+    "z0_EWMA_N": {
+      "0.0": 0.0,
+      "0.1": 0.000180640012471735,
+      "0.25": 0.0012905917522560487,
+      "0.5": 0.004464162374189751,
+      "0.75": 0.010850376104440477,
+      "0.9": 0.023680044262854163,
+      "1.0": 0.107532605802502
+    },
+    "MH_R1_U": {
+      "0.0": 0.0,
+      "0.1": 4.135177330738187e-05,
+      "0.25": 0.000699404398372461,
+      "0.5": 0.003475658589388443,
+      "0.75": 0.01121515730872922,
+      "0.9": 0.02940165921209029,
+      "1.0": 0.18244927020291918
+    },
+    "MH_R1_E": {
+      "0.0": 0.0,
+      "0.1": 0.0,
+      "0.25": 0.0001802136707839369,
+      "0.5": 0.0017342342342342343,
+      "0.75": 0.011537162162162162,
+      "0.9": 0.024227477477477485,
+      "1.0": 0.10593643813711773
+    },
+    "MH_R1_A": {
+      "0.0": 0.0,
+      "0.1": 3.4194015466569165e-05,
+      "0.25": 0.0006174420001803274,
+      "0.5": 0.0032843059451397013,
+      "0.75": 0.011678864394015071,
+      "0.9": 0.029495055227678653,
+      "1.0": 0.16374678813361365
+    },
+    "MH_R1_N": {
+      "0.0": 0.0,
+      "0.1": 7.730611051947139e-05,
+      "0.25": 0.0007523201514204084,
+      "0.5": 0.003621865244589947,
+      "0.75": 0.011841355618266275,
+      "0.9": 0.027073320510687213,
+      "1.0": 0.14435742257030973
+    },
+    "MH_R2_U": {
+      "0.0": 0.0,
+      "0.1": 0.0001151015070464464,
+      "0.25": 0.0010568187923342388,
+      "0.5": 0.004358555605683402,
+      "0.75": 0.011900621204919384,
+      "0.9": 0.027706398683489775,
+      "1.0": 0.1495194019223923
+    },
+    "MH_R2_E": {
+      "0.0": 0.0,
+      "0.1": 3.525254762903561e-05,
+      "0.25": 0.0005695836228340076,
+      "0.5": 0.0031413419523852377,
+      "0.75": 0.012471846846846848,
+      "0.9": 0.023891891891891903,
+      "1.0": 0.09509319132750095
+    },
+    "MH_R2_A": {
+      "0.0": 0.0,
+      "0.1": 9.142806566934056e-05,
+      "0.25": 0.001154311872023745,
+      "0.5": 0.004741395279112454,
+      "0.75": 0.012799293070215188,
+      "0.9": 0.026410160948660406,
+      "1.0": 0.13314646110721795
+    },
+    "MH_R2_N": {
+      "0.0": 0.0,
+      "0.1": 0.00011323580796161899,
+      "0.25": 0.001040482719516324,
+      "0.5": 0.004523692687100509,
+      "0.75": 0.012484846972011795,
+      "0.9": 0.024944446997153473,
+      "1.0": 0.12210751156995373
+    },
+    "MH_CUSUM_U": {
+      "0.0": 0.0,
+      "0.1": 6.240180161482987e-05,
+      "0.25": 0.0006421603304636724,
+      "0.5": 0.0036885617004151485,
+      "0.75": 0.01220805818934942,
+      "0.9": 0.029199414641297633,
+      "1.0": 0.15165539337842648
+    },
+    "MH_CUSUM_E": {
+      "0.0": 0.0,
+      "0.1": 0.0,
+      "0.25": 0.00030711409522516964,
+      "0.5": 0.004542421502901937,
+      "0.75": 0.012911036036036036,
+      "0.9": 0.024146696354430695,
+      "1.0": 0.07284138455686573
+    },
+    "MH_CUSUM_A": {
+      "0.0": 0.0,
+      "0.1": 0.0,
+      "0.25": 0.000529341947226996,
+      "0.5": 0.005139678781646842,
+      "0.75": 0.013356983096835699,
+      "0.9": 0.024659130301369684,
+      "1.0": 0.08712917542630226
+    },
+    "MH_CUSUM_N": {
+      "0.0": 0.0,
+      "0.1": 7.371550728554948e-06,
+      "0.25": 0.0005232404705046716,
+      "0.5": 0.00517189744367922,
+      "0.75": 0.013530939451940085,
+      "0.9": 0.024449022185221252,
+      "1.0": 0.08276966892132431
+    },
+    "MH_EWMA_U": {
+      "0.0": 0.0,
+      "0.1": 8.446121799637128e-05,
+      "0.25": 0.0007332231292203946,
+      "0.5": 0.003773165696957519,
+      "0.75": 0.012519384723629259,
+      "0.9": 0.02935170585091011,
+      "1.0": 0.15557137771448915
+    },
+    "MH_EWMA_E": {
+      "0.0": 0.0,
+      "0.1": 0.0,
+      "0.25": 0.0003326699184582169,
+      "0.5": 0.0029839552394827183,
+      "0.75": 0.012528153153153154,
+      "0.9": 0.02365862290862291,
+      "1.0": 0.09243058197033092
+    },
+    "MH_EWMA_A": {
+      "0.0": 0.0,
+      "0.1": 6.113482987509672e-05,
+      "0.25": 0.0007765795936907616,
+      "0.5": 0.004489795483359949,
+      "0.75": 0.012606970942572106,
+      "0.9": 0.026347582439612865,
+      "1.0": 0.12567157206260218
+    },
+    "MH_EWMA_N": {
+      "0.0": 0.0,
+      "0.1": 4.9601802348160684e-05,
+      "0.25": 0.0007351122934721992,
+      "0.5": 0.004227295623918664,
+      "0.75": 0.012682514455596679,
+      "0.9": 0.025155617829954426,
+      "1.0": 0.11747953008187967
+    }
+  },
+  "quiet_recalibration_triggered_charts": [
+    "MH_EWMA",
+    "MH_R1",
+    "MH_R2",
+    "z0_EWMA",
+    "z0_R1"
+  ],
+  "item4_recalibrations_quietrecal": {
+    "E_over_N_R1": "cal120_quietrecal_pair_EN_R1",
+    "E_over_A_R1": "cal120_quietrecal_pair_EA_R1",
+    "E_over_U_R1": "cal120_quietrecal_pair_EU_R1",
+    "E_over_N_R2": "cal120_quietrecal_pair_EN_R2",
+    "E_over_A_R2": "cal120_quietrecal_pair_EA_R2",
+    "E_over_U_R2": "cal120_quietrecal_pair_EU_R2",
+    "A_over_N_EWMA": "cal120_quietrecal_pair_AN_EWMA",
+    "E_over_N_EWMA": "cal120_quietrecal_pair_EN_EWMA",
+    "E_over_A_EWMA": "cal120_quietrecal_pair_EA_EWMA",
+    "N_over_U_EWMA": "cal120_quietrecal_pair_NU_EWMA",
+    "A_over_U_EWMA": "cal120_quietrecal_pair_AU_EWMA",
+    "E_over_U_EWMA": "cal120_quietrecal_pair_EU_EWMA"
+  },
+  "n_injected_complaints": 955729,
+  "claim_rules": {
+    "second_calibration_charts": [
+      "MH_EWMA",
+      "MH_R1",
+      "MH_R2",
+      "z0_EWMA",
+      "z0_R1"
+    ],
+    "evaluable_primary_cells_N_vs_A": [
+      "R1/step",
+      "R1/ramp",
+      "R2/step",
+      "R2/ramp",
+      "CUSUM/step",
+      "CUSUM/ramp",
+      "EWMA/step",
+      "EWMA/ramp"
+    ],
+    "n_evaluable_primary_cells_N_vs_A": 8,
+    "evaluable_primary_cells_N_vs_E": [
+      "R1/step",
+      "R1/ramp",
+      "R2/step",
+      "R2/ramp",
+      "CUSUM/step",
+      "CUSUM/ramp",
+      "EWMA/step",
+      "EWMA/ramp"
+    ],
+    "evaluable_primary_cells_A_vs_E": [
+      "R1/step",
+      "R1/ramp",
+      "R2/step",
+      "R2/ramp",
+      "CUSUM/step",
+      "CUSUM/ramp",
+      "EWMA/step",
+      "EWMA/ramp"
+    ],
+    "evaluable_primary_cells_vs_U": {
+      "N": [
+        "R1/step",
+        "R1/ramp",
+        "R2/step",
+        "R2/ramp",
+        "CUSUM/step",
+        "CUSUM/ramp",
+        "EWMA/step",
+        "EWMA/ramp"
+      ],
+      "A": [
+        "R1/step",
+        "R1/ramp",
+        "R2/step",
+        "R2/ramp",
+        "CUSUM/step",
+        "CUSUM/ramp",
+        "EWMA/step",
+        "EWMA/ramp"
+      ],
+      "E": [
+        "R1/step",
+        "R1/ramp",
+        "R2/step",
+        "R2/ramp",
+        "CUSUM/step",
+        "CUSUM/ramp",
+        "EWMA/step",
+        "EWMA/ramp"
+      ]
+    },
+    "N_over_A": [],
+    "A_over_N": [],
+    "N_over_E": [
+      "R1/step",
+      "R2/step",
+      "EWMA/step"
+    ],
+    "E_over_N": [],
+    "A_over_E": [],
+    "E_over_A": [],
+    "N_over_U": [],
+    "U_over_N": [],
+    "A_over_U": [],
+    "U_over_A": [
+      "CUSUM/step"
+    ],
+    "E_over_U": [],
+    "U_over_E": [
+      "CUSUM/step"
+    ],
+    "not_evaluable_entries": {
+      "R1/step": [],
+      "R1/ramp": [],
+      "R2/step": [],
+      "R2/ramp": [],
+      "CUSUM/step": [],
+      "CUSUM/ramp": [],
+      "EWMA/step": [],
+      "EWMA/ramp": []
+    },
+    "at_U_nominal_descriptive": {
+      "N_over_U": [
+        "R1/step",
+        "R2/step",
+        "R2/ramp"
+      ],
+      "U_over_N": [
+        "CUSUM/step",
+        "CUSUM/ramp",
+        "EWMA/step"
+      ],
+      "A_over_U": [
+        "R2/step",
+        "R2/ramp"
+      ],
+      "U_over_A": [
+        "CUSUM/step",
+        "CUSUM/ramp",
+        "EWMA/step"
+      ],
+      "E_over_U": [
+        "R2/step",
+        "R2/ramp"
+      ],
+      "U_over_E": [
+        "CUSUM/step",
+        "CUSUM/ramp",
+        "EWMA/step",
+        "EWMA/ramp"
+      ]
+    },
+    "abstract_sentence_branch": "Neither: at a common false-alarm rate, applying the factors to the count rather than the expectation did not change detection delay in these experiments",
+    "abstract_sentence_n_evaluable_cells": 8,
+    "P4_narrow_position_stated": true,
+    "P4_rule": "A or N has an established gain over E in >= 1 primary cell and E has an established gain over neither A nor N in any primary cell"
+  },
+  "calibration": {
+    "cal120": {
+      "z0|R1|U": {
+        "value": -0.80078125,
+        "rate": 0.008360595251667477,
+        "status": "ok"
+      },
+      "z0|R1|E": {
+        "value": 3.400000000001455,
+        "rate": 0.007438957094634036,
+        "status": "discrete_limited"
+      },
+      "z0|R1|A": {
+        "value": 4.1015625,
+        "rate": 0.008353931575928892,
+        "status": "ok"
+      },
+      "z0|R1|N": {
+        "value": 4.1015625,
+        "rate": 0.008353931575928892,
+        "status": "ok"
+      },
+      "z0|R2|U": {
+        "value": -2.2705078125,
+        "rate": 0.008495172529083685,
+        "status": "ok"
+      },
+      "z0|R2|E": {
+        "value": 1.5625,
+        "rate": 0.008327418933526625,
+        "status": "ok"
+      },
+      "z0|R2|A": {
+        "value": 1.7578125,
+        "rate": 0.00842027860828263,
+        "status": "ok"
+      },
+      "z0|R2|N": {
+        "value": 1.7578125,
+        "rate": 0.00842027860828263,
+        "status": "ok"
+      },
+      "z0|CUSUM|U": {
+        "value": -0.634765625,
+        "rate": 0.00838406297926858,
+        "status": "ok"
+      },
+      "z0|CUSUM|E": {
+        "value": 5.2734375,
+        "rate": 0.008283239416863977,
+        "status": "ok"
+      },
+      "z0|CUSUM|A": {
+        "value": 7.6171875,
+        "rate": 0.008452727811879219,
+        "status": "ok"
+      },
+      "z0|CUSUM|N": {
+        "value": 7.6171875,
+        "rate": 0.008452727811879219,
+        "status": "ok"
+      },
+      "z0|EWMA|U": {
+        "value": -0.625,
+        "rate": 0.008319019709559347,
+        "status": "ok"
+      },
+      "z0|EWMA|E": {
+        "value": 3.203125,
+        "rate": 0.008422665267928611,
+        "status": "ok"
+      },
+      "z0|EWMA|A": {
+        "value": 4.0234375,
+        "rate": 0.008265420578618553,
+        "status": "ok"
+      },
+      "z0|EWMA|N": {
+        "value": 4.0234375,
+        "rate": 0.008265420578618553,
+        "status": "ok"
+      },
+      "MH|R1|U": {
+        "value": -0.234375,
+        "rate": 0.008435109438799425,
+        "status": "ok"
+      },
+      "MH|R1|E": {
+        "value": 3.828125,
+        "rate": 0.008428573768646721,
+        "status": "ok"
+      },
+      "MH|R1|A": {
+        "value": 4.140625,
+        "rate": 0.00836456596679518,
+        "status": "ok"
+      },
+      "MH|R1|N": {
+        "value": 4.140625,
+        "rate": 0.008477829044189731,
+        "status": "ok"
+      },
+      "MH|R2|U": {
+        "value": -1.09375,
+        "rate": 0.008278644014801499,
+        "status": "ok"
+      },
+      "MH|R2|E": {
+        "value": 2.7734375,
+        "rate": 0.008490925452221437,
+        "status": "ok"
+      },
+      "MH|R2|A": {
+        "value": 3.046875,
+        "rate": 0.0083181647476642,
+        "status": "ok"
+      },
+      "MH|R2|N": {
+        "value": 2.96875,
+        "rate": 0.008414853334115877,
+        "status": "ok"
+      },
+      "MH|CUSUM|U": {
+        "value": 0.25390625,
+        "rate": 0.008273060601331034,
+        "status": "ok"
+      },
+      "MH|CUSUM|E": {
+        "value": 15.234375,
+        "rate": 0.008352879881595209,
+        "status": "ok"
+      },
+      "MH|CUSUM|A": {
+        "value": 17.96875,
+        "rate": 0.00821654336424577,
+        "status": "ok"
+      },
+      "MH|CUSUM|N": {
+        "value": 17.96875,
+        "rate": 0.00820385224366224,
+        "status": "ok"
+      },
+      "MH|EWMA|U": {
+        "value": 0.2734375,
+        "rate": 0.008391351058809964,
+        "status": "ok"
+      },
+      "MH|EWMA|E": {
+        "value": 5.46875,
+        "rate": 0.008422100818445107,
+        "status": "ok"
+      },
+      "MH|EWMA|A": {
+        "value": 5.9375,
+        "rate": 0.008391565506581917,
+        "status": "ok"
+      },
+      "MH|EWMA|N": {
+        "value": 5.9375,
+        "rate": 0.008268775656109513,
+        "status": "ok"
+      }
+    },
+    "cal60": {
+      "z0|R1|U": {
+        "value": -1.3568323274841987,
+        "rate": 0.016150866777621696,
+        "status": "discrete_limited"
+      },
+      "z0|R1|E": {
+        "value": 2.600000000002183,
+        "rate": 0.0161957404562585,
+        "status": "discrete_limited"
+      },
+      "z0|R1|A": {
+        "value": 3.4375,
+        "rate": 0.0164991162662208,
+        "status": "ok"
+      },
+      "z0|R1|N": {
+        "value": 3.4375,
+        "rate": 0.0164991162662208,
+        "status": "ok"
+      },
+      "z0|R2|U": {
+        "value": -2.599999999999909,
+        "rate": 0.01600745288672606,
+        "status": "discrete_limited"
+      },
+      "z0|R2|E": {
+        "value": 1.0000000000002274,
+        "rate": 0.015922096225675017,
+        "status": "discrete_limited"
+      },
+      "z0|R2|A": {
+        "value": 1.40625,
+        "rate": 0.016584730013210012,
+        "status": "ok"
+      },
+      "z0|R2|N": {
+        "value": 1.40625,
+        "rate": 0.016584730013210012,
+        "status": "ok"
+      },
+      "z0|CUSUM|U": {
+        "value": -0.830078125,
+        "rate": 0.016898212497955627,
+        "status": "ok"
+      },
+      "z0|CUSUM|E": {
+        "value": 3.22265625,
+        "rate": 0.01676822636038895,
+        "status": "ok"
+      },
+      "z0|CUSUM|A": {
+        "value": 4.8828125,
+        "rate": 0.016344403099072778,
+        "status": "ok"
+      },
+      "z0|CUSUM|N": {
+        "value": 4.8828125,
+        "rate": 0.016344403099072778,
+        "status": "ok"
+      },
+      "z0|EWMA|U": {
+        "value": -0.859375,
+        "rate": 0.016494770390739114,
+        "status": "ok"
+      },
+      "z0|EWMA|E": {
+        "value": 2.3828125,
+        "rate": 0.01688934206956678,
+        "status": "ok"
+      },
+      "z0|EWMA|A": {
+        "value": 3.0859375,
+        "rate": 0.016564594123478202,
+        "status": "ok"
+      },
+      "z0|EWMA|N": {
+        "value": 3.0859375,
+        "rate": 0.016564594123478202,
+        "status": "ok"
+      },
+      "MH|R1|U": {
+        "value": -0.791015625,
+        "rate": 0.016481457483864585,
+        "status": "ok"
+      },
+      "MH|R1|E": {
+        "value": 3.125,
+        "rate": 0.01681553571456879,
+        "status": "ok"
+      },
+      "MH|R1|A": {
+        "value": 3.4375,
+        "rate": 0.016372032492792888,
+        "status": "ok"
+      },
+      "MH|R1|N": {
+        "value": 3.4375,
+        "rate": 0.016613122164307652,
+        "status": "ok"
+      },
+      "MH|R2|U": {
+        "value": -1.591796875,
+        "rate": 0.01645847459585825,
+        "status": "ok"
+      },
+      "MH|R2|E": {
+        "value": 2.1875,
+        "rate": 0.016401927406788197,
+        "status": "ok"
+      },
+      "MH|R2|A": {
+        "value": 2.3828125,
+        "rate": 0.016866571801951998,
+        "status": "ok"
+      },
+      "MH|R2|N": {
+        "value": 2.34375,
+        "rate": 0.01650677761471902,
+        "status": "ok"
+      },
+      "MH|CUSUM|U": {
+        "value": -0.1953125,
+        "rate": 0.016530929124149406,
+        "status": "ok"
+      },
+      "MH|CUSUM|E": {
+        "value": 8.59375,
+        "rate": 0.016525309763692403,
+        "status": "ok"
+      },
+      "MH|CUSUM|A": {
+        "value": 10.15625,
+        "rate": 0.016479894975860512,
+        "status": "ok"
+      },
+      "MH|CUSUM|N": {
+        "value": 10.15625,
+        "rate": 0.01635394790181814,
+        "status": "ok"
+      },
+      "MH|EWMA|U": {
+        "value": -0.1953125,
+        "rate": 0.016824382948411078,
+        "status": "ok"
+      },
+      "MH|EWMA|E": {
+        "value": 4.140625,
+        "rate": 0.01638554687974738,
+        "status": "ok"
+      },
+      "MH|EWMA|A": {
+        "value": 4.53125,
+        "rate": 0.01671027295856344,
+        "status": "ok"
+      },
+      "MH|EWMA|N": {
+        "value": 4.53125,
+        "rate": 0.016436530482451073,
+        "status": "ok"
+      }
+    },
+    "strict": {
+      "z0|R1|U": {
+        "value": 0.390625,
+        "rate": 0.0018585860810010348,
+        "status": "ok"
+      },
+      "z0|R1|E": {
+        "value": 4.921875,
+        "rate": 0.0018395813192877187,
+        "status": "ok"
+      },
+      "z0|R1|A": {
+        "value": 6.015625,
+        "rate": 0.0018232396270833223,
+        "status": "ok"
+      },
+      "z0|R1|N": {
+        "value": 6.015625,
+        "rate": 0.0018232396270833223,
+        "status": "ok"
+      },
+      "z0|R2|U": {
+        "value": -1.5999999999996817,
+        "rate": 0.0017296584417110176,
+        "status": "discrete_limited"
+      },
+      "z0|R2|E": {
+        "value": 2.451171875,
+        "rate": 0.00183706157499137,
+        "status": "ok"
+      },
+      "z0|R2|A": {
+        "value": 3.0,
+        "rate": 0.0018387399163013354,
+        "status": "anchor_pinned"
+      },
+      "z0|R2|N": {
+        "value": 3.0078125,
+        "rate": 0.001826861189984727,
+        "status": "ok"
+      },
+      "z0|CUSUM|U": {
+        "value": -0.1171875,
+        "rate": 0.0018681470070607438,
+        "status": "ok"
+      },
+      "z0|CUSUM|E": {
+        "value": 15.234375,
+        "rate": 0.001813711944511871,
+        "status": "ok"
+      },
+      "z0|CUSUM|A": {
+        "value": 20.703125,
+        "rate": 0.0018584412184849785,
+        "status": "ok"
+      },
+      "z0|CUSUM|N": {
+        "value": 20.703125,
+        "rate": 0.0018584412184849785,
+        "status": "ok"
+      },
+      "z0|EWMA|U": {
+        "value": -0.048828125,
+        "rate": 0.0018351183533999306,
+        "status": "ok"
+      },
+      "z0|EWMA|E": {
+        "value": 5.390625,
+        "rate": 0.0018100163195438927,
+        "status": "ok"
+      },
+      "z0|EWMA|A": {
+        "value": 6.328125,
+        "rate": 0.001837725878688942,
+        "status": "ok"
+      },
+      "z0|EWMA|N": {
+        "value": 6.328125,
+        "rate": 0.001837725878688942,
+        "status": "ok"
+      },
+      "MH|R1|U": {
+        "value": 1.0546875,
+        "rate": 0.0018439547603274322,
+        "status": "ok"
+      },
+      "MH|R1|E": {
+        "value": 5.5859375,
+        "rate": 0.0018634170519172878,
+        "status": "ok"
+      },
+      "MH|R1|A": {
+        "value": 5.8203125,
+        "rate": 0.0018491292851932895,
+        "status": "ok"
+      },
+      "MH|R1|N": {
+        "value": 5.8203125,
+        "rate": 0.001861354234863301,
+        "status": "ok"
+      },
+      "MH|R2|U": {
+        "value": 0.078125,
+        "rate": 0.0018130512160025305,
+        "status": "ok"
+      },
+      "MH|R2|E": {
+        "value": 4.2578125,
+        "rate": 0.0018414882818465186,
+        "status": "ok"
+      },
+      "MH|R2|A": {
+        "value": 4.53125,
+        "rate": 0.001821451365009899,
+        "status": "ok"
+      },
+      "MH|R2|N": {
+        "value": 4.453125,
+        "rate": 0.0018090259644307995,
+        "status": "ok"
+      },
+      "MH|CUSUM|U": {
+        "value": 1.25,
+        "rate": 0.001872261368154443,
+        "status": "ok"
+      },
+      "MH|CUSUM|E": {
+        "value": 43.75,
+        "rate": 0.0018684368908491508,
+        "status": "ok"
+      },
+      "MH|CUSUM|A": {
+        "value": 49.21875,
+        "rate": 0.0018344762686256122,
+        "status": "ok"
+      },
+      "MH|CUSUM|N": {
+        "value": 50.0,
+        "rate": 0.001805520100158647,
+        "status": "ok"
+      },
+      "MH|EWMA|U": {
+        "value": 1.328125,
+        "rate": 0.0018416175174793303,
+        "status": "ok"
+      },
+      "MH|EWMA|E": {
+        "value": 8.828125,
+        "rate": 0.0018531131720045167,
+        "status": "ok"
+      },
+      "MH|EWMA|A": {
+        "value": 9.21875,
+        "rate": 0.0018424811573061026,
+        "status": "ok"
+      },
+      "MH|EWMA|N": {
+        "value": 9.21875,
+        "rate": 0.001812661675527847,
+        "status": "ok"
+      }
+    },
+    "U_nominal": {
+      "z0|R1|U": {
+        "value": null,
+        "rate": 0.0024047177665329055,
+        "status": "nominal"
+      },
+      "z0|R2|U": {
+        "value": null,
+        "rate": 7.257612054415576e-05,
+        "status": "nominal"
+      },
+      "z0|CUSUM|U": {
+        "value": null,
+        "rate": 0.0013854651035614884,
+        "status": "nominal"
+      },
+      "z0|EWMA|U": {
+        "value": null,
+        "rate": 0.0016323108309212518,
+        "status": "nominal"
+      },
+      "MH|R1|U": {
+        "value": null,
+        "rate": 0.006105138012891712,
+        "status": "nominal"
+      },
+      "MH|R2|U": {
+        "value": null,
+        "rate": 0.0019223822425637374,
+        "status": "nominal"
+      },
+      "MH|CUSUM|U": {
+        "value": null,
+        "rate": 0.012220014537650516,
+        "status": "nominal"
+      },
+      "MH|EWMA|U": {
+        "value": null,
+        "rate": 0.0125821573322814,
+        "status": "nominal"
+      }
+    },
+    "cal120_pair_EA_R2": {
+      "MH|R2|E": {
+        "value": 2.79296875,
+        "rate": 0.008410343827262587,
+        "status": "ok"
+      }
+    },
+    "cal120_pair_EU_R2": {
+      "MH|R2|E": {
+        "value": 2.79296875,
+        "rate": 0.008410343827262587,
+        "status": "ok"
+      }
+    },
+    "cal120_quietrecal": {
+      "z0|R1|U": {
+        "value": -0.9999999999996589,
+        "rate": 0.0,
+        "status": "discrete_limited"
+      },
+      "z0|R1|E": {
+        "value": 3.203125,
+        "rate": 0.0006189267809618123,
+        "status": "ok"
+      },
+      "z0|R1|A": {
+        "value": 3.866446639528931,
+        "rate": 0.0,
+        "status": "discrete_limited"
+      },
+      "z0|R1|N": {
+        "value": 3.866446639528931,
+        "rate": 0.0,
+        "status": "discrete_limited"
+      },
+      "z0|R2|U": {
+        "value": -2.2705078125,
+        "rate": 0.008495172529083685,
+        "status": "ok"
+      },
+      "z0|R2|E": {
+        "value": 1.5625,
+        "rate": 0.008327418933526625,
+        "status": "ok"
+      },
+      "z0|R2|A": {
+        "value": 1.7578125,
+        "rate": 0.00842027860828263,
+        "status": "ok"
+      },
+      "z0|R2|N": {
+        "value": 1.7578125,
+        "rate": 0.00842027860828263,
+        "status": "ok"
+      },
+      "z0|CUSUM|U": {
+        "value": -0.634765625,
+        "rate": 0.00838406297926858,
+        "status": "ok"
+      },
+      "z0|CUSUM|E": {
+        "value": 5.2734375,
+        "rate": 0.008283239416863977,
+        "status": "ok"
+      },
+      "z0|CUSUM|A": {
+        "value": 7.6171875,
+        "rate": 0.008452727811879219,
+        "status": "ok"
+      },
+      "z0|CUSUM|N": {
+        "value": 7.6171875,
+        "rate": 0.008452727811879219,
+        "status": "ok"
+      },
+      "z0|EWMA|U": {
+        "value": -0.6806320486407458,
+        "rate": 0.00016067698569974828,
+        "status": "discrete_limited"
+      },
+      "z0|EWMA|E": {
+        "value": 3.02734375,
+        "rate": 0.0007427121371541747,
+        "status": "ok"
+      },
+      "z0|EWMA|A": {
+        "value": 3.7109375,
+        "rate": 0.00016067698569974828,
+        "status": "ok"
+      },
+      "z0|EWMA|N": {
+        "value": 3.7109375,
+        "rate": 0.00016067698569974828,
+        "status": "ok"
+      },
+      "MH|R1|U": {
+        "value": -0.9993422134334651,
+        "rate": 0.0,
+        "status": "discrete_limited"
+      },
+      "MH|R1|E": {
+        "value": 3.200000000001637,
+        "rate": 4.777146132900205e-05,
+        "status": "discrete_limited"
+      },
+      "MH|R1|A": {
+        "value": 3.178776157556058,
+        "rate": 0.0,
+        "status": "discrete_limited"
+      },
+      "MH|R1|N": {
+        "value": 3.522191039410245,
+        "rate": 0.0,
+        "status": "discrete_limited"
+      },
+      "MH|R2|U": {
+        "value": -1.5838236142496953,
+        "rate": 0.0,
+        "status": "discrete_limited"
+      },
+      "MH|R2|E": {
+        "value": 2.4033310217282633,
+        "rate": 9.55429226580041e-05,
+        "status": "discrete_limited"
+      },
+      "MH|R2|A": {
+        "value": 2.776516802173319,
+        "rate": 0.0,
+        "status": "discrete_limited"
+      },
+      "MH|R2|N": {
+        "value": 2.5938113486108705,
+        "rate": 0.0,
+        "status": "discrete_limited"
+      },
+      "MH|CUSUM|U": {
+        "value": 0.25390625,
+        "rate": 0.008273060601331034,
+        "status": "ok"
+      },
+      "MH|CUSUM|E": {
+        "value": 15.234375,
+        "rate": 0.008352879881595209,
+        "status": "ok"
+      },
+      "MH|CUSUM|A": {
+        "value": 17.96875,
+        "rate": 0.00821654336424577,
+        "status": "ok"
+      },
+      "MH|CUSUM|N": {
+        "value": 17.96875,
+        "rate": 0.00820385224366224,
+        "status": "ok"
+      },
+      "MH|EWMA|U": {
+        "value": 0.22515553292123514,
+        "rate": 0.0,
+        "status": "discrete_limited"
+      },
+      "MH|EWMA|E": {
+        "value": 5.15625,
+        "rate": 0.00014331438398700616,
+        "status": "ok"
+      },
+      "MH|EWMA|A": {
+        "value": 5.519947858115302,
+        "rate": 4.990518015770037e-05,
+        "status": "discrete_limited"
+      },
+      "MH|EWMA|N": {
+        "value": 5.531130770996242,
+        "rate": 4.6801141947863526e-05,
+        "status": "discrete_limited"
+      }
+    },
+    "cal120_quietrecal_pair_EN_R1": {
+      "MH|R1|E": {
+        "value": null,
+        "rate": null,
+        "status": "not_calibratable"
+      }
+    },
+    "cal120_quietrecal_pair_EA_R1": {
+      "MH|R1|E": {
+        "value": null,
+        "rate": null,
+        "status": "not_calibratable"
+      }
+    },
+    "cal120_quietrecal_pair_EU_R1": {
+      "MH|R1|E": {
+        "value": null,
+        "rate": null,
+        "status": "not_calibratable"
+      }
+    },
+    "cal120_quietrecal_pair_EN_R2": {
+      "MH|R2|E": {
+        "value": null,
+        "rate": null,
+        "status": "not_calibratable"
+      }
+    },
+    "cal120_quietrecal_pair_EA_R2": {
+      "MH|R2|E": {
+        "value": null,
+        "rate": null,
+        "status": "not_calibratable"
+      }
+    },
+    "cal120_quietrecal_pair_EU_R2": {
+      "MH|R2|E": {
+        "value": null,
+        "rate": null,
+        "status": "not_calibratable"
+      }
+    },
+    "cal120_quietrecal_pair_AN_EWMA": {
+      "MH|EWMA|A": {
+        "value": 6.0827386445043885,
+        "rate": 0.0,
+        "status": "discrete_limited"
+      }
+    },
+    "cal120_quietrecal_pair_EN_EWMA": {
+      "MH|EWMA|E": {
+        "value": 7.7588024268425215,
+        "rate": 0.0,
+        "status": "discrete_limited"
+      }
+    },
+    "cal120_quietrecal_pair_EA_EWMA": {
+      "MH|EWMA|E": {
+        "value": 5.7565550301023904,
+        "rate": 4.777146132900205e-05,
+        "status": "discrete_limited"
+      }
+    },
+    "cal120_quietrecal_pair_NU_EWMA": {
+      "MH|EWMA|N": {
+        "value": null,
+        "rate": null,
+        "status": "not_calibratable"
+      }
+    },
+    "cal120_quietrecal_pair_AU_EWMA": {
+      "MH|EWMA|A": {
+        "value": null,
+        "rate": null,
+        "status": "not_calibratable"
+      }
+    },
+    "cal120_quietrecal_pair_EU_EWMA": {
+      "MH|EWMA|E": {
+        "value": null,
+        "rate": null,
+        "status": "not_calibratable"
+      }
+    }
+  },
+  "calibration_status_counts": [
+    {
+      "operating_point": "U_nominal",
+      "status": "nominal",
+      "n": 8
+    },
+    {
+      "operating_point": "cal120",
+      "status": "discrete_limited",
+      "n": 1
+    },
+    {
+      "operating_point": "cal120",
+      "status": "ok",
+      "n": 31
+    },
+    {
+      "operating_point": "cal120_pair_EA_R2",
+      "status": "ok",
+      "n": 1
+    },
+    {
+      "operating_point": "cal120_pair_EU_R2",
+      "status": "ok",
+      "n": 1
+    },
+    {
+      "operating_point": "cal120_quietrecal",
+      "status": "discrete_limited",
+      "n": 15
+    },
+    {
+      "operating_point": "cal120_quietrecal",
+      "status": "ok",
+      "n": 5
+    },
+    {
+      "operating_point": "cal120_quietrecal_pair_AN_EWMA",
+      "status": "discrete_limited",
+      "n": 1
+    },
+    {
+      "operating_point": "cal120_quietrecal_pair_AU_EWMA",
+      "status": "not_calibratable",
+      "n": 1
+    },
+    {
+      "operating_point": "cal120_quietrecal_pair_EA_EWMA",
+      "status": "discrete_limited",
+      "n": 1
+    },
+    {
+      "operating_point": "cal120_quietrecal_pair_EA_R1",
+      "status": "not_calibratable",
+      "n": 1
+    },
+    {
+      "operating_point": "cal120_quietrecal_pair_EA_R2",
+      "status": "not_calibratable",
+      "n": 1
+    },
+    {
+      "operating_point": "cal120_quietrecal_pair_EN_EWMA",
+      "status": "discrete_limited",
+      "n": 1
+    },
+    {
+      "operating_point": "cal120_quietrecal_pair_EN_R1",
+      "status": "not_calibratable",
+      "n": 1
+    },
+    {
+      "operating_point": "cal120_quietrecal_pair_EN_R2",
+      "status": "not_calibratable",
+      "n": 1
+    },
+    {
+      "operating_point": "cal120_quietrecal_pair_EU_EWMA",
+      "status": "not_calibratable",
+      "n": 1
+    },
+    {
+      "operating_point": "cal120_quietrecal_pair_EU_R1",
+      "status": "not_calibratable",
+      "n": 1
+    },
+    {
+      "operating_point": "cal120_quietrecal_pair_EU_R2",
+      "status": "not_calibratable",
+      "n": 1
+    },
+    {
+      "operating_point": "cal120_quietrecal_pair_NU_EWMA",
+      "status": "not_calibratable",
+      "n": 1
+    },
+    {
+      "operating_point": "cal120_tercile",
+      "status": "discrete_limited",
+      "n": 13
+    },
+    {
+      "operating_point": "cal120_tercile",
+      "status": "ok",
+      "n": 83
+    },
+    {
+      "operating_point": "cal60",
+      "status": "discrete_limited",
+      "n": 4
+    },
+    {
+      "operating_point": "cal60",
+      "status": "ok",
+      "n": 28
+    },
+    {
+      "operating_point": "strict",
+      "status": "anchor_pinned",
+      "n": 1
+    },
+    {
+      "operating_point": "strict",
+      "status": "discrete_limited",
+      "n": 1
+    },
+    {
+      "operating_point": "strict",
+      "status": "ok",
+      "n": 30
+    }
+  ],
+  "quiet_month_check": [
+    {
+      "input": "z0",
+      "chart": "R1",
+      "arm": "U",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0,
+      "real_quiet_alarms": 0,
+      "real_quiet_months": 18671,
+      "sim_quiet_rate": 3.331954431287617e-05,
+      "ratio_real_over_sim": 0.0,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 3.331954431287617e-05,
+      "recal_value": -0.9999999999996589,
+      "recal_achieved_real_quiet_rate": 0.0,
+      "recal_status": "discrete_limited"
+    },
+    {
+      "input": "z0",
+      "chart": "R1",
+      "arm": "E",
+      "calibration_status": "discrete_limited",
+      "real_quiet_rate": 0.0004951414247694498,
+      "real_quiet_alarms": 8,
+      "real_quiet_months": 16157,
+      "sim_quiet_rate": 0.0006162163713935403,
+      "ratio_real_over_sim": 0.8035187764481395,
+      "outside_0.5_2": false,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 0.0006162163713935403,
+      "recal_value": 3.203125,
+      "recal_achieved_real_quiet_rate": 0.0006189267809618123,
+      "recal_status": "ok"
+    },
+    {
+      "input": "z0",
+      "chart": "R1",
+      "arm": "A",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0,
+      "real_quiet_alarms": 0,
+      "real_quiet_months": 18671,
+      "sim_quiet_rate": 3.360191333247681e-05,
+      "ratio_real_over_sim": 0.0,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 3.360191333247681e-05,
+      "recal_value": 3.866446639528931,
+      "recal_achieved_real_quiet_rate": 0.0,
+      "recal_status": "discrete_limited"
+    },
+    {
+      "input": "z0",
+      "chart": "R1",
+      "arm": "N",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0,
+      "real_quiet_alarms": 0,
+      "real_quiet_months": 18671,
+      "sim_quiet_rate": 3.360191333247681e-05,
+      "ratio_real_over_sim": 0.0,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 3.360191333247681e-05,
+      "recal_value": 3.866446639528931,
+      "recal_achieved_real_quiet_rate": 0.0,
+      "recal_status": "discrete_limited"
+    },
+    {
+      "input": "z0",
+      "chart": "R2",
+      "arm": "U",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.000749825933265492,
+      "real_quiet_alarms": 14,
+      "real_quiet_months": 18671,
+      "sim_quiet_rate": 0.0010868383564428844,
+      "ratio_real_over_sim": 0.6899148606786375,
+      "outside_0.5_2": false,
+      "status": "ok"
+    },
+    {
+      "input": "z0",
+      "chart": "R2",
+      "arm": "E",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0009283901714427183,
+      "real_quiet_alarms": 15,
+      "real_quiet_months": 16157,
+      "sim_quiet_rate": 0.0013279028848339671,
+      "ratio_real_over_sim": 0.6991401118605135,
+      "outside_0.5_2": false,
+      "status": "ok"
+    },
+    {
+      "input": "z0",
+      "chart": "R2",
+      "arm": "A",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0009640619141984896,
+      "real_quiet_alarms": 18,
+      "real_quiet_months": 18671,
+      "sim_quiet_rate": 0.0010591661925220212,
+      "ratio_real_over_sim": 0.9102083516307529,
+      "outside_0.5_2": false,
+      "status": "ok"
+    },
+    {
+      "input": "z0",
+      "chart": "R2",
+      "arm": "N",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0009640619141984896,
+      "real_quiet_alarms": 18,
+      "real_quiet_months": 18671,
+      "sim_quiet_rate": 0.0010591661925220212,
+      "ratio_real_over_sim": 0.9102083516307529,
+      "outside_0.5_2": false,
+      "status": "ok"
+    },
+    {
+      "input": "z0",
+      "chart": "CUSUM",
+      "arm": "U",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0004820309570992448,
+      "real_quiet_alarms": 9,
+      "real_quiet_months": 18671,
+      "sim_quiet_rate": 0.0005130645086143729,
+      "ratio_real_over_sim": 0.9395133535957495,
+      "outside_0.5_2": false,
+      "status": "ok"
+    },
+    {
+      "input": "z0",
+      "chart": "CUSUM",
+      "arm": "E",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0009902828495388996,
+      "real_quiet_alarms": 16,
+      "real_quiet_months": 16157,
+      "sim_quiet_rate": 0.0008395363889787398,
+      "ratio_real_over_sim": 1.1795591740145253,
+      "outside_0.5_2": false,
+      "status": "ok"
+    },
+    {
+      "input": "z0",
+      "chart": "CUSUM",
+      "arm": "A",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.00032135397139949656,
+      "real_quiet_alarms": 6,
+      "real_quiet_months": 18671,
+      "sim_quiet_rate": 0.00046082623998825345,
+      "ratio_real_over_sim": 0.6973430406386752,
+      "outside_0.5_2": false,
+      "status": "ok"
+    },
+    {
+      "input": "z0",
+      "chart": "CUSUM",
+      "arm": "N",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.00032135397139949656,
+      "real_quiet_alarms": 6,
+      "real_quiet_months": 18671,
+      "sim_quiet_rate": 0.00046082623998825345,
+      "ratio_real_over_sim": 0.6973430406386752,
+      "outside_0.5_2": false,
+      "status": "ok"
+    },
+    {
+      "input": "z0",
+      "chart": "EWMA",
+      "arm": "U",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.00016067698569974828,
+      "real_quiet_alarms": 3,
+      "real_quiet_months": 18671,
+      "sim_quiet_rate": 0.00019765831372045185,
+      "ratio_real_over_sim": 0.8129027445159415,
+      "outside_0.5_2": false,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 0.00019765831372045185,
+      "recal_value": -0.6806320486407458,
+      "recal_achieved_real_quiet_rate": 0.00016067698569974828,
+      "recal_status": "discrete_limited"
+    },
+    {
+      "input": "z0",
+      "chart": "EWMA",
+      "arm": "E",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0004951414247694498,
+      "real_quiet_alarms": 8,
+      "real_quiet_months": 16157,
+      "sim_quiet_rate": 0.000733718084682016,
+      "ratio_real_over_sim": 0.6748387904109489,
+      "outside_0.5_2": false,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 0.000733718084682016,
+      "recal_value": 3.02734375,
+      "recal_achieved_real_quiet_rate": 0.0007427121371541747,
+      "recal_status": "ok"
+    },
+    {
+      "input": "z0",
+      "chart": "EWMA",
+      "arm": "A",
+      "calibration_status": "ok",
+      "real_quiet_rate": 5.355899523324943e-05,
+      "real_quiet_alarms": 1,
+      "real_quiet_months": 18671,
+      "sim_quiet_rate": 0.00015897375803516342,
+      "ratio_real_over_sim": 0.3369046306460385,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 0.00015897375803516342,
+      "recal_value": 3.7109375,
+      "recal_achieved_real_quiet_rate": 0.00016067698569974828,
+      "recal_status": "ok"
+    },
+    {
+      "input": "z0",
+      "chart": "EWMA",
+      "arm": "N",
+      "calibration_status": "ok",
+      "real_quiet_rate": 5.355899523324943e-05,
+      "real_quiet_alarms": 1,
+      "real_quiet_months": 18671,
+      "sim_quiet_rate": 0.00015897375803516342,
+      "ratio_real_over_sim": 0.3369046306460385,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 0.00015897375803516342,
+      "recal_value": 3.7109375,
+      "recal_achieved_real_quiet_rate": 0.00016067698569974828,
+      "recal_status": "ok"
+    },
+    {
+      "input": "MH",
+      "chart": "R1",
+      "arm": "U",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0,
+      "real_quiet_alarms": 0,
+      "real_quiet_months": 21367,
+      "sim_quiet_rate": 2.2467612935952824e-06,
+      "ratio_real_over_sim": 0.0,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 2.2467612935952824e-06,
+      "recal_value": -0.9993422134334651,
+      "recal_achieved_real_quiet_rate": 0.0,
+      "recal_status": "discrete_limited"
+    },
+    {
+      "input": "MH",
+      "chart": "R1",
+      "arm": "E",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0,
+      "real_quiet_alarms": 0,
+      "real_quiet_months": 20933,
+      "sim_quiet_rate": 4.9966145387207037e-05,
+      "ratio_real_over_sim": 0.0,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 4.9966145387207037e-05,
+      "recal_value": 3.200000000001637,
+      "recal_achieved_real_quiet_rate": 4.777146132900205e-05,
+      "recal_status": "discrete_limited"
+    },
+    {
+      "input": "MH",
+      "chart": "R1",
+      "arm": "A",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0,
+      "real_quiet_alarms": 0,
+      "real_quiet_months": 20038,
+      "sim_quiet_rate": 6.0531763648202025e-06,
+      "ratio_real_over_sim": 0.0,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 6.0531763648202025e-06,
+      "recal_value": 3.178776157556058,
+      "recal_achieved_real_quiet_rate": 0.0,
+      "recal_status": "discrete_limited"
+    },
+    {
+      "input": "MH",
+      "chart": "R1",
+      "arm": "N",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0,
+      "real_quiet_alarms": 0,
+      "real_quiet_months": 21367,
+      "sim_quiet_rate": 7.988484599449893e-06,
+      "ratio_real_over_sim": 0.0,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 7.988484599449893e-06,
+      "recal_value": 3.522191039410245,
+      "recal_achieved_real_quiet_rate": 0.0,
+      "recal_status": "discrete_limited"
+    },
+    {
+      "input": "MH",
+      "chart": "R2",
+      "arm": "U",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0,
+      "real_quiet_alarms": 0,
+      "real_quiet_months": 21367,
+      "sim_quiet_rate": 1.5477688911434166e-05,
+      "ratio_real_over_sim": 0.0,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 1.5477688911434166e-05,
+      "recal_value": -1.5838236142496953,
+      "recal_achieved_real_quiet_rate": 0.0,
+      "recal_status": "discrete_limited"
+    },
+    {
+      "input": "MH",
+      "chart": "R2",
+      "arm": "E",
+      "calibration_status": "ok",
+      "real_quiet_rate": 4.777146132900205e-05,
+      "real_quiet_alarms": 1,
+      "real_quiet_months": 20933,
+      "sim_quiet_rate": 0.00010554073566481486,
+      "ratio_real_over_sim": 0.4526352884323137,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 0.00010554073566481486,
+      "recal_value": 2.4033310217282633,
+      "recal_achieved_real_quiet_rate": 9.55429226580041e-05,
+      "recal_status": "discrete_limited"
+    },
+    {
+      "input": "MH",
+      "chart": "R2",
+      "arm": "A",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0,
+      "real_quiet_alarms": 0,
+      "real_quiet_months": 20038,
+      "sim_quiet_rate": 2.710770285115134e-05,
+      "ratio_real_over_sim": 0.0,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 2.710770285115134e-05,
+      "recal_value": 2.776516802173319,
+      "recal_achieved_real_quiet_rate": 0.0,
+      "recal_status": "discrete_limited"
+    },
+    {
+      "input": "MH",
+      "chart": "R2",
+      "arm": "N",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0,
+      "real_quiet_alarms": 0,
+      "real_quiet_months": 21367,
+      "sim_quiet_rate": 3.694674127245575e-05,
+      "ratio_real_over_sim": 0.0,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 3.694674127245575e-05,
+      "recal_value": 2.5938113486108705,
+      "recal_achieved_real_quiet_rate": 0.0,
+      "recal_status": "discrete_limited"
+    },
+    {
+      "input": "MH",
+      "chart": "CUSUM",
+      "arm": "U",
+      "calibration_status": "ok",
+      "real_quiet_rate": 4.6801141947863526e-05,
+      "real_quiet_alarms": 1,
+      "real_quiet_months": 21367,
+      "sim_quiet_rate": 4.493522587190565e-05,
+      "ratio_real_over_sim": 1.0415245731995861,
+      "outside_0.5_2": false,
+      "status": "ok"
+    },
+    {
+      "input": "MH",
+      "chart": "CUSUM",
+      "arm": "E",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0007165719199350308,
+      "real_quiet_alarms": 15,
+      "real_quiet_months": 20933,
+      "sim_quiet_rate": 0.000625086675966488,
+      "ratio_real_over_sim": 1.146356093460305,
+      "outside_0.5_2": false,
+      "status": "ok"
+    },
+    {
+      "input": "MH",
+      "chart": "CUSUM",
+      "arm": "A",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.00039924144126160294,
+      "real_quiet_alarms": 8,
+      "real_quiet_months": 20038,
+      "sim_quiet_rate": 0.0005682090335498616,
+      "ratio_real_over_sim": 0.7026312812511253,
+      "outside_0.5_2": false,
+      "status": "ok"
+    },
+    {
+      "input": "MH",
+      "chart": "CUSUM",
+      "arm": "N",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.00042121027753077173,
+      "real_quiet_alarms": 9,
+      "real_quiet_months": 21367,
+      "sim_quiet_rate": 0.0005429673126188599,
+      "ratio_real_over_sim": 0.7757562338314158,
+      "outside_0.5_2": false,
+      "status": "ok"
+    },
+    {
+      "input": "MH",
+      "chart": "EWMA",
+      "arm": "U",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.0,
+      "real_quiet_alarms": 0,
+      "real_quiet_months": 21367,
+      "sim_quiet_rate": 1.5228048767701358e-05,
+      "ratio_real_over_sim": 0.0,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 1.5228048767701358e-05,
+      "recal_value": 0.22515553292123514,
+      "recal_achieved_real_quiet_rate": 0.0,
+      "recal_status": "discrete_limited"
+    },
+    {
+      "input": "MH",
+      "chart": "EWMA",
+      "arm": "E",
+      "calibration_status": "ok",
+      "real_quiet_rate": 4.777146132900205e-05,
+      "real_quiet_alarms": 1,
+      "real_quiet_months": 20933,
+      "sim_quiet_rate": 0.00014530970852402045,
+      "ratio_real_over_sim": 0.3287561568613647,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 0.00014530970852402045,
+      "recal_value": 5.15625,
+      "recal_achieved_real_quiet_rate": 0.00014331438398700616,
+      "recal_status": "ok"
+    },
+    {
+      "input": "MH",
+      "chart": "EWMA",
+      "arm": "A",
+      "calibration_status": "ok",
+      "real_quiet_rate": 0.00014971554047310111,
+      "real_quiet_alarms": 3,
+      "real_quiet_months": 20038,
+      "sim_quiet_rate": 5.2636316215827844e-05,
+      "ratio_real_over_sim": 2.844339255414712,
+      "outside_0.5_2": true,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 5.2636316215827844e-05,
+      "recal_value": 5.519947858115302,
+      "recal_achieved_real_quiet_rate": 4.990518015770037e-05,
+      "recal_status": "discrete_limited"
+    },
+    {
+      "input": "MH",
+      "chart": "EWMA",
+      "arm": "N",
+      "calibration_status": "ok",
+      "real_quiet_rate": 4.6801141947863526e-05,
+      "real_quiet_alarms": 1,
+      "real_quiet_months": 21367,
+      "sim_quiet_rate": 5.941435420840858e-05,
+      "ratio_real_over_sim": 0.7877076604030483,
+      "outside_0.5_2": false,
+      "status": "ok",
+      "chart_recalibrated": true,
+      "recal_target": 5.941435420840858e-05,
+      "recal_value": 5.531130770996242,
+      "recal_achieved_real_quiet_rate": 4.6801141947863526e-05,
+      "recal_status": "discrete_limited"
+    }
+  ],
+  "timings_seconds": {
+    "load": 27.759978771209717,
+    "incontrol_fit": 1.1181271076202393,
+    "simulation": 25.988224267959595,
+    "calibration": 123.0567455291748,
+    "per_stream_rates": 3.181939125061035,
+    "sweep": 4.406275749206543,
+    "injection_replays": 118.80344009399414,
+    "summaries_bootstrap": 8.92885136604309
+  },
+  "implementation_choices": [
+    "Streams: rebuilt with the rules and order of 05_case_studies.py (groupby order of make, component family; >= 60 severe complaints, then >= 30 in some 24-month window); 371 and 214 asserted.",
+    "Monitored rule: z(0) uses the sum over k of the h = 0 baseline values (U raw at T*, E own delay 0, A and N chain-ladder nowcasts, so A and N share the z(0) mask); MH uses the sum over k of S_k (A: F_h-weighted). Masks are per arm and input; they do not depend on the chart.",
+    "Calibration: tolerance |rate/target - 1| <= 0.02; brackets [0, 20] for L, [0, 50] for CUSUM H, [-20, 20] for the U shift; bisection until within tolerance or bracket width <= 1e-12 x max(1, |hi|); Amendment 1 item 2 discrete-limited rule and test for every calibration.",
+    "Strict operating point: anchor A, R2, z(0) pinned at L = 3 (status anchor_pinned); every other chart-arm, including N on the identical z(0) series, calibrated to that rate.",
+    "Secondary target 1/60: calibrated; sweep and injection results reported (supplement).",
+    "In-control level l_j(y) = (sum of retained developed counts over the existing months of years y-1..y+1 within 1999-01..2023-06) / (sum of s(m) over the same months), Section 13 item 6; 2023 contributes only its existing months January-June to both sums, so the Section 5 'twice its January to June total' rule is superseded by the 13.6 formula. The same formula is used in the first fit (all months retained).",
+    "Pearson residuals computed for all 294 months 1999-01..2023-06 with the first-fit mu and phi0; months with mu = 0 have residual 0 (never excluded); exclusion is one-sided (> 3). phi refit by moments over retained months in 2005-01..2019-12.",
+    "Stream delay pool for cohort t: stream severe consumer complaints in the build_triangle set (valid delay 0..36) with cohort in [t-12, t+12], cohorts <= 2023-06; fewer than 30 -> national severe consumer complaints of cohort t.",
+    "Simulated histories: one generator (seed 20261130), streams in sweep order; per stream gamma-Poisson counts (200 x 294), then multinomial delays cohort by cohort.",
+    "Stream-size terciles: rank-based thirds of the mean developed monthly count 2005-2019. Tercile calibration: per tercile at 1/120; a chart-arm not calibratable in a tercile makes that tercile's hosts unavailable (excluded, not counted as misses) for that arm.",
+    "Quiet months: sample sd (ddof 1), bounds inclusive, no floor; simulated quiet months use the simulated developed counts. Quiet-month alarm rate = alarms in quiet monitored months / quiet monitored months, chart states carried through all months.",
+    "Quiet-month recalibration (Amendment 1 item 6): a 'chart' is chart x input; if any arm triggers, all four arms are recalibrated on the 214 real streams' quiet monitored months, each to its own simulated quiet-month rate, with the same bisection and discrete-limited rule.",
+    "Item 4 (unequal achieved rates): applied to the primary family (MH, 1/120, delta = 1 cells; the recalibrated threshold is shared across shapes). Under the 1/120 calibration the achieved rates are simulated in-control rates and X is recalibrated on the simulated histories to Y's achieved rate; under the quiet-month recalibration the achieved rates are real quiet-month rates and X is recalibrated on real quiet months. The recalibrated X uses its own uninjected replay for attribution and the clean set of the base calibration.",
+    "Claim value per primary cell and ordered pair: 'not evaluable' if an arm is not calibratable or no clean unit exists or the item 4 recalibration fails; if the chart needs the second calibration and it is not evaluable there while the first gives a gain, 'not evaluable under the second calibration'; otherwise True/False (gain must hold under both calibrations).",
+    "Abstract branch: formed on primary cells where both N_over_A and A_over_N are evaluable; their number is stated.",
+    "Comparisons with U at nominal: rules (a)-(d) reported descriptively (no item 4, no claim).",
+    "Case studies: charts run from 2005-01 over the full period; all alarm months, the monitored masks and the in-window alarms are saved.",
+    "Injection onsets: one generator (seed 20261125), 3 onsets per host in sweep order, rng.choice without replacement over 2008-01..2021-06.",
+    "Injected complaints: one generator (seed 20261132), loop host, onset, shape (step, ramp), realization, k; Poisson count for delta = 2, delays drawn with replacement from the national severe consumer complaints of the cohort (valid delay 0..36), then a uniform u per complaint: level 0.5 if u < 0.25, level 1 if u < 0.5, else level 2 (delta = 0.5 uses level 0.5; delta = 1 levels 0.5 and 1; delta = 2 all). Saved as parquet (injected_complaints.parquet).",
+    "Uninjected replay = the real stream (sweep) at the same thresholds; replays are full-period (2005-01..2023-06) recomputations from the injected triangles.",
+    "Clean set per operating point and chart x input: (host, onset) units with no uninjected alarm in [onset, onset+11] for any calibratable arm (Amendment 1 item 5). For the U nominal comparisons the arms are U at nominal and E, A, N at their 1/120 thresholds.",
+    "Averaging and intervals as Amendment 1 item 7; median and mean delay among detections pooled over unit-realizations.",
+    "Bootstrap: one host-resample matrix of 10,000 (seed 20261131) for the 1 - 0.05/8 percentile intervals of every cell, and one of 2,000 (seed 20261131, separate generator) for the 95% intervals; the same matrices for all cells and pairs.",
+    "Alarms before onset: mean number of sweep alarms from 2005-01 to onset-1 per (host, onset) unit, and the share of units with an alarm in [onset-12, onset-1].",
+    "z(0) of arm A uses the stored z(0) series of arm N (identity); calibration shared with N (except the strict anchor)."
+  ],
+  "outputs": [
+    "calibration_thresholds.csv",
+    "case_study_alarm_months.csv",
+    "case_study_alarms.csv",
+    "case_study_monitored_masks.csv",
+    "claim_rules_primary.csv",
+    "incontrol_model.csv",
+    "incontrol_streams.csv",
+    "injected_complaints.parquet",
+    "injection_alarms_before_onset.csv",
+    "injection_first_alarms_U_nominal.parquet",
+    "injection_first_alarms_cal120.parquet",
+    "injection_first_alarms_cal120_pair_EA_R2.parquet",
+    "injection_first_alarms_cal120_pair_EU_R2.parquet",
+    "injection_first_alarms_cal120_quietrecal.parquet",
+    "injection_first_alarms_cal120_quietrecal_pair_AN_EWMA.parquet",
+    "injection_first_alarms_cal120_quietrecal_pair_EA_EWMA.parquet",
+    "injection_first_alarms_cal120_quietrecal_pair_EN_EWMA.parquet",
+    "injection_first_alarms_cal120_tercile.parquet",
+    "injection_first_alarms_cal60.parquet",
+    "injection_onsets.csv",
+    "injection_pairs.csv",
+    "injection_summary_all.csv",
+    "injection_summary_by_tercile.csv",
+    "injection_summary_clean.csv",
+    "monitoring_run.log",
+    "quiet_month_check.csv",
+    "sim_checks.json",
+    "sim_m4_detection.csv",
+    "sim_m4_run.log",
+    "sim_m4_thresholds.csv",
+    "sim_rates_per_stream.csv",
+    "sweep_alarm_months.csv",
+    "sweep_inputs.csv",
+    "sweep_metrics.csv",
+    "sweep_monitored_masks.csv"
+  ],
+  "run_seconds_total": 326.7507212162018
+}

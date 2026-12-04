@@ -1,0 +1,2 @@
+"origin","stream","mult","rung","secs","converged","dec_max_rhat","dec_min_ess","r_rhat","r_ess","r_median","beta_max_rhat","beta_min_ess","beta_fail_share","excluded","first_secs","started","finished","error"
+"2021-01","severe",1,13334,862.208344936371,TRUE,1.00228045814289,1336.19983968557,1.0008997506502,4292.61988874897,27.6783982627314,1.13590659971695,20.2823141047047,0.756756756756757,FALSE,NA,"2026-11-24 00:13:51","2026-11-24 00:28:18",FALSE

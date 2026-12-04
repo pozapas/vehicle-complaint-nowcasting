@@ -1,0 +1,667 @@
+stream,month,monitored_z0_U,monitored_z0_E,monitored_z0_A,monitored_z0_N,monitored_MH_U,monitored_MH_E,monitored_MH_A,monitored_MH_N
+Hyundai/Kia engine fires,2005-01,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2005-02,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2005-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2005-04,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2005-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2005-06,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2005-07,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2005-08,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2005-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2005-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2005-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2005-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2006-01,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2006-02,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2006-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2006-04,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2006-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2006-06,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2006-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2006-08,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2006-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2006-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2006-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2006-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2007-01,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2007-02,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2007-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2007-04,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2007-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2007-06,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2007-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2007-08,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2007-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2007-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2007-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2007-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2008-01,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2008-02,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2008-03,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2008-04,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2008-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2008-06,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2008-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2008-08,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2008-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2008-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2008-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2008-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2009-01,False,False,False,False,True,True,True,True
+Hyundai/Kia engine fires,2009-02,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2009-03,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2009-04,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2009-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2009-06,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2009-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2009-08,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2009-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2009-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2009-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2009-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2010-01,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2010-02,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2010-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2010-04,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2010-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2010-06,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2010-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2010-08,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2010-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2010-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2010-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2010-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2011-01,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2011-02,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2011-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2011-04,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2011-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2011-06,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2011-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2011-08,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2011-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2011-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2011-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2011-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2012-01,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2012-02,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2012-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2012-04,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2012-05,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2012-06,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2012-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2012-08,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2012-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2012-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2012-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2012-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2013-01,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2013-02,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2013-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2013-04,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2013-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2013-06,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2013-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2013-08,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2013-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2013-10,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2013-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2013-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2014-01,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2014-02,True,False,True,True,True,True,True,True
+Hyundai/Kia engine fires,2014-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2014-04,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2014-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2014-06,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2014-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2014-08,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2014-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2014-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2014-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2014-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2015-01,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2015-02,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2015-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2015-04,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2015-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2015-06,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2015-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2015-08,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2015-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2015-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2015-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2015-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2016-01,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2016-02,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2016-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2016-04,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2016-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2016-06,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2016-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2016-08,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2016-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2016-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2016-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2016-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2017-01,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2017-02,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2017-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2017-04,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2017-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2017-06,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2017-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2017-08,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2017-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2017-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2017-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2017-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2018-01,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2018-02,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2018-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2018-04,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2018-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2018-06,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2018-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2018-08,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2018-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2018-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2018-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2018-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2019-01,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2019-02,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2019-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2019-04,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2019-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2019-06,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2019-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2019-08,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2019-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2019-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2019-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2019-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2020-01,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2020-02,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2020-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2020-04,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2020-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2020-06,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2020-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2020-08,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2020-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2020-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2020-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2020-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2021-01,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2021-02,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2021-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2021-04,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2021-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2021-06,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2021-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2021-08,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2021-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2021-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2021-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2021-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2022-01,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2022-02,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2022-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2022-04,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2022-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2022-06,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2022-07,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2022-08,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2022-09,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2022-10,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2022-11,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2022-12,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2023-01,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2023-02,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2023-03,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2023-04,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2023-05,True,True,True,True,True,True,True,True
+Hyundai/Kia engine fires,2023-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2005-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2005-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2005-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2005-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2005-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2005-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2005-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2005-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2005-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2005-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2005-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2005-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2006-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2006-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2006-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2006-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2006-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2006-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2006-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2006-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2006-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2006-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2006-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2006-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2007-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2007-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2007-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2007-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2007-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2007-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2007-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2007-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2007-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2007-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2007-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2007-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2008-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2008-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2008-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2008-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2008-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2008-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2008-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2008-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2008-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2008-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2008-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2008-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2009-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2009-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2009-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2009-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2009-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2009-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2009-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2009-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2009-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2009-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2009-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2009-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2010-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2010-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2010-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2010-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2010-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2010-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2010-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2010-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2010-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2010-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2010-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2010-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2011-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2011-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2011-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2011-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2011-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2011-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2011-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2011-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2011-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2011-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2011-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2011-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2012-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2012-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2012-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2012-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2012-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2012-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2012-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2012-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2012-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2012-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2012-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2012-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2013-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2013-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2013-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2013-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2013-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2013-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2013-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2013-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2013-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2013-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2013-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2013-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2014-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2014-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2014-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2014-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2014-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2014-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2014-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2014-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2014-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2014-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2014-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2014-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2015-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2015-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2015-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2015-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2015-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2015-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2015-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2015-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2015-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2015-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2015-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2015-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2016-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2016-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2016-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2016-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2016-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2016-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2016-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2016-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2016-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2016-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2016-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2016-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2017-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2017-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2017-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2017-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2017-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2017-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2017-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2017-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2017-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2017-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2017-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2017-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2018-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2018-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2018-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2018-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2018-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2018-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2018-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2018-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2018-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2018-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2018-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2018-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2019-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2019-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2019-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2019-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2019-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2019-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2019-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2019-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2019-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2019-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2019-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2019-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2020-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2020-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2020-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2020-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2020-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2020-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2020-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2020-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2020-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2020-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2020-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2020-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2021-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2021-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2021-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2021-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2021-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2021-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2021-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2021-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2021-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2021-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2021-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2021-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2022-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2022-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2022-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2022-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2022-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2022-06,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2022-07,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2022-08,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2022-09,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2022-10,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2022-11,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2022-12,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2023-01,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2023-02,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2023-03,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2023-04,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2023-05,True,True,True,True,True,True,True,True
+Chevrolet Bolt battery fires,2023-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2005-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2005-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2005-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2005-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2005-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2005-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2005-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2005-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2005-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2005-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2005-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2005-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2006-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2006-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2006-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2006-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2006-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2006-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2006-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2006-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2006-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2006-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2006-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2006-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2007-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2007-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2007-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2007-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2007-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2007-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2007-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2007-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2007-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2007-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2007-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2007-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2008-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2008-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2008-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2008-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2008-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2008-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2008-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2008-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2008-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2008-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2008-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2008-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2009-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2009-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2009-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2009-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2009-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2009-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2009-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2009-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2009-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2009-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2009-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2009-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2010-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2010-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2010-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2010-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2010-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2010-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2010-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2010-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2010-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2010-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2010-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2010-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2011-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2011-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2011-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2011-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2011-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2011-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2011-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2011-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2011-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2011-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2011-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2011-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2012-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2012-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2012-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2012-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2012-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2012-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2012-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2012-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2012-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2012-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2012-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2012-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2013-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2013-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2013-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2013-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2013-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2013-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2013-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2013-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2013-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2013-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2013-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2013-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2014-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2014-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2014-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2014-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2014-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2014-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2014-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2014-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2014-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2014-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2014-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2014-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2015-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2015-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2015-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2015-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2015-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2015-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2015-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2015-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2015-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2015-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2015-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2015-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2016-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2016-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2016-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2016-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2016-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2016-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2016-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2016-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2016-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2016-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2016-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2016-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2017-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2017-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2017-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2017-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2017-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2017-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2017-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2017-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2017-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2017-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2017-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2017-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2018-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2018-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2018-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2018-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2018-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2018-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2018-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2018-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2018-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2018-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2018-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2018-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2019-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2019-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2019-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2019-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2019-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2019-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2019-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2019-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2019-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2019-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2019-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2019-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2020-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2020-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2020-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2020-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2020-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2020-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2020-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2020-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2020-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2020-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2020-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2020-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2021-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2021-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2021-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2021-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2021-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2021-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2021-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2021-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2021-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2021-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2021-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2021-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2022-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2022-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2022-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2022-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2022-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2022-06,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2022-07,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2022-08,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2022-09,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2022-10,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2022-11,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2022-12,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2023-01,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2023-02,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2023-03,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2023-04,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2023-05,True,True,True,True,True,True,True,True
+"ARC inflator (all makes, air bags)",2023-06,True,True,True,True,True,True,True,True

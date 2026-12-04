@@ -1,0 +1,18 @@
+SHA-256 checksums of the raw NHTSA flat files used in this study.
+
+The snapshot was downloaded on July 3, 2026 from the NHTSA public file server. NHTSA
+republishes these files continuously, so a later download will differ. Verify a download
+against these values before expecting the published numbers to reproduce exactly.
+
+Verify with:
+
+    sha256sum -c CHECKSUMS.txt
+
+84585b4ded99b0c45abc4a5dc86f85332ba0a6969d2d7d9b1247f10fc53e8f45 *CMPL.txt
+c0786308f133f01271ad1727d6a6a46d803178c052709b8f6bd2e1e814459f8b *COMPLAINTS_RECEIVED_1995-1999.txt
+e01d234c1140c48e7c21a18a620ca83b17d5a884a4e95e333b2b48c69558924e *COMPLAINTS_RECEIVED_2000-2004.txt
+33b76494bbf6c3aac523dc048493fb0931ba4f1f65b1fe62a2811e53be3356c3 *COMPLAINTS_RECEIVED_2005-2009.txt
+2d4b98570f32909350fcf485586599b338c543743d3a496469640ac4b930f365 *COMPLAINTS_RECEIVED_2010-2014.txt
+e167340eb66cac9d1ee20a25672224fea14d1c56cfc77231ed9b107fb5ef8df1 *COMPLAINTS_RECEIVED_2015-2019.txt
+e9bac19b9aa114c7deafea7920642cdff89c2c87b4a9f0acdf9ed126a74d36b0 *COMPLAINTS_RECEIVED_2020-2024.txt
+03153c238ba2afe124e446fe236a67990312398ca3f3553fc0ed4018e4eaff20 *COMPLAINTS_RECEIVED_2025-2026.txt

@@ -1,0 +1,47 @@
+{
+  "prereg": {
+    "file": "W4_diagnostics.md",
+    "sha256": "4168b1cce44e3e0e5039cd69b776f90a3d5441cae91573b8a303e95b0501baec",
+    "frozen_utc": "2026-11-23T18:48:19+00:00",
+    "checked_utc": "2026-11-23T22:42:52+00:00"
+  },
+  "B": 1000,
+  "data_sha256": "2ee0e409b4a8bcf42e09a3e86546df199eab75a298c301b3f7a43f47aee7d3ac",
+  "P3": {
+    "holds": false,
+    "exceeding_streams": [
+      "all",
+      "Y0"
+    ],
+    "non_rejecting_large_streams": [
+      "severe"
+    ],
+    "historical_above_0.05": [
+      {
+        "origin": "2018-01",
+        "stream": "all"
+      },
+      {
+        "origin": "2018-01",
+        "stream": "Y0"
+      },
+      {
+        "origin": "2018-01",
+        "stream": "severe"
+      },
+      {
+        "origin": "2021-01",
+        "stream": "all"
+      },
+      {
+        "origin": "2021-01",
+        "stream": "Y0"
+      },
+      {
+        "origin": "2021-01",
+        "stream": "severe"
+      }
+    ]
+  },
+  "seconds": 1771.2
+}

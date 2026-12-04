@@ -1,0 +1,7 @@
+2026-11-23 16:55:40  W6 Bayesian benchmark start; model sha aaa4a7730bb3470e28f1c76732385b4276ce11609adf763d345b55cc95af4882 
+2026-11-23 16:57:39  pilot rung 3334: converged 2 of 6; seconds 19,18,20,20,19,19 
+2026-11-23 17:02:38  pilot rung 6667: converged 3 of 6; seconds 35,37,36,40,47,93 
+2026-11-23 17:10:31  pilot rung 13334: converged 3 of 6; seconds 79,70,77,75,69,89 
+2026-11-23 17:10:31  CHOSEN RUNG 13334 draws per chain (logged before any evaluation fit); projection 1.4 h 
+2026-11-23 17:10:31  streams run: Y3,Y1,Y2,severe,Y0,all; origins: 30 
+2026-11-23 21:23:48  done: 180 fits, 4 excluded 

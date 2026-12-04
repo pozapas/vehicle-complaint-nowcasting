@@ -1,0 +1,164 @@
+{
+  "S1": {
+    "as_of": "2026-06-03",
+    "latest_ldate": "2026-06-01",
+    "ldate_after_as_of": 0,
+    "cutoff": "2026-05",
+    "cutoff_p": 24316,
+    "rows": 2212005,
+    "bad_fieldcount": 0,
+    "files": [
+      {
+        "file": "COMPLAINTS_RECEIVED_1995-1999.txt",
+        "lines": 193122,
+        "bad_fieldcount": 0,
+        "mtime": "2026-06-03T21:54:13.148845911"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2000-2004.txt",
+        "lines": 321349,
+        "bad_fieldcount": 0,
+        "mtime": "2026-06-03T21:54:06.377318144"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2005-2009.txt",
+        "lines": 236170,
+        "bad_fieldcount": 0,
+        "mtime": "2026-06-03T21:53:59.668375254"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2010-2014.txt",
+        "lines": 392970,
+        "bad_fieldcount": 0,
+        "mtime": "2026-06-03T21:53:51.229229927"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2015-2019.txt",
+        "lines": 489809,
+        "bad_fieldcount": 0,
+        "mtime": "2026-06-03T21:48:57.747830391"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2020-2024.txt",
+        "lines": 418886,
+        "bad_fieldcount": 0,
+        "mtime": "2026-06-03T21:48:46.483173132"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2025-2026.txt",
+        "lines": 159699,
+        "bad_fieldcount": 0,
+        "mtime": "2026-06-03T21:48:39.559374571"
+      }
+    ],
+    "complaints": 1596851
+  },
+  "S2": {
+    "as_of": "2026-07-03",
+    "latest_ldate": "2026-07-01",
+    "ldate_after_as_of": 0,
+    "cutoff": "2026-06",
+    "cutoff_p": 24317,
+    "rows": 2221663,
+    "bad_fieldcount": 0,
+    "files": [
+      {
+        "file": "COMPLAINTS_RECEIVED_1995-1999.txt",
+        "lines": 193122,
+        "bad_fieldcount": 0,
+        "mtime": "2026-06-25T14:20:34"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2000-2004.txt",
+        "lines": 321349,
+        "bad_fieldcount": 0,
+        "mtime": "2026-06-27T14:18:20"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2005-2009.txt",
+        "lines": 236170,
+        "bad_fieldcount": 0,
+        "mtime": "2026-07-03T14:23:50"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2010-2014.txt",
+        "lines": 392970,
+        "bad_fieldcount": 0,
+        "mtime": "2026-07-01T14:28:06"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2015-2019.txt",
+        "lines": 489809,
+        "bad_fieldcount": 0,
+        "mtime": "2026-07-01T14:31:30"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2020-2024.txt",
+        "lines": 418884,
+        "bad_fieldcount": 0,
+        "mtime": "2026-07-03T14:32:32"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2025-2026.txt",
+        "lines": 169359,
+        "bad_fieldcount": 0,
+        "mtime": "2026-07-03T14:33:34"
+      }
+    ],
+    "complaints": 1603201
+  },
+  "S3": {
+    "as_of": "2026-11-23",
+    "latest_ldate": "2026-11-19",
+    "ldate_after_as_of": 0,
+    "cutoff": "2026-10",
+    "cutoff_p": 24321,
+    "rows": 2269292,
+    "bad_fieldcount": 0,
+    "files": [
+      {
+        "file": "COMPLAINTS_RECEIVED_1995-1999.txt",
+        "lines": 193122,
+        "bad_fieldcount": 0,
+        "mtime": "2026-11-23T18:06:30.797020435"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2000-2004.txt",
+        "lines": 321349,
+        "bad_fieldcount": 0,
+        "mtime": "2026-11-23T18:06:33.225867510"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2005-2009.txt",
+        "lines": 236170,
+        "bad_fieldcount": 0,
+        "mtime": "2026-11-23T18:06:35.575597286"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2010-2014.txt",
+        "lines": 392970,
+        "bad_fieldcount": 0,
+        "mtime": "2026-11-23T18:06:39.055243731"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2015-2019.txt",
+        "lines": 489809,
+        "bad_fieldcount": 0,
+        "mtime": "2026-11-23T18:06:44.830992460"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2020-2024.txt",
+        "lines": 418884,
+        "bad_fieldcount": 0,
+        "mtime": "2026-11-23T18:06:51.242591858"
+      },
+      {
+        "file": "COMPLAINTS_RECEIVED_2025-2026.txt",
+        "lines": 216988,
+        "bad_fieldcount": 0,
+        "mtime": "2026-11-23T18:06:54.626735926"
+      }
+    ],
+    "complaints": 1634572
+  }
+}

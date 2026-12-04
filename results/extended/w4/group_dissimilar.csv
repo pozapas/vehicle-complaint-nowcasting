@@ -1,0 +1,64 @@
+block,pool,var,group,dissimilar
+2010-02..2015-01,all,channel,EVOQ,True
+2010-02..2015-01,all,channel,IVOQ,True
+2010-02..2015-01,all,channel,MAVQ,False
+2010-02..2015-01,all,channel,VOQ,True
+2010-02..2015-01,all,severity,0,False
+2010-02..2015-01,all,severity,1,True
+2010-02..2015-01,all,severity,2,True
+2010-02..2015-01,all,severity,3,True
+2010-02..2015-01,severe,comp_family,AIR BAGS,True
+2010-02..2015-01,severe,comp_family,ELECTRICAL SYSTEM,True
+2010-02..2015-01,severe,comp_family,SERVICE BRAKES,True
+2010-02..2015-01,severe,comp_family,STRUCTURE,True
+2010-02..2015-01,severe,comp_family,VEHICLE SPEED CONTROL,True
+2010-02..2015-01,severe,make,CHEVROLET,True
+2010-02..2015-01,severe,make,DODGE,False
+2010-02..2015-01,severe,make,FORD,True
+2010-02..2015-01,severe,make,HONDA,False
+2010-02..2015-01,severe,make,TOYOTA,True
+2010-02..2015-01,severe,severity,1,True
+2010-02..2015-01,severe,severity,2,True
+2010-02..2015-01,severe,severity,3,True
+2013-02..2018-01,all,channel,EVOQ,True
+2013-02..2018-01,all,channel,IVOQ,True
+2013-02..2018-01,all,channel,MAVQ,False
+2013-02..2018-01,all,channel,VOQ,True
+2013-02..2018-01,all,severity,0,False
+2013-02..2018-01,all,severity,1,True
+2013-02..2018-01,all,severity,2,True
+2013-02..2018-01,all,severity,3,True
+2013-02..2018-01,severe,comp_family,AIR BAGS,True
+2013-02..2018-01,severe,comp_family,ELECTRICAL SYSTEM,True
+2013-02..2018-01,severe,comp_family,ENGINE,True
+2013-02..2018-01,severe,comp_family,SERVICE BRAKES,True
+2013-02..2018-01,severe,comp_family,STRUCTURE,False
+2013-02..2018-01,severe,make,CHEVROLET,False
+2013-02..2018-01,severe,make,DODGE,False
+2013-02..2018-01,severe,make,FORD,True
+2013-02..2018-01,severe,make,HONDA,False
+2013-02..2018-01,severe,make,TOYOTA,False
+2013-02..2018-01,severe,severity,1,True
+2013-02..2018-01,severe,severity,2,True
+2013-02..2018-01,severe,severity,3,True
+2018-07..2023-06,all,channel,EVOQ,True
+2018-07..2023-06,all,channel,IVOQ,True
+2018-07..2023-06,all,channel,MAVQ,False
+2018-07..2023-06,all,channel,VOQ,False
+2018-07..2023-06,all,severity,0,False
+2018-07..2023-06,all,severity,1,True
+2018-07..2023-06,all,severity,2,True
+2018-07..2023-06,all,severity,3,True
+2018-07..2023-06,severe,comp_family,AIR BAGS,False
+2018-07..2023-06,severe,comp_family,ELECTRICAL SYSTEM,True
+2018-07..2023-06,severe,comp_family,ENGINE,False
+2018-07..2023-06,severe,comp_family,SERVICE BRAKES,False
+2018-07..2023-06,severe,comp_family,UNKNOWN OR OTHER,True
+2018-07..2023-06,severe,make,CHEVROLET,False
+2018-07..2023-06,severe,make,FORD,False
+2018-07..2023-06,severe,make,HYUNDAI,False
+2018-07..2023-06,severe,make,KIA,False
+2018-07..2023-06,severe,make,TOYOTA,False
+2018-07..2023-06,severe,severity,1,False
+2018-07..2023-06,severe,severity,2,False
+2018-07..2023-06,severe,severity,3,True

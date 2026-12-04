@@ -1,0 +1,8 @@
+criterion,code,quotation,location,coder_note
+C1 public regulatory complaint records,full,"The analysis uses one source, the public NHTSA complaint flat files",Section 3 (Data) paragraph 1,coded by the rules in positioning_notes.md
+C2 both incident and receipt dates used,full,"FAILDATE is the date on which the consumer states the failure occurred and LDATE the date on which NHTSA logged the report, and the reporting delay is the difference between them.",Section 3 (Data) paragraph 2,
+C3 delay distribution estimated on truncation-safe design,full,"Equation (5) uses only cell pairs that are both inside the triangle, and every descriptive delay statistic in this paper is computed on mature cohorts.",Section 4.1,
+C4 nowcast with intervals validated out of sample,full,"The value of a prediction interval rests on its empirical coverage, so the whole procedure is replayed at historical cutoffs.",Section 4.2,
+C5 treatment of sparse or zero counts,full,"When the partial count is small or zero, Equation (7) returns zero with a zero-width interval ... For such streams we also use a Gamma-Poisson estimator.",Section 4.2,
+C6 monitoring evaluated under maturity correction,full,Detection is then measured on surges whose onset is known by construction.,Section 4.3,
+C7 reusable factors or code released,full,"It also holds the function of Appendix D with its tests and data tables, the pre-specification files of the reconstruction check, the chain-ladder diagnostics, the Gamma-Poisson estimator, the Bayesian benchmark, the minimum cohort sizes, the hazard model, the channel variant, the monitoring experiment, the snapshot check and the linkage to regulatory action, and their scripts and outputs.",Data and code availability,

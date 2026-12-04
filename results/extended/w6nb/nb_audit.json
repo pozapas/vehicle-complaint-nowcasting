@@ -1,0 +1,114 @@
+{
+  "prereg": {
+    "file": "W6b_negbin.md",
+    "sha256": "f0c01f944e60a4143b8289aa258e92607971fb8e1b2c65bf0632392467b7e48b",
+    "frozen_utc": "2026-11-24T05:10:17+00:00",
+    "checked_utc": "2026-11-24T09:15:12+00:00"
+  },
+  "fits_finished": 180,
+  "fits_excluded": 13,
+  "excluded_fits": [
+    {
+      "origin": "2021-01",
+      "stream": "Y3"
+    },
+    {
+      "origin": "2021-03",
+      "stream": "Y3"
+    },
+    {
+      "origin": "2021-04",
+      "stream": "Y3"
+    },
+    {
+      "origin": "2021-05",
+      "stream": "Y3"
+    },
+    {
+      "origin": "2021-06",
+      "stream": "Y3"
+    },
+    {
+      "origin": "2021-08",
+      "stream": "Y3"
+    },
+    {
+      "origin": "2021-10",
+      "stream": "Y3"
+    },
+    {
+      "origin": "2022-04",
+      "stream": "Y3"
+    },
+    {
+      "origin": "2022-09",
+      "stream": "Y3"
+    },
+    {
+      "origin": "2022-11",
+      "stream": "Y3"
+    },
+    {
+      "origin": "2023-01",
+      "stream": "Y3"
+    },
+    {
+      "origin": "2023-02",
+      "stream": "Y3"
+    },
+    {
+      "origin": "2023-04",
+      "stream": "Y3"
+    }
+  ],
+  "attempted_by_stream": {
+    "Y0": 30,
+    "Y1": 30,
+    "Y2": 30,
+    "Y3": 30,
+    "all": 30,
+    "severe": 30
+  },
+  "converged_by_stream": {
+    "Y0": 30,
+    "Y1": 30,
+    "Y2": 30,
+    "Y3": 17,
+    "all": 30,
+    "severe": 30
+  },
+  "completed": {
+    "Y3": false,
+    "Y1": true,
+    "Y2": true,
+    "severe": true,
+    "Y0": true,
+    "all": true
+  },
+  "reruns_x4": 31,
+  "seconds_median_by_stream": {
+    "Y0": 991.7,
+    "Y1": 808.8,
+    "Y2": 805.0,
+    "Y3": 2254.2,
+    "all": 776.1,
+    "severe": 874.2
+  },
+  "r_median_by_stream": {
+    "Y0": 11.661,
+    "Y1": 73.474,
+    "Y2": 44.047,
+    "Y3": 11.476,
+    "all": 12.377,
+    "severe": 58.613
+  },
+  "share_fits_beta_exceeds": 0.9944444444444445,
+  "joint_cells_by_stream": {
+    "Y0": 700,
+    "Y1": 750,
+    "Y2": 750,
+    "Y3": 400,
+    "all": 750,
+    "severe": 750
+  }
+}

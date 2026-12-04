@@ -1,0 +1,29 @@
+        quantity stream    h         base      variant      delta
+        F_hat(h)     Y0  1.0       0.6986       0.6988     0.0002
+nowcast_rel_bias     Y0  1.0       0.0116       0.0144     0.0028
+        F_hat(h)     Y0  3.0       0.8035       0.8037     0.0002
+nowcast_rel_bias     Y0  3.0       0.0242       0.0258     0.0016
+        F_hat(h)     Y0  6.0       0.8703       0.8705     0.0002
+nowcast_rel_bias     Y0  6.0       0.0302       0.0312     0.0009
+        F_hat(h)     Y0 12.0       0.9353       0.9354     0.0002
+nowcast_rel_bias     Y0 12.0       0.0157       0.0163     0.0005
+    pooled_cov90     Y0  NaN       0.9750       0.9917     0.0167
+        F_hat(h)     Y3  1.0       0.4321       0.4355     0.0034
+nowcast_rel_bias     Y3  1.0       0.0312       0.0378     0.0067
+        F_hat(h)     Y3  3.0       0.6065       0.6094     0.0029
+nowcast_rel_bias     Y3  3.0       0.0886       0.1009     0.0122
+        F_hat(h)     Y3  6.0       0.7210       0.7235     0.0026
+nowcast_rel_bias     Y3  6.0       0.0985       0.1128     0.0143
+        F_hat(h)     Y3 12.0       0.8118       0.8141     0.0022
+nowcast_rel_bias     Y3 12.0       0.0404       0.0501     0.0097
+    pooled_cov90     Y3  NaN       0.8938       0.9027     0.0088
+        F_hat(h) severe  1.0       0.7227       0.7229     0.0003
+nowcast_rel_bias severe  1.0      -0.0049       0.0018     0.0067
+        F_hat(h) severe  3.0       0.8356       0.8358     0.0003
+nowcast_rel_bias severe  3.0       0.0040       0.0076     0.0036
+        F_hat(h) severe  6.0       0.8959       0.8962     0.0003
+nowcast_rel_bias severe  6.0       0.0097       0.0117     0.0021
+        F_hat(h) severe 12.0       0.9481       0.9483     0.0002
+nowcast_rel_bias severe 12.0       0.0078       0.0088     0.0010
+    pooled_cov90 severe  NaN       0.9750       0.9833     0.0083
+    n_complaints      -  NaN 1475987.0000 1520910.0000 44923.0000

@@ -1,0 +1,109 @@
+curve,h,dispersion,mu_CL,mu_pool,governing,cov90_cl_at_mu_CL,plugin_limit_cov90,restated,source
+Y0,0,nb10,15,5,True,0.8352,0.7649757726963238,False,simulation
+Y0,0,nb2,15,5,False,0.8283,0.7649757726963238,,
+Y0,0,poisson,15,5,False,0.8291,0.7649757726963238,,
+Y0,1,nb10,10,2,True,0.9012,0.8308592609499246,False,simulation
+Y0,1,nb2,10,2,False,0.8957,0.8308592609499246,,
+Y0,1,poisson,10,2,False,0.89635,0.8308592609499246,,
+Y0,2,nb10,5,2,True,0.9198,0.8496592121552036,False,simulation
+Y0,2,nb2,5,2,False,0.91325,0.8496592121552036,,
+Y0,2,poisson,5,2,False,0.9238,0.8496592121552036,,
+Y0,3,nb10,5,below 1,True,0.9356,0.8596708696745141,False,simulation
+Y0,3,nb2,5,below 1,False,0.9293,0.8596708696745141,,
+Y0,3,poisson,5,below 1,False,0.93845,0.8596708696745141,,
+Y0,6,nb10,3,below 1,True,0.9485,0.875119849950857,False,simulation
+Y0,6,nb2,3,below 1,False,0.949,0.875119849950857,,
+Y0,6,poisson,3,below 1,False,0.9459,0.875119849950857,,
+Y0,12,nb10,2,below 1,True,0.97285,0.8883607945757861,False,simulation
+Y0,12,nb2,2,below 1,False,0.9734,0.8883607945757861,,
+Y0,12,poisson,2,below 1,False,0.9718,0.8883607945757861,,
+Y1,0,nb10,20,5,True,0.8178,0.7644765823400637,False,simulation
+Y1,0,nb2,15,5,False,0.81555,0.7644765823400637,,
+Y1,0,poisson,15,5,False,0.8222,0.7644765823400637,,
+Y1,1,nb10,10,2,True,0.90355,0.840915043486993,False,simulation
+Y1,1,nb2,10,2,False,0.90265,0.840915043486993,,
+Y1,1,poisson,10,2,False,0.90045,0.840915043486993,,
+Y1,2,nb10,5,below 1,True,0.937,0.8598853953444618,False,simulation
+Y1,2,nb2,5,below 1,False,0.9296,0.8598853953444618,,
+Y1,2,poisson,5,below 1,False,0.9395,0.8598853953444618,,
+Y1,3,nb10,5,below 1,True,0.9484,0.869169640503082,False,simulation
+Y1,3,nb2,5,below 1,False,0.9459,0.869169640503082,,
+Y1,3,poisson,3,below 1,False,0.93975,0.869169640503082,,
+Y1,6,nb10,2,below 1,True,0.9559,0.881926728905382,False,simulation
+Y1,6,nb2,2,below 1,False,0.95985,0.881926728905382,,
+Y1,6,poisson,2,below 1,False,0.95825,0.881926728905382,,
+Y1,12,nb10,below 1,below 1,True,,0.8917678390387627,False,simulation
+Y1,12,nb2,below 1,below 1,False,,0.8917678390387627,,
+Y1,12,poisson,below 1,below 1,False,,0.8917678390387627,,
+Y2,0,nb10,20,5,True,0.817,0.7534596650879559,False,simulation
+Y2,0,nb2,20,5,False,0.818,0.7534596650879559,,
+Y2,0,poisson,20,5,False,0.81845,0.7534596650879559,,
+Y2,1,nb10,10,2,True,0.90395,0.8360329393742942,False,simulation
+Y2,1,nb2,10,2,False,0.8999,0.8360329393742942,,
+Y2,1,poisson,10,2,False,0.89615,0.8360329393742942,,
+Y2,2,nb10,5,2,True,0.92435,0.855421297791398,False,simulation
+Y2,2,nb2,5,2,False,0.9204,0.855421297791398,,
+Y2,2,poisson,5,2,False,0.93225,0.855421297791398,,
+Y2,3,nb10,5,below 1,True,0.94105,0.8661205854112808,False,simulation
+Y2,3,nb2,5,below 1,False,0.94245,0.8661205854112808,,
+Y2,3,poisson,5,below 1,False,0.9486,0.8661205854112808,,
+Y2,6,nb10,2,below 1,True,0.9542,0.8795010042474709,False,simulation
+Y2,6,nb2,2,below 1,False,0.9562,0.8795010042474709,,
+Y2,6,poisson,2,below 1,False,0.95395,0.8795010042474709,,
+Y2,12,nb10,below 1,below 1,True,,0.8900583883029263,False,simulation
+Y2,12,nb2,below 1,below 1,False,,0.8900583883029263,,
+Y2,12,poisson,below 1,below 1,False,,0.8900583883029263,,
+Y3,0,nb10,75,15,True,0.71825,0.6018397775960516,False,simulation (not checked on real data)
+Y3,0,nb2,75,15,False,0.7157,0.6018397775960516,,
+Y3,0,poisson,75,15,False,0.7259,0.6018397775960516,,
+Y3,1,nb10,30,10,True,0.76435,0.7204505422942331,False,simulation (not checked on real data)
+Y3,1,nb2,30,10,False,0.77045,0.7204505422942331,,
+Y3,1,poisson,30,10,False,0.77515,0.7204505422942331,,
+Y3,2,nb10,20,5,True,0.82145,0.7733240649993398,False,simulation (not checked on real data)
+Y3,2,nb2,20,5,False,0.8209,0.7733240649993398,,
+Y3,2,poisson,15,5,False,0.8136,0.7733240649993398,,
+Y3,3,nb10,15,3,True,0.84365,0.7998244553602523,False,simulation (not checked on real data)
+Y3,3,nb2,15,3,False,0.8428,0.7998244553602523,,
+Y3,3,poisson,15,3,False,0.8429,0.7998244553602523,,
+Y3,6,nb10,10,2,True,0.89465,0.8375127437696381,False,simulation (not checked on real data)
+Y3,6,nb2,10,2,False,0.8983,0.8375127437696381,,
+Y3,6,poisson,10,2,False,0.899,0.8375127437696381,,
+Y3,12,nb10,5,below 1,True,0.94005,0.8617042159045913,False,simulation (not checked on real data)
+Y3,12,nb2,5,below 1,False,0.93365,0.8617042159045913,,
+Y3,12,poisson,5,below 1,False,0.9415,0.8617042159045913,,
+all,0,nb10,15,5,True,0.8344,0.7646286767796613,False,simulation
+all,0,nb2,15,5,False,0.8328,0.7646286767796613,,
+all,0,poisson,15,5,False,0.8316,0.7646286767796613,,
+all,1,nb10,10,2,True,0.89815,0.831301437407818,False,simulation
+all,1,nb2,10,2,False,0.89895,0.831301437407818,,
+all,1,poisson,10,2,False,0.89465,0.831301437407818,,
+all,2,nb10,5,2,True,0.92115,0.8501374991122208,False,simulation
+all,2,nb2,5,2,False,0.91395,0.8501374991122208,,
+all,2,poisson,5,2,False,0.9246,0.8501374991122208,,
+all,3,nb10,5,below 1,True,0.9342,0.86014640504562,False,simulation
+all,3,nb2,5,2,False,0.9312,0.86014640504562,,
+all,3,poisson,5,below 1,False,0.9395,0.86014640504562,,
+all,6,nb10,3,below 1,True,0.94845,0.8754564315867304,False,simulation
+all,6,nb2,3,below 1,False,0.95115,0.8754564315867304,,
+all,6,poisson,3,below 1,False,0.94705,0.8754564315867304,,
+all,12,nb10,2,below 1,True,0.97405,0.8885142968239204,False,simulation
+all,12,nb2,2,below 1,False,0.97505,0.8885142968239204,,
+all,12,poisson,2,below 1,False,0.9733,0.8885142968239204,,
+severe,0,nb10,20,5,True,0.8174,0.7588450703104388,False,simulation
+severe,0,nb2,20,5,False,0.82175,0.7588450703104388,,
+severe,0,poisson,20,5,False,0.81725,0.7588450703104388,,
+severe,1,nb10,10,2,True,0.89915,0.838008938884089,False,simulation
+severe,1,nb2,10,2,False,0.9007,0.838008938884089,,
+severe,1,poisson,10,2,False,0.89495,0.838008938884089,,
+severe,2,nb10,5,2,True,0.93115,0.8573796602223867,False,simulation
+severe,2,nb2,5,below 1,False,0.92135,0.8573796602223867,,
+severe,2,poisson,5,2,False,0.93675,0.8573796602223867,,
+severe,3,nb10,5,below 1,True,0.9459,0.8673390454116285,False,simulation
+severe,3,nb2,5,below 1,False,0.9413,0.8673390454116285,,
+severe,3,poisson,5,below 1,False,0.9496,0.8673390454116285,,
+severe,6,nb10,2,below 1,True,0.9554,0.8805355606429184,False,simulation
+severe,6,nb2,2,below 1,False,0.96055,0.8805355606429184,,
+severe,6,poisson,2,below 1,False,0.95655,0.8805355606429184,,
+severe,12,nb10,below 1,below 1,True,,0.8907825973046746,False,simulation
+severe,12,nb2,below 1,below 1,False,,0.8907825973046746,,
+severe,12,poisson,below 1,below 1,False,,0.8907825973046746,,

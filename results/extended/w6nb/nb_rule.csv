@@ -1,0 +1,7 @@
+stream,completed,attempted,converged,recommendation,n_cells,rel_wis_nb,rel_wis_bayes,rel_wis_gp,nb_guard,nb_qualifies,bayes_qualifies,gp_qualifies_w5
+Y3,False,30,17,not completed,,,,,,,,
+Y1,True,30,30,chain_ladder,750.0,1.0423512281261618,1.077380098042434,0.9875560277926861,True,False,False,False
+Y2,True,30,30,chain_ladder,750.0,0.8314881765437323,0.9348951318939096,1.004415297403659,False,False,False,False
+severe,True,30,30,chain_ladder,750.0,0.978410515659277,1.150147457497389,1.0203309008995916,True,False,False,False
+Y0,True,30,30,chain_ladder,700.0,0.6841109587148454,1.8875231105100712,1.0078311939496791,False,False,False,False
+all,True,30,30,chain_ladder,750.0,0.7072093949388591,1.946629684247343,0.9998107250907872,False,False,False,False

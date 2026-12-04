@@ -1,0 +1,71 @@
+{
+  "prereg": {
+    "file": "W6_bayes.md",
+    "sha256": "48eedbc6b09c732cb731045df33d5da8e5c2cf4b5c8678a1aeca87e632c6ee15",
+    "frozen_utc": "2026-11-23T22:54:13+00:00",
+    "checked_utc": "2026-11-24T03:30:23+00:00"
+  },
+  "fits_attempted": 180,
+  "fits_excluded": 4,
+  "excluded_fits": [
+    {
+      "origin": "2021-03",
+      "stream": "Y0"
+    },
+    {
+      "origin": "2021-08",
+      "stream": "Y3"
+    },
+    {
+      "origin": "2021-09",
+      "stream": "Y0"
+    },
+    {
+      "origin": "2022-01",
+      "stream": "Y3"
+    }
+  ],
+  "converged_by_stream": {
+    "Y3": 28,
+    "Y1": 30,
+    "Y2": 30,
+    "severe": 30,
+    "Y0": 28,
+    "all": 30
+  },
+  "completed": {
+    "Y3": true,
+    "Y1": true,
+    "Y2": true,
+    "severe": true,
+    "Y0": true,
+    "all": true
+  },
+  "reruns_x4": 83,
+  "share_fits_beta_exceeds_section7": 1.0,
+  "share_fits_beta_exceeds_by_stream": {
+    "Y0": 1.0,
+    "Y1": 1.0,
+    "Y2": 1.0,
+    "Y3": 1.0,
+    "all": 1.0,
+    "severe": 1.0
+  },
+  "seconds_median_by_stream": {
+    "Y0": 337.7,
+    "Y1": 90.5,
+    "Y2": 92.4,
+    "Y3": 346.6,
+    "all": 337.1,
+    "severe": 94.1
+  },
+  "seconds_summed_over_fits": 47837.43271541596,
+  "cells_per_stream": {
+    "Y0": 700,
+    "Y1": 750,
+    "Y2": 750,
+    "Y3": 700,
+    "all": 750,
+    "severe": 750
+  }
+}

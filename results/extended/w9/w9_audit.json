@@ -1,0 +1,89 @@
+{
+  "prereg": {
+    "file": "W9_channel.md",
+    "sha256": "b337db5d8588ef38fd4235078ad0f3c05f48215e392011db5396a2222e43ffc6",
+    "frozen_utc": "2026-11-23T18:48:19+00:00",
+    "checked_utc": "2026-11-23T22:59:34+00:00"
+  },
+  "decision": {
+    "all": {
+      "relative_wis": 0.9106978795058658,
+      "block_bootstrap_95": [
+        0.9104990286740035,
+        0.9233905620700871
+      ],
+      "mae_ratio": 0.928067237158133,
+      "guard_h0": true,
+      "guard_h1": true,
+      "stratifiable": true,
+      "helps_materially": true,
+      "eval_origins_with_2plus_units": 30
+    },
+    "Y0": {
+      "relative_wis": 0.8999260990741401,
+      "block_bootstrap_95": [
+        0.8964388885817812,
+        0.914941433921302
+      ],
+      "mae_ratio": 0.9211678563008936,
+      "guard_h0": true,
+      "guard_h1": true,
+      "stratifiable": true,
+      "helps_materially": true,
+      "eval_origins_with_2plus_units": 30
+    },
+    "Y1": {
+      "relative_wis": 0.9939091843971901,
+      "block_bootstrap_95": [
+        0.9840447359874088,
+        0.998931069685538
+      ],
+      "mae_ratio": 1.0007879963569084,
+      "guard_h0": true,
+      "guard_h1": true,
+      "stratifiable": true,
+      "helps_materially": false,
+      "eval_origins_with_2plus_units": 30
+    },
+    "Y2": {
+      "relative_wis": 1.0100836335460783,
+      "block_bootstrap_95": [
+        1.0009688102465821,
+        1.021550967654487
+      ],
+      "mae_ratio": 1.0063632779806926,
+      "guard_h0": true,
+      "guard_h1": true,
+      "stratifiable": true,
+      "helps_materially": false,
+      "eval_origins_with_2plus_units": 30
+    },
+    "Y3": {
+      "relative_wis": 1.0,
+      "block_bootstrap_95": [
+        1.0,
+        1.0
+      ],
+      "mae_ratio": 1.0,
+      "guard_h0": true,
+      "guard_h1": true,
+      "stratifiable": false,
+      "helps_materially": false,
+      "eval_origins_with_2plus_units": 0
+    },
+    "severe": {
+      "relative_wis": 1.0152570180717386,
+      "block_bootstrap_95": [
+        1.0043432516298272,
+        1.0203554299143907
+      ],
+      "mae_ratio": 1.0047301799316044,
+      "guard_h0": true,
+      "guard_h1": true,
+      "stratifiable": true,
+      "helps_materially": false,
+      "eval_origins_with_2plus_units": 30
+    }
+  },
+  "seconds": 71.9
+}

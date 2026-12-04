@@ -1,0 +1,755 @@
+{
+  "prereg": {
+    "file": "W6_bayes.md",
+    "sha256": "48eedbc6b09c732cb731045df33d5da8e5c2cf4b5c8678a1aeca87e632c6ee15",
+    "frozen_utc": "2026-11-23T22:54:13+00:00",
+    "checked_utc": "2026-11-23T22:54:42+00:00"
+  },
+  "files": [
+    {
+      "file": "tri_2020-12_Y3.csv",
+      "sha256": "b9f52bb1498fe716fbeac3e9001b5afa326484f57a73e5f69adc54bc44a86f9d"
+    },
+    {
+      "file": "tri_2021-01_Y3.csv",
+      "sha256": "e3e6c78ac4e174a233a18d0982c24488b35b3d497f028c37eafe0ef48c9ddab6"
+    },
+    {
+      "file": "tri_2021-02_Y3.csv",
+      "sha256": "273f39af7f46c61249c2cd2faa933d4a8fdccaea6793c8508386f497f2e5f7d9"
+    },
+    {
+      "file": "tri_2021-03_Y3.csv",
+      "sha256": "0b9c539562450cc39e67c92e12d3551cb175088fecacbc4c9ca7ceef33d5a5f8"
+    },
+    {
+      "file": "tri_2021-04_Y3.csv",
+      "sha256": "3ca2c6c98cc3a33811ea2388c5687dbd209bbdb4ab5ff83cf5f96a3a9900a927"
+    },
+    {
+      "file": "tri_2021-05_Y3.csv",
+      "sha256": "e229c5572f08b2c1d6e63929bb0aaf674e71875610fd93833f0e2f222b63eb61"
+    },
+    {
+      "file": "tri_2021-06_Y3.csv",
+      "sha256": "ae3fb1a4c8efef3eded4912f0696117d809cca8e3339c005ec87d4da0a6a88b8"
+    },
+    {
+      "file": "tri_2021-07_Y3.csv",
+      "sha256": "dc26a138f813603b18781b925db6831e897aa07e5fe03e480f75922902dd388e"
+    },
+    {
+      "file": "tri_2021-08_Y3.csv",
+      "sha256": "7350b479ed87da194370de21d91c80017be40e394551c0506b82042cfd43829d"
+    },
+    {
+      "file": "tri_2021-09_Y3.csv",
+      "sha256": "8fe1a2d5cc73f2696a4ce1b471837e2fcf84474a61cd9f53b5e3a535fdbaea01"
+    },
+    {
+      "file": "tri_2021-10_Y3.csv",
+      "sha256": "1ed83d84ead29c6c407c84e05ea5a9c22ecfee5276ccd12f9d928b0f2cbb53ab"
+    },
+    {
+      "file": "tri_2021-11_Y3.csv",
+      "sha256": "a91b2be82f22695b25022a017a284229ba63150b12a0c22fcbcf290e69715dfa"
+    },
+    {
+      "file": "tri_2021-12_Y3.csv",
+      "sha256": "90049616ada0bb255cb7808f59c435802624105638b2f963e6a6b1115a53457a"
+    },
+    {
+      "file": "tri_2022-01_Y3.csv",
+      "sha256": "ddd5e07cbcccca9b4f44fbbdd3366be50ddcd6ac7afb55e5c3b9a0566e1d7250"
+    },
+    {
+      "file": "tri_2022-02_Y3.csv",
+      "sha256": "43e94487fe2ee3b2a3d0ca0c215b7a4d1284b009f04f019e01776f667a0023f4"
+    },
+    {
+      "file": "tri_2022-03_Y3.csv",
+      "sha256": "eaef309bba49676c20d7bf5dc98338db45f9631400829755fa05192696200b65"
+    },
+    {
+      "file": "tri_2022-04_Y3.csv",
+      "sha256": "b9846c85743c021c08d2158d26434e76c5521f2323ecaf1aa5c91d23a504d3f2"
+    },
+    {
+      "file": "tri_2022-05_Y3.csv",
+      "sha256": "34cc4c83fc9e9baa504be30b439b10da8d9e0763ce3ae034c49fafffec5118a6"
+    },
+    {
+      "file": "tri_2022-06_Y3.csv",
+      "sha256": "0fe0607c6106ac44777d3a26b29824cd7d6c574efbae4832a9df3f21b201358c"
+    },
+    {
+      "file": "tri_2022-07_Y3.csv",
+      "sha256": "bac59afe4396c6cb78d64aaecbff0b548685a782624a7f2ee6c705f7692d0730"
+    },
+    {
+      "file": "tri_2022-08_Y3.csv",
+      "sha256": "353892713acb92385e075bd17c99db53650064f855e707108a18b21903ef1f67"
+    },
+    {
+      "file": "tri_2022-09_Y3.csv",
+      "sha256": "185a1bc72b2d08facc1b3962874b451ba7f347ce73cd9413a62bc55acb2e9564"
+    },
+    {
+      "file": "tri_2022-10_Y3.csv",
+      "sha256": "9433c04a1365fcfc549a34b1724238832a029418095526f73eb9df9ba1ec4880"
+    },
+    {
+      "file": "tri_2022-11_Y3.csv",
+      "sha256": "f416b204aa6cdcfa52a741a6444525fe53e85033499f2866c406ea1b2d8d4f49"
+    },
+    {
+      "file": "tri_2022-12_Y3.csv",
+      "sha256": "6d7af21c9195aeccf06c7413ac5b60510a4640be67634e4a1a837d6e0f76649e"
+    },
+    {
+      "file": "tri_2023-01_Y3.csv",
+      "sha256": "88c3accb67b73823ead0327ea7ab1dd83bb6ab864df0714e2e51661ddf0a79de"
+    },
+    {
+      "file": "tri_2023-02_Y3.csv",
+      "sha256": "ff419062f28be2b1c262759610d97c805531f6a31fc1c888de0ae1f2dd59d1a4"
+    },
+    {
+      "file": "tri_2023-03_Y3.csv",
+      "sha256": "fd3dbc2476bd206b158eda6c6dc8b799950b63398e530ec2b5d6f99bbf14ec6c"
+    },
+    {
+      "file": "tri_2023-04_Y3.csv",
+      "sha256": "ee61ac129f9e86bb61fdc70d5a37a9ef415f1f6b0e84eb5f1ad8064e5b7ffd0b"
+    },
+    {
+      "file": "tri_2023-05_Y3.csv",
+      "sha256": "9609b627ba19c0e84cdf5222a55ec8d2c0c55436f058174ca73d1da681f2fb23"
+    },
+    {
+      "file": "tri_2023-06_Y3.csv",
+      "sha256": "ac32c3413d74ffa8c46ac7eee5b728ea709e74556960764ada50cf7661fe895a"
+    },
+    {
+      "file": "tri_2020-12_Y1.csv",
+      "sha256": "18de4e9c42252f3da3caf06b287fa6f531e8e2672281ec937060e717abdd6e32"
+    },
+    {
+      "file": "tri_2021-01_Y1.csv",
+      "sha256": "8ae6bb78b450cecf7636ec2369c7ef93b166fc724870fc0b07be9c8d432a28af"
+    },
+    {
+      "file": "tri_2021-02_Y1.csv",
+      "sha256": "93026d5b832a8d46a6ae8fb76cb7fb0a028b5b48c74648922c8d4f5d8008f38f"
+    },
+    {
+      "file": "tri_2021-03_Y1.csv",
+      "sha256": "5e639d5a3f5786b0c3c1b02eeae987653d0796ab38dac2f8df38098bab450543"
+    },
+    {
+      "file": "tri_2021-04_Y1.csv",
+      "sha256": "fc18dc93d96c4f0877d0778482af892ce8826d436653ace2e1876175ba7ece60"
+    },
+    {
+      "file": "tri_2021-05_Y1.csv",
+      "sha256": "7fb18fb8e41e2b3fa06a6188f281813404d788374909e2288f23451cbe623602"
+    },
+    {
+      "file": "tri_2021-06_Y1.csv",
+      "sha256": "013b004c4a517a817ae21ba995a5c337954b7a0b7c704cf1af42fab65ebef352"
+    },
+    {
+      "file": "tri_2021-07_Y1.csv",
+      "sha256": "3b41c5963f300c79a29282444d9017e4eac434b6271187eb3b3679284171cf4e"
+    },
+    {
+      "file": "tri_2021-08_Y1.csv",
+      "sha256": "667cc2fc3da850b5eb42ef99644e09845a680594bfe4f7963421a27b299f5ac4"
+    },
+    {
+      "file": "tri_2021-09_Y1.csv",
+      "sha256": "d2cc86b33690411909ce20d60bfe1ae366661ea1eb3d0d3be02b2ed79cf5eabf"
+    },
+    {
+      "file": "tri_2021-10_Y1.csv",
+      "sha256": "a078234be6c85e312f19b5b4076425c6c4f407a9886cfac69d886f9ef8dc6b6e"
+    },
+    {
+      "file": "tri_2021-11_Y1.csv",
+      "sha256": "457c778e5de3e34960dc8bcb0c48d8dac58f34f2f1ec737b0a8318d1d2bd5797"
+    },
+    {
+      "file": "tri_2021-12_Y1.csv",
+      "sha256": "5d13c0cfc40810826fc39d219245ba2ebb8d15da8de8fd7a2f3f21de85d8d594"
+    },
+    {
+      "file": "tri_2022-01_Y1.csv",
+      "sha256": "be7d3c4180fb5eee085c3b1386d67c334605103a0a48dbd8974347ba951a9270"
+    },
+    {
+      "file": "tri_2022-02_Y1.csv",
+      "sha256": "abcfcc25ef42e765ec7e5fe5bf51ba24614d6271ed3f1e777a0be60bfb963779"
+    },
+    {
+      "file": "tri_2022-03_Y1.csv",
+      "sha256": "74da435f1c704e02a5d2a34acf897fecd654d833e9b3bbeffe911349aabc5a5b"
+    },
+    {
+      "file": "tri_2022-04_Y1.csv",
+      "sha256": "fed91e4179c0306648ae0f5ca9aad40629a5bc26b5795d79233dc8f31d182786"
+    },
+    {
+      "file": "tri_2022-05_Y1.csv",
+      "sha256": "4a22a4a1dde85e5b10fdc3d6ecaf088551c07b63b3451b8bbf8e7eff3bb5bd64"
+    },
+    {
+      "file": "tri_2022-06_Y1.csv",
+      "sha256": "df9f64215f9dff430cd23bbe1289a4719c862a94dcf22b9d58f206249edd912b"
+    },
+    {
+      "file": "tri_2022-07_Y1.csv",
+      "sha256": "aadb654c9365cf233e5257e4593ad71e5ac82796c2ef495ea52fc85d4aa14f68"
+    },
+    {
+      "file": "tri_2022-08_Y1.csv",
+      "sha256": "333cb16ea802ce9902b023f5887e0bc2cbb81ce02927039b1f84f5e393a088ce"
+    },
+    {
+      "file": "tri_2022-09_Y1.csv",
+      "sha256": "edc6b44f3256a089b6a6271242c6abdfc26820549d7f0a6adcce9b9e74ec0e3e"
+    },
+    {
+      "file": "tri_2022-10_Y1.csv",
+      "sha256": "3be176f4a30fbefa0fbc7b4ef735b0853467e779653e99fe9cda1e8d86f5c110"
+    },
+    {
+      "file": "tri_2022-11_Y1.csv",
+      "sha256": "a01f025ca46d85a829b9a0d82555484462ba901932be2fdcdeb0c3436c91f94c"
+    },
+    {
+      "file": "tri_2022-12_Y1.csv",
+      "sha256": "ada5ce5dd884a58d69cdfe361963ea56a496aa56512e27f36451c775cf90e35a"
+    },
+    {
+      "file": "tri_2023-01_Y1.csv",
+      "sha256": "6e8d87bd1f9a7c3671f3f619f393642f9c948a7fcb0573a497f6f7dff90a66b8"
+    },
+    {
+      "file": "tri_2023-02_Y1.csv",
+      "sha256": "949be69f53c1883d0d344d4c1ad017a49ee48f04c3772e2f03beeeb04f2235bb"
+    },
+    {
+      "file": "tri_2023-03_Y1.csv",
+      "sha256": "35a29d3a3c02710e3abf0da6a11bb563e8caff9011f1334deb6eb41b26b2eaf2"
+    },
+    {
+      "file": "tri_2023-04_Y1.csv",
+      "sha256": "c26a72f849f31f63622ab350ddad02820e2f64b0d661d33d78f1d71ec27b6a55"
+    },
+    {
+      "file": "tri_2023-05_Y1.csv",
+      "sha256": "35e40f857966f20c76264eff3f7f2e786b38f730d2cf5d4cccdee0f8f89bdc4f"
+    },
+    {
+      "file": "tri_2023-06_Y1.csv",
+      "sha256": "355f33121ca7d4f4398ea3e53178d087e559fcf679d6bccc4334d0351cbff2c7"
+    },
+    {
+      "file": "tri_2020-12_Y2.csv",
+      "sha256": "ea0c367265d8c634eeab70a8e7f590829e91af70e83a101fd88ef2e2452a68ce"
+    },
+    {
+      "file": "tri_2021-01_Y2.csv",
+      "sha256": "60ee36fe0eb80d887ffb7ffbce4086148cc511bdff32139c612e9dc5e39611cd"
+    },
+    {
+      "file": "tri_2021-02_Y2.csv",
+      "sha256": "2415e4559864543d628a62f1523a878005eef6ace83685ef01f965f266a22129"
+    },
+    {
+      "file": "tri_2021-03_Y2.csv",
+      "sha256": "dd36396e37e878c922bdeea40cdb7fbae7982c78c7dd62ebb0fe7852b517346b"
+    },
+    {
+      "file": "tri_2021-04_Y2.csv",
+      "sha256": "4928e2a7be12bc35ca74664a1f36a0fee27659c2f1a4357e7e9095baff3bac40"
+    },
+    {
+      "file": "tri_2021-05_Y2.csv",
+      "sha256": "6a8b55902f570522ff7abd7394ced5378c575b6cffe8c9094f6ef2ba24d77708"
+    },
+    {
+      "file": "tri_2021-06_Y2.csv",
+      "sha256": "bf2ad2ed5d04052db550e976c455b06852ec565ca71279a0b7ea6ac6ee848991"
+    },
+    {
+      "file": "tri_2021-07_Y2.csv",
+      "sha256": "1bdcd19ee662bc835130339e3d77e5e1192d7be5c90874d5a8c9fdb3bebe0fe1"
+    },
+    {
+      "file": "tri_2021-08_Y2.csv",
+      "sha256": "ee54aeaa902affdd8d5e3f576553f1b8ab738d701e9535fbbac2a5b6fe6ee2c7"
+    },
+    {
+      "file": "tri_2021-09_Y2.csv",
+      "sha256": "1425b601db1c27eae9ed54c61dce36531f3a2bebe2306f2a7c895333ce3e8154"
+    },
+    {
+      "file": "tri_2021-10_Y2.csv",
+      "sha256": "cfa2837b3a95259bbd45082fc70636c7a999ae3606fee510980d8459e42c69cc"
+    },
+    {
+      "file": "tri_2021-11_Y2.csv",
+      "sha256": "10102ce4c7b0df21eda71f7741bc63ab88380439a4d6f53e66535ecbcc1926d6"
+    },
+    {
+      "file": "tri_2021-12_Y2.csv",
+      "sha256": "2f024b6a64255c82db7c9a8cb767b16f351c2cc844cc4301b72550222c5f7414"
+    },
+    {
+      "file": "tri_2022-01_Y2.csv",
+      "sha256": "1a9f780787d8555a7090472beb6b9300585f13652326a49f42e5243a33d77904"
+    },
+    {
+      "file": "tri_2022-02_Y2.csv",
+      "sha256": "82e4d1baf4be45a745af103bfe8dbbd7fe8ef914b2bbd09781d45cbef1a6d3b5"
+    },
+    {
+      "file": "tri_2022-03_Y2.csv",
+      "sha256": "8f924357b21a789aa86c536241003ee76fb078f340ee6f5c03a96fb5c2a4b2be"
+    },
+    {
+      "file": "tri_2022-04_Y2.csv",
+      "sha256": "0b989981f280f9f34215ac7265617cfb3eb491c90727f4e5352084e58340b77b"
+    },
+    {
+      "file": "tri_2022-05_Y2.csv",
+      "sha256": "20985e12030eca9b5ecf624433f50f1afdc391a7faec89b390a6f80c61be1f1e"
+    },
+    {
+      "file": "tri_2022-06_Y2.csv",
+      "sha256": "e155f15b7eeffd54af7c9e50e65934087a8ac2b51eb82276a4d205366440aaf2"
+    },
+    {
+      "file": "tri_2022-07_Y2.csv",
+      "sha256": "e70b54eed564acb21ece78e454aa4034553b0fa56de9be731f1545771be59874"
+    },
+    {
+      "file": "tri_2022-08_Y2.csv",
+      "sha256": "d12a3cb7d71207952e270d37be7e8e32c3102d780ab01ae86116ccbcbcc84b87"
+    },
+    {
+      "file": "tri_2022-09_Y2.csv",
+      "sha256": "fe47f476d695374ef0232396328f40b0518638699c67376ed0944983eec4fbe7"
+    },
+    {
+      "file": "tri_2022-10_Y2.csv",
+      "sha256": "8513a58ae86678c488e05d8e8ffb12068a3e71529815ac9aadb34e4ae7bbbe8f"
+    },
+    {
+      "file": "tri_2022-11_Y2.csv",
+      "sha256": "63e974b9e360659f599d4c3b46e35718fe58d0b144224b631045d34d436e1665"
+    },
+    {
+      "file": "tri_2022-12_Y2.csv",
+      "sha256": "003558e2c2d5ac9376caf5f4eedd6cc728dbd1d72c87a6023518999f7336d714"
+    },
+    {
+      "file": "tri_2023-01_Y2.csv",
+      "sha256": "35c84b7cb1d070e2c7ebc2e7524ce73e7f480d971ec37cf1a19541442b4da25e"
+    },
+    {
+      "file": "tri_2023-02_Y2.csv",
+      "sha256": "f309923532a591cbf53ffd5b1826ecd36505133350159138e63b38505618af61"
+    },
+    {
+      "file": "tri_2023-03_Y2.csv",
+      "sha256": "561a786cdd5eb54f18ebb0f201c84d0284bd0003ca3f2965beddc38295ce83ad"
+    },
+    {
+      "file": "tri_2023-04_Y2.csv",
+      "sha256": "a1d122c5a3b1725cfc4ac7e359fb8388302cc9a954171365f8f76aee937a03ee"
+    },
+    {
+      "file": "tri_2023-05_Y2.csv",
+      "sha256": "127bfae611b1c69941b0f1f06a3cc30963bb7c6799aa9362645557dc87e4e239"
+    },
+    {
+      "file": "tri_2023-06_Y2.csv",
+      "sha256": "75fef2c2f94def5b8c30980618e13ba44924065c6ae911a3677a7bf4a44f0147"
+    },
+    {
+      "file": "tri_2020-12_severe.csv",
+      "sha256": "a6638fa1a82e1d0f5776e25c7bcb3cfd7fbf82b078092c0927d82341f6a52fe3"
+    },
+    {
+      "file": "tri_2021-01_severe.csv",
+      "sha256": "3614b2daab380884851fa90f551d32c19885e47c2e6a3111c850030b266186af"
+    },
+    {
+      "file": "tri_2021-02_severe.csv",
+      "sha256": "ddc8a7e9271a9cd9f3e18fc49044322c043201aab7a0bf0e809640d4f0bf5546"
+    },
+    {
+      "file": "tri_2021-03_severe.csv",
+      "sha256": "cde21bd339d8207d6e4e80e403aa45426ee135f8f9658febe6ba5cbcfbab4937"
+    },
+    {
+      "file": "tri_2021-04_severe.csv",
+      "sha256": "42880776a228634b9487ab127b6565a971ec922ed677d35eb6f3bfe851d74c37"
+    },
+    {
+      "file": "tri_2021-05_severe.csv",
+      "sha256": "29ce981783e525a43d297515a41115ae54b5342e7cd15e0dd807e4d357500f5a"
+    },
+    {
+      "file": "tri_2021-06_severe.csv",
+      "sha256": "c41533e7513b6da4253286ccaac389fc6286f8a11880c3750033a875e2cd7426"
+    },
+    {
+      "file": "tri_2021-07_severe.csv",
+      "sha256": "ce57c9443154470773642bce60082a0b44bcae3971d5fdc5838b047c8140e1c7"
+    },
+    {
+      "file": "tri_2021-08_severe.csv",
+      "sha256": "63c50ea55f07e547149e957f92856373316e3f7f0c9ddbd549b81bab4b8f58fb"
+    },
+    {
+      "file": "tri_2021-09_severe.csv",
+      "sha256": "835c7fe50f6eaa34686d07974710ecb2846aaa85cb32e3edfbfcd161755719c6"
+    },
+    {
+      "file": "tri_2021-10_severe.csv",
+      "sha256": "fffdf574dd1a49cd587b3beeabc224146d44f00fda54ad8e7e4fae8e65004c19"
+    },
+    {
+      "file": "tri_2021-11_severe.csv",
+      "sha256": "9e6c5bd9882bd7284ea2b5990776131154abbf6f2f8ccb307a64d2a27e2084ce"
+    },
+    {
+      "file": "tri_2021-12_severe.csv",
+      "sha256": "0bbf6c4bbc67f0ba47999806f43e595aa193efe9474a737a8150876110a2261e"
+    },
+    {
+      "file": "tri_2022-01_severe.csv",
+      "sha256": "1c8f7a6d494d35a080172cf26d2b1522e568edd1bcef06ae993b9c21d57c60d9"
+    },
+    {
+      "file": "tri_2022-02_severe.csv",
+      "sha256": "daeec43ddd00037720a3bddbd4b3a2a866acd8b23aa9a374f9f8f8bc629cda01"
+    },
+    {
+      "file": "tri_2022-03_severe.csv",
+      "sha256": "310bff134253f2b8c5a9f394045551355b32a355ba42650a8fa47a1890d42edd"
+    },
+    {
+      "file": "tri_2022-04_severe.csv",
+      "sha256": "8b0212e85b39743c2c8429d87d7e955bd802ca03ace8629d2e4f974b1505ae12"
+    },
+    {
+      "file": "tri_2022-05_severe.csv",
+      "sha256": "9fc607e237468b789a707cbb295c2e30f14a1246bb2af74bf09d74bec5dbed7a"
+    },
+    {
+      "file": "tri_2022-06_severe.csv",
+      "sha256": "fdc168b9309af1eca4de4a6e52b7ad61c3986988ae2cd9b36cc7f363c5ca501d"
+    },
+    {
+      "file": "tri_2022-07_severe.csv",
+      "sha256": "90a23077a965aad970c7c9fcbba52605892776e903ea83e448d03c41a2ff9172"
+    },
+    {
+      "file": "tri_2022-08_severe.csv",
+      "sha256": "1bdcc9ddfd593004e23c0880cfc8dab4770505d42cc85b93bbe7f275d465444d"
+    },
+    {
+      "file": "tri_2022-09_severe.csv",
+      "sha256": "491be64a8f47ee982baa20c038999661a5df0f0d227b68ceda94029692676d54"
+    },
+    {
+      "file": "tri_2022-10_severe.csv",
+      "sha256": "35b170b3bbe6179371a018e4f4110922a1a39f4f81e410428a50a109bad18343"
+    },
+    {
+      "file": "tri_2022-11_severe.csv",
+      "sha256": "bef974b2e223c173f0e544b67132f98c98d050667bc8eb05fce69b227e31dc4d"
+    },
+    {
+      "file": "tri_2022-12_severe.csv",
+      "sha256": "7814884970123f6dc4939eefe0968fa98a7cfa014e85fadd066850e03b9be935"
+    },
+    {
+      "file": "tri_2023-01_severe.csv",
+      "sha256": "176add3c41897dcaab5d05d341a314a906982594c673b927167fe26519f0f2f2"
+    },
+    {
+      "file": "tri_2023-02_severe.csv",
+      "sha256": "b54c812d4398cb3a11b1c3334a8fe23f4f55f5daded6761b0eff973583f2ddc5"
+    },
+    {
+      "file": "tri_2023-03_severe.csv",
+      "sha256": "950bcdc11d0d6fad88c29e7121d80f33ef9f839301cbd3f3aeaeb215acbeefbf"
+    },
+    {
+      "file": "tri_2023-04_severe.csv",
+      "sha256": "a17c4be28562565f0e735f38e8c7fd77ec36f1f522edd52dc6fe449daf061595"
+    },
+    {
+      "file": "tri_2023-05_severe.csv",
+      "sha256": "a74887d23414fe244437c7d70b4c0392e2e24521f7f89c62086f1ae1a90fef48"
+    },
+    {
+      "file": "tri_2023-06_severe.csv",
+      "sha256": "8b4fb5bab18933174763b0d9ee860adf51565a62b4e1f4893ad3b7060955686f"
+    },
+    {
+      "file": "tri_2020-12_Y0.csv",
+      "sha256": "27c0d26c8a9a1305e10d60a83601f1d99786dfadc82bdc15cc2adbb98e387071"
+    },
+    {
+      "file": "tri_2021-01_Y0.csv",
+      "sha256": "4b6f9a1f8f51bbc16ebcff33726df3c250d4d6eddbfea9cf041ca7f969bcad6b"
+    },
+    {
+      "file": "tri_2021-02_Y0.csv",
+      "sha256": "f84236759dcb6a7690abb64cf69bbc6d8544e00099e04d5e316c9e4c1344cf57"
+    },
+    {
+      "file": "tri_2021-03_Y0.csv",
+      "sha256": "97dd1cdd41fc7a49c4b1a9d64ca3cbca45d48fe295409a117d834a0eb3106eb3"
+    },
+    {
+      "file": "tri_2021-04_Y0.csv",
+      "sha256": "55a805a203c3dc86ff3ea4e529f11f4e30d954d546d8cf7f19f3fbc64d8cfaa6"
+    },
+    {
+      "file": "tri_2021-05_Y0.csv",
+      "sha256": "afb2e795cc11854bb504aec1748fcf83e45992658c9ed43c8c99d5ae4aa7e94e"
+    },
+    {
+      "file": "tri_2021-06_Y0.csv",
+      "sha256": "8135a1971eed852270fe57b0c3e70474e2d3966a9e310b59c756d4bc9739920f"
+    },
+    {
+      "file": "tri_2021-07_Y0.csv",
+      "sha256": "27c3b80a856981ca4fea8a106dee4b2c5a59d39fc8f88a6eb9d8c6edb6dd669f"
+    },
+    {
+      "file": "tri_2021-08_Y0.csv",
+      "sha256": "b6c705ef123f949a56e1517f4b9df7a3deabdc20c13f05ab5429bb83e5827f61"
+    },
+    {
+      "file": "tri_2021-09_Y0.csv",
+      "sha256": "580c39d261ce3c4e8e40eff90d7f7f9d6cb04c5d32b50751b5f342e357da081c"
+    },
+    {
+      "file": "tri_2021-10_Y0.csv",
+      "sha256": "483549239c4298bd6bd2cab5ae5d94fdb097e93adbd671d316e3b762ef620825"
+    },
+    {
+      "file": "tri_2021-11_Y0.csv",
+      "sha256": "fe8e932ffccf798c50e712ca45cf3e7fd9e0cf62a92f598fc4205b9b286e2725"
+    },
+    {
+      "file": "tri_2021-12_Y0.csv",
+      "sha256": "5490272a7e0db962d20c954d08517b9506fbf2af1ddde90d4c912a7b2b90c1a8"
+    },
+    {
+      "file": "tri_2022-01_Y0.csv",
+      "sha256": "fd91e949e3a48ecf049713576b4cc1f547a4bf4905e6c5b5bf22e12e89ad572a"
+    },
+    {
+      "file": "tri_2022-02_Y0.csv",
+      "sha256": "928bf0b1f266d410052411c86f3984cdad0f0b312892554cf388e0a9bfc647d7"
+    },
+    {
+      "file": "tri_2022-03_Y0.csv",
+      "sha256": "c8c4a94df6384e9f2309e59d25f74c3d628149cc0a4bbabcfbae0515d299a532"
+    },
+    {
+      "file": "tri_2022-04_Y0.csv",
+      "sha256": "ed1fb69a98a90a31db61e16c30b8002c30acd509977b8c9e30577024a5134143"
+    },
+    {
+      "file": "tri_2022-05_Y0.csv",
+      "sha256": "e06ef2d64db64122ada54938d64715f207e76642b178a2272035f5f6fbb063af"
+    },
+    {
+      "file": "tri_2022-06_Y0.csv",
+      "sha256": "2f062fa81d3d04deaae47859962234034131a260f0c48380073a6d039dcf7e3a"
+    },
+    {
+      "file": "tri_2022-07_Y0.csv",
+      "sha256": "7f15ace9dea4f4ac4d5eedd4ddfc4bd40a8e8be032d99abcb69f9e45e813d998"
+    },
+    {
+      "file": "tri_2022-08_Y0.csv",
+      "sha256": "b5b3b7783849305fefe054acdb55afa5a639c9de115ecbfb268e181d9a66afc2"
+    },
+    {
+      "file": "tri_2022-09_Y0.csv",
+      "sha256": "96aeca91d3023f9aea5b58d742e4b875b012c99d891f7fbec858ca6433eacb56"
+    },
+    {
+      "file": "tri_2022-10_Y0.csv",
+      "sha256": "b92258ee391d623b1c75dcd40cc00b0187c0e12d1eafbeee02ba00173e429a87"
+    },
+    {
+      "file": "tri_2022-11_Y0.csv",
+      "sha256": "e8a5d8f7541e74157c81e6c26f64b73d8ebae56dd70e280e481f5b7706a651e5"
+    },
+    {
+      "file": "tri_2022-12_Y0.csv",
+      "sha256": "a7ddee9fe866c188a9d21f40b589e21e97162c557a5a1a4faed5ba11b068dbb5"
+    },
+    {
+      "file": "tri_2023-01_Y0.csv",
+      "sha256": "41d2af7173784a86044c78f93816ebb64beb89d33e78f6077784434644618e1c"
+    },
+    {
+      "file": "tri_2023-02_Y0.csv",
+      "sha256": "f3bfd5820a1dec918556430742d0d8bc5d2b64e056096d70e251753cb7598d60"
+    },
+    {
+      "file": "tri_2023-03_Y0.csv",
+      "sha256": "377ecba8c7a90b223caf1478f74d26d256f7c58934fc3bf620245e50ef769b4a"
+    },
+    {
+      "file": "tri_2023-04_Y0.csv",
+      "sha256": "0239926f329094fe12d87aace33086bba939878bdcbaec5e02d256ff64b36d04"
+    },
+    {
+      "file": "tri_2023-05_Y0.csv",
+      "sha256": "31b2cd4d86594857c43e17f063dd26d071e26f7047fed23b32609bf806b2874f"
+    },
+    {
+      "file": "tri_2023-06_Y0.csv",
+      "sha256": "468fdb4f4021b2632fbbe9c389927efe5a1cdfdf254c02b4386167a29440fb64"
+    },
+    {
+      "file": "tri_2020-12_all.csv",
+      "sha256": "1b645c8d9dfad35859a82f7980763b49ee224f8ded8a14cce6d0134155836036"
+    },
+    {
+      "file": "tri_2021-01_all.csv",
+      "sha256": "b0049bd2b2b36f6f24d95645c4f2b24d097d0a6435de5c9041fded01b876c825"
+    },
+    {
+      "file": "tri_2021-02_all.csv",
+      "sha256": "5b846abdfc51f920d8599cf6886f55c36cc91a9fe0405701e271e798bd792c20"
+    },
+    {
+      "file": "tri_2021-03_all.csv",
+      "sha256": "9e2f09dbe4eeb63371f2bd843ff934f81a0c0e5b3e3819330658d9485e66ba72"
+    },
+    {
+      "file": "tri_2021-04_all.csv",
+      "sha256": "f9c47dcc151793762377fe6c62d89d6090b8a690554ec415f58ffe1342bc112a"
+    },
+    {
+      "file": "tri_2021-05_all.csv",
+      "sha256": "82f12a1c509a67ef1d68fc78d65b40fbc391d5d4ce7e7c9df3903f9ec351db6d"
+    },
+    {
+      "file": "tri_2021-06_all.csv",
+      "sha256": "f274b1eeaa158386dfc4e88f419e1cc08b4c7a8c535127d6b491d99fbce16b73"
+    },
+    {
+      "file": "tri_2021-07_all.csv",
+      "sha256": "7c54cd925b2479c2ad848bb8fd1585e4b174d1011f5bae6b520463b326e8e5af"
+    },
+    {
+      "file": "tri_2021-08_all.csv",
+      "sha256": "31142be4e0034306fd1690e35e25f092ab96af6cd25e5292173749692c7df91d"
+    },
+    {
+      "file": "tri_2021-09_all.csv",
+      "sha256": "900591fafda025bccac40b97fef6c71424a8b94af88f06de979e27e6754e7f0f"
+    },
+    {
+      "file": "tri_2021-10_all.csv",
+      "sha256": "89585ee7e37965392d88a025fadbf51ecd9f550f131f3c2b67e2c9233004b48b"
+    },
+    {
+      "file": "tri_2021-11_all.csv",
+      "sha256": "3ed40d5f088d7256bca914717ebb40fffa35c898fbaf7b60111266d12f03b82a"
+    },
+    {
+      "file": "tri_2021-12_all.csv",
+      "sha256": "a99ecaf659a332b0164f4238dcd2ee1cf81a979bf43aa88563565372787b385b"
+    },
+    {
+      "file": "tri_2022-01_all.csv",
+      "sha256": "2585c332af5630b7049c8fca98350e7db65ac644a9fa8eb7e9fdfebb9e1d1e8c"
+    },
+    {
+      "file": "tri_2022-02_all.csv",
+      "sha256": "5864dfc2b1de679c892f3a89a7c11194b5084192a2ba54bebcd4cf7cb80de2de"
+    },
+    {
+      "file": "tri_2022-03_all.csv",
+      "sha256": "6f7446d5cee5d4039e798ec7d5614ea456e4b87baba8d92cc8a71d14933857df"
+    },
+    {
+      "file": "tri_2022-04_all.csv",
+      "sha256": "eb32ca37a2925adf5185d4144cb0340044b208eeb60daacd2bfa28494cdee74f"
+    },
+    {
+      "file": "tri_2022-05_all.csv",
+      "sha256": "4f36df0ffef7b2231e78bce33a400b380b5e0507f956b2a70d63f152590e9f4a"
+    },
+    {
+      "file": "tri_2022-06_all.csv",
+      "sha256": "ad7afb5902ce526223ad5c3ce4b553b5dae7fd2a6c08680725262fdbe7dc6840"
+    },
+    {
+      "file": "tri_2022-07_all.csv",
+      "sha256": "8b27b15afb92c1e1d3215d3d2d28412a4104fcee39f736a3cc06bbd4bf0eebcc"
+    },
+    {
+      "file": "tri_2022-08_all.csv",
+      "sha256": "d7234c8acda7f76ef412925a19c241439a4ada207fb2e6454a5172663022ed76"
+    },
+    {
+      "file": "tri_2022-09_all.csv",
+      "sha256": "6875c27d9672716654a78e447db2277115da7b812e1a401a6ed1172acf44c018"
+    },
+    {
+      "file": "tri_2022-10_all.csv",
+      "sha256": "51815fc041d3ece5563560e98428c432cecae49ff1c6b8a166be081cb558a460"
+    },
+    {
+      "file": "tri_2022-11_all.csv",
+      "sha256": "f9ca550c49ebfc45106d2f2f027d410391da7b80713aa77410dc6c9de71bf786"
+    },
+    {
+      "file": "tri_2022-12_all.csv",
+      "sha256": "27b3567a1e76c896cc3eab40738c7301fdd5ddfe15162cc24aff4f909310829f"
+    },
+    {
+      "file": "tri_2023-01_all.csv",
+      "sha256": "c16cca6c2dda323aa5cf1d6405dc090c007d4f145ae8615cd16a6aed839a2038"
+    },
+    {
+      "file": "tri_2023-02_all.csv",
+      "sha256": "a59b74e15dc8b430770d7aeab84c41d11588a5b2ef97fb4e25c74e9d785c9055"
+    },
+    {
+      "file": "tri_2023-03_all.csv",
+      "sha256": "2d6dc6b47c3ac5d0d478ec166b5a1af6a143359d4e29f7770c0e73cea27ac450"
+    },
+    {
+      "file": "tri_2023-04_all.csv",
+      "sha256": "f48ff2218147f0e0387bff919763e3460a88d78c24e9999d16d95866922e004f"
+    },
+    {
+      "file": "tri_2023-05_all.csv",
+      "sha256": "717fc1a6e67ea4a506af0a28dcf5f19b0359255390e2c3e48421b6420e9f52ec"
+    },
+    {
+      "file": "tri_2023-06_all.csv",
+      "sha256": "7544e0d13983c8607e9887dba3c747f6d55d37bfa2a4e07803c74c9013f3e90d"
+    }
+  ],
+  "window_extensions": []
+}

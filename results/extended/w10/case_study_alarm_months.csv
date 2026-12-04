@@ -1,0 +1,2225 @@
+operating_point,case,input,chart,arm,month,in_case_window
+cal120,Hyundai/Kia engine fires,z0,R1,U,2015-03,False
+cal120,Hyundai/Kia engine fires,z0,R1,U,2015-10,False
+cal120,Hyundai/Kia engine fires,z0,R1,U,2017-05,True
+cal120,Hyundai/Kia engine fires,z0,R1,U,2017-08,True
+cal120,Hyundai/Kia engine fires,z0,R1,U,2018-08,True
+cal120,Hyundai/Kia engine fires,z0,R1,U,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,R1,U,2018-11,True
+cal120,Hyundai/Kia engine fires,z0,R1,U,2018-12,True
+cal120,Hyundai/Kia engine fires,z0,R1,U,2019-01,True
+cal120,Hyundai/Kia engine fires,z0,R1,U,2019-03,True
+cal120,Hyundai/Kia engine fires,z0,R1,U,2019-06,True
+cal120,Chevrolet Bolt battery fires,z0,R1,U,2014-05,False
+cal120,Hyundai/Kia engine fires,z0,R1,E,2014-11,False
+cal120,Hyundai/Kia engine fires,z0,R1,E,2015-03,False
+cal120,Hyundai/Kia engine fires,z0,R1,E,2015-10,False
+cal120,Hyundai/Kia engine fires,z0,R1,E,2017-05,True
+cal120,Hyundai/Kia engine fires,z0,R1,E,2017-07,True
+cal120,Hyundai/Kia engine fires,z0,R1,E,2017-08,True
+cal120,Hyundai/Kia engine fires,z0,R1,E,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,R1,E,2018-11,True
+cal120,Hyundai/Kia engine fires,z0,R1,E,2018-12,True
+cal120,Hyundai/Kia engine fires,z0,R1,E,2019-01,True
+cal120,Hyundai/Kia engine fires,z0,R1,E,2019-02,True
+cal120,Hyundai/Kia engine fires,z0,R1,E,2019-03,True
+cal120,Hyundai/Kia engine fires,z0,R1,E,2019-04,True
+cal120,Hyundai/Kia engine fires,z0,R1,E,2019-06,True
+cal120,Hyundai/Kia engine fires,z0,R1,E,2019-07,True
+cal120,Chevrolet Bolt battery fires,z0,R1,E,2005-01,False
+cal120,Chevrolet Bolt battery fires,z0,R1,E,2005-09,False
+cal120,Chevrolet Bolt battery fires,z0,R1,E,2012-12,False
+cal120,Chevrolet Bolt battery fires,z0,R1,E,2014-03,False
+cal120,Chevrolet Bolt battery fires,z0,R1,E,2014-05,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,E,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,E,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,E,2014-07,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,E,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,E,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,E,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,E,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,E,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,E,2015-02,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,E,2015-05,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,E,2019-04,False
+cal120,Hyundai/Kia engine fires,z0,R1,A,2015-03,False
+cal120,Hyundai/Kia engine fires,z0,R1,A,2015-10,False
+cal120,Hyundai/Kia engine fires,z0,R1,A,2017-05,True
+cal120,Hyundai/Kia engine fires,z0,R1,A,2017-08,True
+cal120,Hyundai/Kia engine fires,z0,R1,A,2018-08,True
+cal120,Hyundai/Kia engine fires,z0,R1,A,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,R1,A,2018-11,True
+cal120,Hyundai/Kia engine fires,z0,R1,A,2018-12,True
+cal120,Hyundai/Kia engine fires,z0,R1,A,2019-01,True
+cal120,Hyundai/Kia engine fires,z0,R1,A,2019-03,True
+cal120,Hyundai/Kia engine fires,z0,R1,A,2019-06,True
+cal120,Chevrolet Bolt battery fires,z0,R1,A,2005-01,False
+cal120,Chevrolet Bolt battery fires,z0,R1,A,2014-03,False
+cal120,Chevrolet Bolt battery fires,z0,R1,A,2014-05,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,A,2014-03,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,A,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,A,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,A,2014-07,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,A,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,A,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,A,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,A,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,A,2015-01,False
+cal120,Hyundai/Kia engine fires,z0,R1,N,2015-03,False
+cal120,Hyundai/Kia engine fires,z0,R1,N,2015-10,False
+cal120,Hyundai/Kia engine fires,z0,R1,N,2017-05,True
+cal120,Hyundai/Kia engine fires,z0,R1,N,2017-08,True
+cal120,Hyundai/Kia engine fires,z0,R1,N,2018-08,True
+cal120,Hyundai/Kia engine fires,z0,R1,N,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,R1,N,2018-11,True
+cal120,Hyundai/Kia engine fires,z0,R1,N,2018-12,True
+cal120,Hyundai/Kia engine fires,z0,R1,N,2019-01,True
+cal120,Hyundai/Kia engine fires,z0,R1,N,2019-03,True
+cal120,Hyundai/Kia engine fires,z0,R1,N,2019-06,True
+cal120,Chevrolet Bolt battery fires,z0,R1,N,2005-01,False
+cal120,Chevrolet Bolt battery fires,z0,R1,N,2014-03,False
+cal120,Chevrolet Bolt battery fires,z0,R1,N,2014-05,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,N,2014-03,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,N,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,N,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,N,2014-07,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,N,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,N,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,N,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,N,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",z0,R1,N,2015-01,False
+cal120,Hyundai/Kia engine fires,z0,R2,U,2012-06,False
+cal120,Hyundai/Kia engine fires,z0,R2,U,2014-09,False
+cal120,Hyundai/Kia engine fires,z0,R2,U,2014-11,False
+cal120,Hyundai/Kia engine fires,z0,R2,U,2017-05,True
+cal120,Hyundai/Kia engine fires,z0,R2,U,2017-08,True
+cal120,Hyundai/Kia engine fires,z0,R2,U,2018-08,True
+cal120,Hyundai/Kia engine fires,z0,R2,U,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,R2,U,2018-12,True
+cal120,Hyundai/Kia engine fires,z0,R2,U,2019-04,True
+cal120,Hyundai/Kia engine fires,z0,R2,U,2019-07,True
+cal120,Chevrolet Bolt battery fires,z0,R2,U,2014-04,False
+cal120,Hyundai/Kia engine fires,z0,R2,E,2014-09,False
+cal120,Hyundai/Kia engine fires,z0,R2,E,2014-11,False
+cal120,Hyundai/Kia engine fires,z0,R2,E,2017-05,True
+cal120,Hyundai/Kia engine fires,z0,R2,E,2017-08,True
+cal120,Hyundai/Kia engine fires,z0,R2,E,2018-06,True
+cal120,Hyundai/Kia engine fires,z0,R2,E,2018-08,True
+cal120,Hyundai/Kia engine fires,z0,R2,E,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,R2,E,2018-12,True
+cal120,Hyundai/Kia engine fires,z0,R2,E,2019-02,True
+cal120,Hyundai/Kia engine fires,z0,R2,E,2019-04,True
+cal120,Hyundai/Kia engine fires,z0,R2,E,2019-06,True
+cal120,Hyundai/Kia engine fires,z0,R2,E,2022-04,False
+cal120,Chevrolet Bolt battery fires,z0,R2,E,2005-02,False
+cal120,Chevrolet Bolt battery fires,z0,R2,E,2008-11,False
+cal120,Chevrolet Bolt battery fires,z0,R2,E,2013-01,False
+cal120,Chevrolet Bolt battery fires,z0,R2,E,2014-04,False
+cal120,Chevrolet Bolt battery fires,z0,R2,E,2014-06,False
+cal120,Chevrolet Bolt battery fires,z0,R2,E,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,E,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,E,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,E,2014-08,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,E,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,E,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,E,2015-02,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,E,2015-06,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,E,2015-09,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,E,2016-03,False
+cal120,Hyundai/Kia engine fires,z0,R2,A,2012-06,False
+cal120,Hyundai/Kia engine fires,z0,R2,A,2014-09,False
+cal120,Hyundai/Kia engine fires,z0,R2,A,2014-11,False
+cal120,Hyundai/Kia engine fires,z0,R2,A,2017-05,True
+cal120,Hyundai/Kia engine fires,z0,R2,A,2017-08,True
+cal120,Hyundai/Kia engine fires,z0,R2,A,2018-08,True
+cal120,Hyundai/Kia engine fires,z0,R2,A,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,R2,A,2018-12,True
+cal120,Hyundai/Kia engine fires,z0,R2,A,2019-02,True
+cal120,Hyundai/Kia engine fires,z0,R2,A,2019-04,True
+cal120,Hyundai/Kia engine fires,z0,R2,A,2019-06,True
+cal120,Chevrolet Bolt battery fires,z0,R2,A,2005-02,False
+cal120,Chevrolet Bolt battery fires,z0,R2,A,2014-03,False
+cal120,Chevrolet Bolt battery fires,z0,R2,A,2014-05,False
+cal120,Chevrolet Bolt battery fires,z0,R2,A,2014-07,False
+cal120,Chevrolet Bolt battery fires,z0,R2,A,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,A,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,A,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,A,2014-08,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,A,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,A,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,A,2015-02,False
+cal120,Hyundai/Kia engine fires,z0,R2,N,2012-06,False
+cal120,Hyundai/Kia engine fires,z0,R2,N,2014-09,False
+cal120,Hyundai/Kia engine fires,z0,R2,N,2014-11,False
+cal120,Hyundai/Kia engine fires,z0,R2,N,2017-05,True
+cal120,Hyundai/Kia engine fires,z0,R2,N,2017-08,True
+cal120,Hyundai/Kia engine fires,z0,R2,N,2018-08,True
+cal120,Hyundai/Kia engine fires,z0,R2,N,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,R2,N,2018-12,True
+cal120,Hyundai/Kia engine fires,z0,R2,N,2019-02,True
+cal120,Hyundai/Kia engine fires,z0,R2,N,2019-04,True
+cal120,Hyundai/Kia engine fires,z0,R2,N,2019-06,True
+cal120,Chevrolet Bolt battery fires,z0,R2,N,2005-02,False
+cal120,Chevrolet Bolt battery fires,z0,R2,N,2014-03,False
+cal120,Chevrolet Bolt battery fires,z0,R2,N,2014-05,False
+cal120,Chevrolet Bolt battery fires,z0,R2,N,2014-07,False
+cal120,Chevrolet Bolt battery fires,z0,R2,N,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,N,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,N,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,N,2014-08,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,N,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,N,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",z0,R2,N,2015-02,False
+cal120,Hyundai/Kia engine fires,z0,CUSUM,U,2014-04,False
+cal120,Hyundai/Kia engine fires,z0,CUSUM,U,2014-11,False
+cal120,Hyundai/Kia engine fires,z0,CUSUM,U,2015-10,False
+cal120,Hyundai/Kia engine fires,z0,CUSUM,U,2017-07,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,U,2018-07,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,U,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,U,2018-12,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,U,2019-02,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,U,2019-05,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,U,2019-10,True
+cal120,Chevrolet Bolt battery fires,z0,CUSUM,U,2014-05,False
+cal120,Hyundai/Kia engine fires,z0,CUSUM,E,2014-11,False
+cal120,Hyundai/Kia engine fires,z0,CUSUM,E,2015-10,False
+cal120,Hyundai/Kia engine fires,z0,CUSUM,E,2017-05,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,E,2017-08,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,E,2018-06,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,E,2018-08,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,E,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,E,2018-12,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,E,2019-01,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,E,2019-03,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,E,2019-05,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,E,2019-06,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,E,2019-09,True
+cal120,Chevrolet Bolt battery fires,z0,CUSUM,E,2005-02,False
+cal120,Chevrolet Bolt battery fires,z0,CUSUM,E,2012-09,False
+cal120,Chevrolet Bolt battery fires,z0,CUSUM,E,2013-01,False
+cal120,Chevrolet Bolt battery fires,z0,CUSUM,E,2014-04,False
+cal120,Chevrolet Bolt battery fires,z0,CUSUM,E,2014-06,False
+cal120,Chevrolet Bolt battery fires,z0,CUSUM,E,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-08,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2015-04,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2015-08,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2016-02,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2016-09,False
+cal120,Hyundai/Kia engine fires,z0,CUSUM,A,2014-08,False
+cal120,Hyundai/Kia engine fires,z0,CUSUM,A,2015-03,False
+cal120,Hyundai/Kia engine fires,z0,CUSUM,A,2015-10,False
+cal120,Hyundai/Kia engine fires,z0,CUSUM,A,2017-05,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,A,2017-08,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,A,2018-07,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,A,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,A,2018-12,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,A,2019-01,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,A,2019-04,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,A,2019-07,True
+cal120,Chevrolet Bolt battery fires,z0,CUSUM,A,2012-12,False
+cal120,Chevrolet Bolt battery fires,z0,CUSUM,A,2014-04,False
+cal120,Chevrolet Bolt battery fires,z0,CUSUM,A,2014-06,False
+cal120,Chevrolet Bolt battery fires,z0,CUSUM,A,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2014-07,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2015-12,False
+cal120,Hyundai/Kia engine fires,z0,CUSUM,N,2014-08,False
+cal120,Hyundai/Kia engine fires,z0,CUSUM,N,2015-03,False
+cal120,Hyundai/Kia engine fires,z0,CUSUM,N,2015-10,False
+cal120,Hyundai/Kia engine fires,z0,CUSUM,N,2017-05,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,N,2017-08,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,N,2018-07,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,N,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,N,2018-12,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,N,2019-01,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,N,2019-04,True
+cal120,Hyundai/Kia engine fires,z0,CUSUM,N,2019-07,True
+cal120,Chevrolet Bolt battery fires,z0,CUSUM,N,2012-12,False
+cal120,Chevrolet Bolt battery fires,z0,CUSUM,N,2014-04,False
+cal120,Chevrolet Bolt battery fires,z0,CUSUM,N,2014-06,False
+cal120,Chevrolet Bolt battery fires,z0,CUSUM,N,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2014-07,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2015-12,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,U,2014-04,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,U,2014-11,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,U,2015-10,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,U,2017-05,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,U,2017-08,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,U,2018-08,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,U,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,U,2018-12,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,U,2019-01,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,U,2019-04,True
+cal120,Chevrolet Bolt battery fires,z0,EWMA,U,2014-05,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,U,2015-01,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,E,2014-10,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,E,2015-03,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,E,2015-10,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,E,2017-05,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,E,2017-07,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,E,2018-06,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,E,2018-08,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,E,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,E,2018-11,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,E,2018-12,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,E,2019-01,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,E,2019-03,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,E,2019-05,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,E,2019-06,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,E,2019-09,True
+cal120,Chevrolet Bolt battery fires,z0,EWMA,E,2005-02,False
+cal120,Chevrolet Bolt battery fires,z0,EWMA,E,2012-08,False
+cal120,Chevrolet Bolt battery fires,z0,EWMA,E,2012-12,False
+cal120,Chevrolet Bolt battery fires,z0,EWMA,E,2014-03,False
+cal120,Chevrolet Bolt battery fires,z0,EWMA,E,2014-05,False
+cal120,Chevrolet Bolt battery fires,z0,EWMA,E,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-08,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,E,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,E,2015-05,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,E,2015-10,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,E,2016-07,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,A,2014-09,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,A,2015-03,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,A,2015-10,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,A,2017-05,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,A,2017-08,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,A,2018-07,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,A,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,A,2018-11,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,A,2019-01,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,A,2019-04,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,A,2019-06,True
+cal120,Chevrolet Bolt battery fires,z0,EWMA,A,2012-12,False
+cal120,Chevrolet Bolt battery fires,z0,EWMA,A,2014-04,False
+cal120,Chevrolet Bolt battery fires,z0,EWMA,A,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,A,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,A,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,A,2014-08,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,A,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,A,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,A,2015-01,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,N,2014-09,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,N,2015-03,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,N,2015-10,False
+cal120,Hyundai/Kia engine fires,z0,EWMA,N,2017-05,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,N,2017-08,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,N,2018-07,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,N,2018-10,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,N,2018-11,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,N,2019-01,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,N,2019-04,True
+cal120,Hyundai/Kia engine fires,z0,EWMA,N,2019-06,True
+cal120,Chevrolet Bolt battery fires,z0,EWMA,N,2012-12,False
+cal120,Chevrolet Bolt battery fires,z0,EWMA,N,2014-04,False
+cal120,Chevrolet Bolt battery fires,z0,EWMA,N,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,N,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,N,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,N,2014-08,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,N,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,N,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",z0,EWMA,N,2015-01,False
+cal120,Hyundai/Kia engine fires,MH,R1,U,2016-01,False
+cal120,Hyundai/Kia engine fires,MH,R1,U,2017-06,True
+cal120,Hyundai/Kia engine fires,MH,R1,U,2017-07,True
+cal120,Hyundai/Kia engine fires,MH,R1,U,2017-08,True
+cal120,Hyundai/Kia engine fires,MH,R1,U,2017-09,True
+cal120,Hyundai/Kia engine fires,MH,R1,U,2018-09,True
+cal120,Hyundai/Kia engine fires,MH,R1,U,2018-10,True
+cal120,Hyundai/Kia engine fires,MH,R1,U,2018-11,True
+cal120,Hyundai/Kia engine fires,MH,R1,U,2018-12,True
+cal120,Hyundai/Kia engine fires,MH,R1,U,2019-01,True
+cal120,Hyundai/Kia engine fires,MH,R1,U,2019-02,True
+cal120,Hyundai/Kia engine fires,MH,R1,U,2019-03,True
+cal120,Hyundai/Kia engine fires,MH,R1,U,2019-04,True
+cal120,Hyundai/Kia engine fires,MH,R1,U,2019-05,True
+cal120,Hyundai/Kia engine fires,MH,R1,U,2019-06,True
+cal120,Chevrolet Bolt battery fires,MH,R1,U,2014-05,False
+cal120,Chevrolet Bolt battery fires,MH,R1,U,2014-06,False
+cal120,Chevrolet Bolt battery fires,MH,R1,U,2014-07,False
+cal120,Chevrolet Bolt battery fires,MH,R1,U,2014-08,False
+cal120,Chevrolet Bolt battery fires,MH,R1,U,2014-10,False
+cal120,Chevrolet Bolt battery fires,MH,R1,U,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,U,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,U,2014-08,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,U,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,U,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,U,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,U,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,U,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,U,2015-02,False
+cal120,Hyundai/Kia engine fires,MH,R1,E,2014-11,False
+cal120,Hyundai/Kia engine fires,MH,R1,E,2016-01,False
+cal120,Hyundai/Kia engine fires,MH,R1,E,2017-06,True
+cal120,Hyundai/Kia engine fires,MH,R1,E,2017-07,True
+cal120,Hyundai/Kia engine fires,MH,R1,E,2017-08,True
+cal120,Hyundai/Kia engine fires,MH,R1,E,2017-09,True
+cal120,Hyundai/Kia engine fires,MH,R1,E,2018-09,True
+cal120,Hyundai/Kia engine fires,MH,R1,E,2018-10,True
+cal120,Hyundai/Kia engine fires,MH,R1,E,2018-11,True
+cal120,Hyundai/Kia engine fires,MH,R1,E,2018-12,True
+cal120,Hyundai/Kia engine fires,MH,R1,E,2019-01,True
+cal120,Hyundai/Kia engine fires,MH,R1,E,2019-02,True
+cal120,Hyundai/Kia engine fires,MH,R1,E,2019-03,True
+cal120,Hyundai/Kia engine fires,MH,R1,E,2019-04,True
+cal120,Hyundai/Kia engine fires,MH,R1,E,2019-05,True
+cal120,Hyundai/Kia engine fires,MH,R1,E,2019-06,True
+cal120,Hyundai/Kia engine fires,MH,R1,E,2019-07,True
+cal120,Chevrolet Bolt battery fires,MH,R1,E,2014-05,False
+cal120,Chevrolet Bolt battery fires,MH,R1,E,2014-06,False
+cal120,Chevrolet Bolt battery fires,MH,R1,E,2014-07,False
+cal120,Chevrolet Bolt battery fires,MH,R1,E,2014-08,False
+cal120,Chevrolet Bolt battery fires,MH,R1,E,2014-09,False
+cal120,Chevrolet Bolt battery fires,MH,R1,E,2014-10,False
+cal120,Chevrolet Bolt battery fires,MH,R1,E,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,E,2014-05,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,E,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,E,2014-07,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,E,2014-08,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,E,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,E,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,E,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,E,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,E,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,E,2015-02,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,E,2015-03,False
+cal120,Hyundai/Kia engine fires,MH,R1,A,2017-06,True
+cal120,Hyundai/Kia engine fires,MH,R1,A,2017-07,True
+cal120,Hyundai/Kia engine fires,MH,R1,A,2017-08,True
+cal120,Hyundai/Kia engine fires,MH,R1,A,2017-09,True
+cal120,Hyundai/Kia engine fires,MH,R1,A,2018-09,True
+cal120,Hyundai/Kia engine fires,MH,R1,A,2018-10,True
+cal120,Hyundai/Kia engine fires,MH,R1,A,2018-11,True
+cal120,Hyundai/Kia engine fires,MH,R1,A,2018-12,True
+cal120,Hyundai/Kia engine fires,MH,R1,A,2019-01,True
+cal120,Hyundai/Kia engine fires,MH,R1,A,2019-02,True
+cal120,Hyundai/Kia engine fires,MH,R1,A,2019-03,True
+cal120,Hyundai/Kia engine fires,MH,R1,A,2019-04,True
+cal120,Hyundai/Kia engine fires,MH,R1,A,2019-05,True
+cal120,Hyundai/Kia engine fires,MH,R1,A,2019-06,True
+cal120,Chevrolet Bolt battery fires,MH,R1,A,2014-05,False
+cal120,Chevrolet Bolt battery fires,MH,R1,A,2014-06,False
+cal120,Chevrolet Bolt battery fires,MH,R1,A,2014-07,False
+cal120,Chevrolet Bolt battery fires,MH,R1,A,2014-08,False
+cal120,Chevrolet Bolt battery fires,MH,R1,A,2014-09,False
+cal120,Chevrolet Bolt battery fires,MH,R1,A,2014-10,False
+cal120,Chevrolet Bolt battery fires,MH,R1,A,2014-11,False
+cal120,Chevrolet Bolt battery fires,MH,R1,A,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,A,2005-01,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,A,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,A,2014-05,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,A,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,A,2014-07,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,A,2014-08,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,A,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,A,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,A,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,A,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,A,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,A,2015-02,False
+cal120,Hyundai/Kia engine fires,MH,R1,N,2017-06,True
+cal120,Hyundai/Kia engine fires,MH,R1,N,2017-07,True
+cal120,Hyundai/Kia engine fires,MH,R1,N,2017-08,True
+cal120,Hyundai/Kia engine fires,MH,R1,N,2017-09,True
+cal120,Hyundai/Kia engine fires,MH,R1,N,2018-09,True
+cal120,Hyundai/Kia engine fires,MH,R1,N,2018-10,True
+cal120,Hyundai/Kia engine fires,MH,R1,N,2018-11,True
+cal120,Hyundai/Kia engine fires,MH,R1,N,2018-12,True
+cal120,Hyundai/Kia engine fires,MH,R1,N,2019-01,True
+cal120,Hyundai/Kia engine fires,MH,R1,N,2019-02,True
+cal120,Hyundai/Kia engine fires,MH,R1,N,2019-03,True
+cal120,Hyundai/Kia engine fires,MH,R1,N,2019-04,True
+cal120,Hyundai/Kia engine fires,MH,R1,N,2019-05,True
+cal120,Hyundai/Kia engine fires,MH,R1,N,2019-06,True
+cal120,Chevrolet Bolt battery fires,MH,R1,N,2005-01,False
+cal120,Chevrolet Bolt battery fires,MH,R1,N,2014-04,False
+cal120,Chevrolet Bolt battery fires,MH,R1,N,2014-05,False
+cal120,Chevrolet Bolt battery fires,MH,R1,N,2014-06,False
+cal120,Chevrolet Bolt battery fires,MH,R1,N,2014-07,False
+cal120,Chevrolet Bolt battery fires,MH,R1,N,2014-08,False
+cal120,Chevrolet Bolt battery fires,MH,R1,N,2014-09,False
+cal120,Chevrolet Bolt battery fires,MH,R1,N,2014-10,False
+cal120,Chevrolet Bolt battery fires,MH,R1,N,2014-11,False
+cal120,Chevrolet Bolt battery fires,MH,R1,N,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,N,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,N,2014-05,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,N,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,N,2014-07,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,N,2014-08,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,N,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,N,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,N,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,N,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,N,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",MH,R1,N,2015-02,False
+cal120,Hyundai/Kia engine fires,MH,R2,U,2014-05,False
+cal120,Hyundai/Kia engine fires,MH,R2,U,2016-01,False
+cal120,Hyundai/Kia engine fires,MH,R2,U,2017-06,True
+cal120,Hyundai/Kia engine fires,MH,R2,U,2017-08,True
+cal120,Hyundai/Kia engine fires,MH,R2,U,2017-10,True
+cal120,Hyundai/Kia engine fires,MH,R2,U,2018-09,True
+cal120,Hyundai/Kia engine fires,MH,R2,U,2018-11,True
+cal120,Hyundai/Kia engine fires,MH,R2,U,2019-01,True
+cal120,Hyundai/Kia engine fires,MH,R2,U,2019-03,True
+cal120,Hyundai/Kia engine fires,MH,R2,U,2019-05,True
+cal120,Hyundai/Kia engine fires,MH,R2,U,2019-07,True
+cal120,Chevrolet Bolt battery fires,MH,R2,U,2014-05,False
+cal120,Chevrolet Bolt battery fires,MH,R2,U,2014-07,False
+cal120,Chevrolet Bolt battery fires,MH,R2,U,2014-09,False
+cal120,Chevrolet Bolt battery fires,MH,R2,U,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,U,2014-07,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,U,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,U,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,U,2015-01,False
+cal120,Hyundai/Kia engine fires,MH,R2,E,2014-11,False
+cal120,Hyundai/Kia engine fires,MH,R2,E,2015-06,False
+cal120,Hyundai/Kia engine fires,MH,R2,E,2016-01,False
+cal120,Hyundai/Kia engine fires,MH,R2,E,2017-07,True
+cal120,Hyundai/Kia engine fires,MH,R2,E,2017-09,True
+cal120,Hyundai/Kia engine fires,MH,R2,E,2018-09,True
+cal120,Hyundai/Kia engine fires,MH,R2,E,2018-11,True
+cal120,Hyundai/Kia engine fires,MH,R2,E,2019-01,True
+cal120,Hyundai/Kia engine fires,MH,R2,E,2019-03,True
+cal120,Hyundai/Kia engine fires,MH,R2,E,2019-05,True
+cal120,Hyundai/Kia engine fires,MH,R2,E,2019-07,True
+cal120,Hyundai/Kia engine fires,MH,R2,E,2019-09,True
+cal120,Chevrolet Bolt battery fires,MH,R2,E,2005-02,False
+cal120,Chevrolet Bolt battery fires,MH,R2,E,2014-05,False
+cal120,Chevrolet Bolt battery fires,MH,R2,E,2014-07,False
+cal120,Chevrolet Bolt battery fires,MH,R2,E,2014-09,False
+cal120,Chevrolet Bolt battery fires,MH,R2,E,2014-11,False
+cal120,Chevrolet Bolt battery fires,MH,R2,E,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,E,2014-05,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,E,2014-07,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,E,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,E,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,E,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,E,2015-03,False
+cal120,Hyundai/Kia engine fires,MH,R2,A,2015-06,False
+cal120,Hyundai/Kia engine fires,MH,R2,A,2016-01,False
+cal120,Hyundai/Kia engine fires,MH,R2,A,2017-06,True
+cal120,Hyundai/Kia engine fires,MH,R2,A,2017-08,True
+cal120,Hyundai/Kia engine fires,MH,R2,A,2017-10,True
+cal120,Hyundai/Kia engine fires,MH,R2,A,2018-09,True
+cal120,Hyundai/Kia engine fires,MH,R2,A,2018-11,True
+cal120,Hyundai/Kia engine fires,MH,R2,A,2019-01,True
+cal120,Hyundai/Kia engine fires,MH,R2,A,2019-03,True
+cal120,Hyundai/Kia engine fires,MH,R2,A,2019-05,True
+cal120,Hyundai/Kia engine fires,MH,R2,A,2019-07,True
+cal120,Chevrolet Bolt battery fires,MH,R2,A,2005-02,False
+cal120,Chevrolet Bolt battery fires,MH,R2,A,2014-05,False
+cal120,Chevrolet Bolt battery fires,MH,R2,A,2014-07,False
+cal120,Chevrolet Bolt battery fires,MH,R2,A,2014-09,False
+cal120,Chevrolet Bolt battery fires,MH,R2,A,2014-11,False
+cal120,Chevrolet Bolt battery fires,MH,R2,A,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,A,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,A,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,A,2014-08,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,A,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,A,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,A,2015-02,False
+cal120,Hyundai/Kia engine fires,MH,R2,N,2014-05,False
+cal120,Hyundai/Kia engine fires,MH,R2,N,2016-01,False
+cal120,Hyundai/Kia engine fires,MH,R2,N,2017-06,True
+cal120,Hyundai/Kia engine fires,MH,R2,N,2017-08,True
+cal120,Hyundai/Kia engine fires,MH,R2,N,2017-10,True
+cal120,Hyundai/Kia engine fires,MH,R2,N,2018-09,True
+cal120,Hyundai/Kia engine fires,MH,R2,N,2018-11,True
+cal120,Hyundai/Kia engine fires,MH,R2,N,2019-01,True
+cal120,Hyundai/Kia engine fires,MH,R2,N,2019-03,True
+cal120,Hyundai/Kia engine fires,MH,R2,N,2019-05,True
+cal120,Hyundai/Kia engine fires,MH,R2,N,2019-07,True
+cal120,Chevrolet Bolt battery fires,MH,R2,N,2005-02,False
+cal120,Chevrolet Bolt battery fires,MH,R2,N,2014-05,False
+cal120,Chevrolet Bolt battery fires,MH,R2,N,2014-07,False
+cal120,Chevrolet Bolt battery fires,MH,R2,N,2014-09,False
+cal120,Chevrolet Bolt battery fires,MH,R2,N,2014-11,False
+cal120,Chevrolet Bolt battery fires,MH,R2,N,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,N,2014-04,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,N,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,N,2014-08,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,N,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,N,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",MH,R2,N,2015-02,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,U,2014-01,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,U,2014-11,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,U,2015-05,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,U,2016-01,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,U,2017-07,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,U,2017-09,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,U,2018-09,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,U,2018-10,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,U,2018-11,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,U,2018-12,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,U,2019-01,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,U,2019-02,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,U,2019-03,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,U,2019-04,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,U,2019-06,True
+cal120,Chevrolet Bolt battery fires,MH,CUSUM,U,2014-05,False
+cal120,Chevrolet Bolt battery fires,MH,CUSUM,U,2014-07,False
+cal120,Chevrolet Bolt battery fires,MH,CUSUM,U,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,U,2014-08,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,U,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,U,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,U,2015-02,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,E,2014-03,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,E,2014-11,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,E,2015-10,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,E,2017-06,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,E,2017-09,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,E,2018-08,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,E,2018-11,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,E,2019-01,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,E,2019-03,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,E,2019-05,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,E,2019-09,True
+cal120,Chevrolet Bolt battery fires,MH,CUSUM,E,2014-06,False
+cal120,Chevrolet Bolt battery fires,MH,CUSUM,E,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2015-02,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2015-09,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,A,2014-02,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,A,2015-01,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,A,2015-12,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,A,2017-07,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,A,2017-12,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,A,2018-10,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,A,2018-12,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,A,2019-02,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,A,2019-05,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,A,2021-08,False
+cal120,Chevrolet Bolt battery fires,MH,CUSUM,A,2014-06,False
+cal120,Chevrolet Bolt battery fires,MH,CUSUM,A,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,A,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,A,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,A,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,A,2015-04,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,N,2014-02,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,N,2015-01,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,N,2015-12,False
+cal120,Hyundai/Kia engine fires,MH,CUSUM,N,2017-07,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,N,2018-01,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,N,2018-10,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,N,2018-12,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,N,2019-02,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,N,2019-05,True
+cal120,Hyundai/Kia engine fires,MH,CUSUM,N,2021-10,False
+cal120,Chevrolet Bolt battery fires,MH,CUSUM,N,2014-06,False
+cal120,Chevrolet Bolt battery fires,MH,CUSUM,N,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,N,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,N,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,N,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",MH,CUSUM,N,2015-05,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,U,2014-04,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,U,2015-03,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,U,2015-12,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,U,2017-06,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,U,2017-07,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,U,2017-09,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,U,2018-09,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,U,2018-10,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,U,2018-11,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,U,2018-12,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,U,2019-01,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,U,2019-02,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,U,2019-03,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,U,2019-04,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,U,2019-06,True
+cal120,Chevrolet Bolt battery fires,MH,EWMA,U,2014-05,False
+cal120,Chevrolet Bolt battery fires,MH,EWMA,U,2014-06,False
+cal120,Chevrolet Bolt battery fires,MH,EWMA,U,2014-08,False
+cal120,Chevrolet Bolt battery fires,MH,EWMA,U,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,U,2014-07,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,U,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,U,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,U,2015-01,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,E,2014-05,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,E,2014-11,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,E,2015-05,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,E,2016-01,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,E,2017-06,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,E,2017-08,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,E,2018-04,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,E,2018-09,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,E,2018-11,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,E,2018-12,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,E,2019-01,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,E,2019-02,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,E,2019-03,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,E,2019-04,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,E,2019-06,True
+cal120,Chevrolet Bolt battery fires,MH,EWMA,E,2014-05,False
+cal120,Chevrolet Bolt battery fires,MH,EWMA,E,2014-07,False
+cal120,Chevrolet Bolt battery fires,MH,EWMA,E,2014-10,False
+cal120,Chevrolet Bolt battery fires,MH,EWMA,E,2015-02,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,E,2014-06,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,E,2014-08,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,E,2014-10,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,E,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,E,2014-12,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,E,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,E,2015-02,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,E,2015-05,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,A,2014-03,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,A,2015-03,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,A,2015-12,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,A,2017-06,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,A,2017-08,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,A,2017-11,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,A,2018-08,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,A,2018-10,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,A,2018-11,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,A,2018-12,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,A,2019-01,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,A,2019-03,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,A,2019-05,True
+cal120,Chevrolet Bolt battery fires,MH,EWMA,A,2014-05,False
+cal120,Chevrolet Bolt battery fires,MH,EWMA,A,2014-07,False
+cal120,Chevrolet Bolt battery fires,MH,EWMA,A,2014-10,False
+cal120,Chevrolet Bolt battery fires,MH,EWMA,A,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,A,2014-05,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,A,2014-07,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,A,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,A,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,A,2015-01,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,N,2014-03,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,N,2014-12,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,N,2015-11,False
+cal120,Hyundai/Kia engine fires,MH,EWMA,N,2017-06,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,N,2017-08,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,N,2018-08,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,N,2018-10,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,N,2018-11,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,N,2018-12,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,N,2019-01,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,N,2019-03,True
+cal120,Hyundai/Kia engine fires,MH,EWMA,N,2019-05,True
+cal120,Chevrolet Bolt battery fires,MH,EWMA,N,2014-05,False
+cal120,Chevrolet Bolt battery fires,MH,EWMA,N,2014-07,False
+cal120,Chevrolet Bolt battery fires,MH,EWMA,N,2014-10,False
+cal120,Chevrolet Bolt battery fires,MH,EWMA,N,2015-01,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,N,2014-05,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,N,2014-07,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,N,2014-09,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,N,2014-11,False
+cal120,"ARC inflator (all makes, air bags)",MH,EWMA,N,2015-01,False
+cal60,Hyundai/Kia engine fires,z0,R1,U,2012-05,False
+cal60,Hyundai/Kia engine fires,z0,R1,U,2014-02,False
+cal60,Hyundai/Kia engine fires,z0,R1,U,2014-08,False
+cal60,Hyundai/Kia engine fires,z0,R1,U,2014-11,False
+cal60,Hyundai/Kia engine fires,z0,R1,U,2015-03,False
+cal60,Hyundai/Kia engine fires,z0,R1,U,2015-10,False
+cal60,Hyundai/Kia engine fires,z0,R1,U,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,R1,U,2017-07,True
+cal60,Hyundai/Kia engine fires,z0,R1,U,2017-08,True
+cal60,Hyundai/Kia engine fires,z0,R1,U,2018-08,True
+cal60,Hyundai/Kia engine fires,z0,R1,U,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,R1,U,2018-11,True
+cal60,Hyundai/Kia engine fires,z0,R1,U,2018-12,True
+cal60,Hyundai/Kia engine fires,z0,R1,U,2019-01,True
+cal60,Hyundai/Kia engine fires,z0,R1,U,2019-03,True
+cal60,Hyundai/Kia engine fires,z0,R1,U,2019-04,True
+cal60,Hyundai/Kia engine fires,z0,R1,U,2019-06,True
+cal60,Chevrolet Bolt battery fires,z0,R1,U,2005-01,False
+cal60,Chevrolet Bolt battery fires,z0,R1,U,2012-12,False
+cal60,Chevrolet Bolt battery fires,z0,R1,U,2014-03,False
+cal60,Chevrolet Bolt battery fires,z0,R1,U,2014-05,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,U,2015-01,False
+cal60,Hyundai/Kia engine fires,z0,R1,E,2014-08,False
+cal60,Hyundai/Kia engine fires,z0,R1,E,2014-11,False
+cal60,Hyundai/Kia engine fires,z0,R1,E,2015-03,False
+cal60,Hyundai/Kia engine fires,z0,R1,E,2015-10,False
+cal60,Hyundai/Kia engine fires,z0,R1,E,2017-04,True
+cal60,Hyundai/Kia engine fires,z0,R1,E,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,R1,E,2017-07,True
+cal60,Hyundai/Kia engine fires,z0,R1,E,2017-08,True
+cal60,Hyundai/Kia engine fires,z0,R1,E,2018-07,True
+cal60,Hyundai/Kia engine fires,z0,R1,E,2018-08,True
+cal60,Hyundai/Kia engine fires,z0,R1,E,2018-09,True
+cal60,Hyundai/Kia engine fires,z0,R1,E,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,R1,E,2018-11,True
+cal60,Hyundai/Kia engine fires,z0,R1,E,2018-12,True
+cal60,Hyundai/Kia engine fires,z0,R1,E,2019-01,True
+cal60,Hyundai/Kia engine fires,z0,R1,E,2019-02,True
+cal60,Hyundai/Kia engine fires,z0,R1,E,2019-03,True
+cal60,Hyundai/Kia engine fires,z0,R1,E,2019-04,True
+cal60,Hyundai/Kia engine fires,z0,R1,E,2019-06,True
+cal60,Hyundai/Kia engine fires,z0,R1,E,2019-07,True
+cal60,Chevrolet Bolt battery fires,z0,R1,E,2005-01,False
+cal60,Chevrolet Bolt battery fires,z0,R1,E,2005-09,False
+cal60,Chevrolet Bolt battery fires,z0,R1,E,2012-08,False
+cal60,Chevrolet Bolt battery fires,z0,R1,E,2012-12,False
+cal60,Chevrolet Bolt battery fires,z0,R1,E,2014-03,False
+cal60,Chevrolet Bolt battery fires,z0,R1,E,2014-05,False
+cal60,Chevrolet Bolt battery fires,z0,R1,E,2014-06,False
+cal60,Chevrolet Bolt battery fires,z0,R1,E,2021-04,True
+cal60,"ARC inflator (all makes, air bags)",z0,R1,E,2014-03,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,E,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,E,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,E,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,E,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,E,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,E,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,E,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,E,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,E,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,E,2015-02,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,E,2015-05,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,E,2019-04,False
+cal60,Hyundai/Kia engine fires,z0,R1,A,2012-05,False
+cal60,Hyundai/Kia engine fires,z0,R1,A,2014-11,False
+cal60,Hyundai/Kia engine fires,z0,R1,A,2015-03,False
+cal60,Hyundai/Kia engine fires,z0,R1,A,2015-10,False
+cal60,Hyundai/Kia engine fires,z0,R1,A,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,R1,A,2017-07,True
+cal60,Hyundai/Kia engine fires,z0,R1,A,2017-08,True
+cal60,Hyundai/Kia engine fires,z0,R1,A,2018-08,True
+cal60,Hyundai/Kia engine fires,z0,R1,A,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,R1,A,2018-11,True
+cal60,Hyundai/Kia engine fires,z0,R1,A,2018-12,True
+cal60,Hyundai/Kia engine fires,z0,R1,A,2019-01,True
+cal60,Hyundai/Kia engine fires,z0,R1,A,2019-03,True
+cal60,Hyundai/Kia engine fires,z0,R1,A,2019-04,True
+cal60,Hyundai/Kia engine fires,z0,R1,A,2019-06,True
+cal60,Chevrolet Bolt battery fires,z0,R1,A,2005-01,False
+cal60,Chevrolet Bolt battery fires,z0,R1,A,2012-12,False
+cal60,Chevrolet Bolt battery fires,z0,R1,A,2014-03,False
+cal60,Chevrolet Bolt battery fires,z0,R1,A,2014-05,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,A,2014-03,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,A,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,A,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,A,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,A,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,A,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,A,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,A,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,A,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,A,2015-01,False
+cal60,Hyundai/Kia engine fires,z0,R1,N,2012-05,False
+cal60,Hyundai/Kia engine fires,z0,R1,N,2014-11,False
+cal60,Hyundai/Kia engine fires,z0,R1,N,2015-03,False
+cal60,Hyundai/Kia engine fires,z0,R1,N,2015-10,False
+cal60,Hyundai/Kia engine fires,z0,R1,N,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,R1,N,2017-07,True
+cal60,Hyundai/Kia engine fires,z0,R1,N,2017-08,True
+cal60,Hyundai/Kia engine fires,z0,R1,N,2018-08,True
+cal60,Hyundai/Kia engine fires,z0,R1,N,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,R1,N,2018-11,True
+cal60,Hyundai/Kia engine fires,z0,R1,N,2018-12,True
+cal60,Hyundai/Kia engine fires,z0,R1,N,2019-01,True
+cal60,Hyundai/Kia engine fires,z0,R1,N,2019-03,True
+cal60,Hyundai/Kia engine fires,z0,R1,N,2019-04,True
+cal60,Hyundai/Kia engine fires,z0,R1,N,2019-06,True
+cal60,Chevrolet Bolt battery fires,z0,R1,N,2005-01,False
+cal60,Chevrolet Bolt battery fires,z0,R1,N,2012-12,False
+cal60,Chevrolet Bolt battery fires,z0,R1,N,2014-03,False
+cal60,Chevrolet Bolt battery fires,z0,R1,N,2014-05,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,N,2014-03,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,N,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,N,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,N,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,N,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,N,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,N,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,N,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,N,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",z0,R1,N,2015-01,False
+cal60,Hyundai/Kia engine fires,z0,R2,U,2012-06,False
+cal60,Hyundai/Kia engine fires,z0,R2,U,2014-09,False
+cal60,Hyundai/Kia engine fires,z0,R2,U,2014-11,False
+cal60,Hyundai/Kia engine fires,z0,R2,U,2016-01,False
+cal60,Hyundai/Kia engine fires,z0,R2,U,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,R2,U,2017-08,True
+cal60,Hyundai/Kia engine fires,z0,R2,U,2018-08,True
+cal60,Hyundai/Kia engine fires,z0,R2,U,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,R2,U,2018-12,True
+cal60,Hyundai/Kia engine fires,z0,R2,U,2019-04,True
+cal60,Hyundai/Kia engine fires,z0,R2,U,2019-06,True
+cal60,Chevrolet Bolt battery fires,z0,R2,U,2005-02,False
+cal60,Chevrolet Bolt battery fires,z0,R2,U,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,U,2014-07,False
+cal60,Hyundai/Kia engine fires,z0,R2,E,2014-09,False
+cal60,Hyundai/Kia engine fires,z0,R2,E,2014-11,False
+cal60,Hyundai/Kia engine fires,z0,R2,E,2015-10,False
+cal60,Hyundai/Kia engine fires,z0,R2,E,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,R2,E,2017-07,True
+cal60,Hyundai/Kia engine fires,z0,R2,E,2017-09,True
+cal60,Hyundai/Kia engine fires,z0,R2,E,2018-06,True
+cal60,Hyundai/Kia engine fires,z0,R2,E,2018-08,True
+cal60,Hyundai/Kia engine fires,z0,R2,E,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,R2,E,2018-12,True
+cal60,Hyundai/Kia engine fires,z0,R2,E,2019-02,True
+cal60,Hyundai/Kia engine fires,z0,R2,E,2019-04,True
+cal60,Hyundai/Kia engine fires,z0,R2,E,2019-06,True
+cal60,Hyundai/Kia engine fires,z0,R2,E,2019-08,True
+cal60,Hyundai/Kia engine fires,z0,R2,E,2019-10,True
+cal60,Hyundai/Kia engine fires,z0,R2,E,2022-04,False
+cal60,Chevrolet Bolt battery fires,z0,R2,E,2005-02,False
+cal60,Chevrolet Bolt battery fires,z0,R2,E,2008-11,False
+cal60,Chevrolet Bolt battery fires,z0,R2,E,2010-07,False
+cal60,Chevrolet Bolt battery fires,z0,R2,E,2012-05,False
+cal60,Chevrolet Bolt battery fires,z0,R2,E,2013-01,False
+cal60,Chevrolet Bolt battery fires,z0,R2,E,2014-03,False
+cal60,Chevrolet Bolt battery fires,z0,R2,E,2014-05,False
+cal60,Chevrolet Bolt battery fires,z0,R2,E,2014-07,False
+cal60,Chevrolet Bolt battery fires,z0,R2,E,2014-09,False
+cal60,Chevrolet Bolt battery fires,z0,R2,E,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,E,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,E,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,E,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,E,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,E,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,E,2015-02,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,E,2015-04,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,E,2015-06,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,E,2015-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,E,2016-03,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,E,2016-07,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,E,2016-09,False
+cal60,Hyundai/Kia engine fires,z0,R2,A,2012-06,False
+cal60,Hyundai/Kia engine fires,z0,R2,A,2014-09,False
+cal60,Hyundai/Kia engine fires,z0,R2,A,2014-11,False
+cal60,Hyundai/Kia engine fires,z0,R2,A,2016-01,False
+cal60,Hyundai/Kia engine fires,z0,R2,A,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,R2,A,2017-08,True
+cal60,Hyundai/Kia engine fires,z0,R2,A,2018-08,True
+cal60,Hyundai/Kia engine fires,z0,R2,A,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,R2,A,2018-12,True
+cal60,Hyundai/Kia engine fires,z0,R2,A,2019-02,True
+cal60,Hyundai/Kia engine fires,z0,R2,A,2019-04,True
+cal60,Hyundai/Kia engine fires,z0,R2,A,2019-06,True
+cal60,Chevrolet Bolt battery fires,z0,R2,A,2005-02,False
+cal60,Chevrolet Bolt battery fires,z0,R2,A,2008-11,False
+cal60,Chevrolet Bolt battery fires,z0,R2,A,2014-03,False
+cal60,Chevrolet Bolt battery fires,z0,R2,A,2014-05,False
+cal60,Chevrolet Bolt battery fires,z0,R2,A,2014-07,False
+cal60,Chevrolet Bolt battery fires,z0,R2,A,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,A,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,A,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,A,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,A,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,A,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,A,2015-02,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,A,2015-06,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,A,2015-09,False
+cal60,Hyundai/Kia engine fires,z0,R2,N,2012-06,False
+cal60,Hyundai/Kia engine fires,z0,R2,N,2014-09,False
+cal60,Hyundai/Kia engine fires,z0,R2,N,2014-11,False
+cal60,Hyundai/Kia engine fires,z0,R2,N,2016-01,False
+cal60,Hyundai/Kia engine fires,z0,R2,N,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,R2,N,2017-08,True
+cal60,Hyundai/Kia engine fires,z0,R2,N,2018-08,True
+cal60,Hyundai/Kia engine fires,z0,R2,N,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,R2,N,2018-12,True
+cal60,Hyundai/Kia engine fires,z0,R2,N,2019-02,True
+cal60,Hyundai/Kia engine fires,z0,R2,N,2019-04,True
+cal60,Hyundai/Kia engine fires,z0,R2,N,2019-06,True
+cal60,Chevrolet Bolt battery fires,z0,R2,N,2005-02,False
+cal60,Chevrolet Bolt battery fires,z0,R2,N,2008-11,False
+cal60,Chevrolet Bolt battery fires,z0,R2,N,2014-03,False
+cal60,Chevrolet Bolt battery fires,z0,R2,N,2014-05,False
+cal60,Chevrolet Bolt battery fires,z0,R2,N,2014-07,False
+cal60,Chevrolet Bolt battery fires,z0,R2,N,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,N,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,N,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,N,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,N,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,N,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,N,2015-02,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,N,2015-06,False
+cal60,"ARC inflator (all makes, air bags)",z0,R2,N,2015-09,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,U,2012-06,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,U,2014-02,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,U,2014-09,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,U,2015-03,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,U,2015-10,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,U,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,U,2017-08,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,U,2018-07,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,U,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,U,2018-12,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,U,2019-01,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,U,2019-04,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,U,2019-07,True
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,U,2014-05,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,U,2015-01,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2014-09,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2014-11,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2015-03,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2015-10,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2017-07,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2017-09,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2018-05,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2018-07,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2018-09,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2018-11,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2018-12,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2019-01,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2019-02,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2019-03,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2019-04,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2019-06,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2019-08,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2019-12,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,E,2022-03,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,E,2005-01,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,E,2010-08,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,E,2012-06,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,E,2012-12,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,E,2014-03,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,E,2014-05,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,E,2014-07,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,E,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2015-02,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2015-05,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2015-08,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2015-11,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2016-03,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2016-08,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2019-04,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2012-06,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2014-04,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2014-10,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2015-03,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2015-10,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2017-08,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2018-05,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2018-08,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2018-11,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2018-12,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2019-01,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2019-03,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2019-05,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2019-06,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,A,2019-11,True
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,A,2005-02,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,A,2012-10,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,A,2014-03,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,A,2014-05,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,A,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2015-08,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2016-07,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2012-06,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2014-04,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2014-10,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2015-03,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2015-10,False
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2017-08,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2018-05,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2018-08,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2018-11,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2018-12,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2019-01,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2019-03,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2019-05,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2019-06,True
+cal60,Hyundai/Kia engine fires,z0,CUSUM,N,2019-11,True
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,N,2005-02,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,N,2012-10,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,N,2014-03,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,N,2014-05,False
+cal60,Chevrolet Bolt battery fires,z0,CUSUM,N,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2015-08,False
+cal60,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2016-07,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,U,2012-06,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,U,2014-02,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,U,2014-09,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,U,2015-03,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,U,2015-10,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,U,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,U,2017-08,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,U,2018-07,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,U,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,U,2018-11,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,U,2019-01,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,U,2019-04,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,U,2019-07,True
+cal60,Chevrolet Bolt battery fires,z0,EWMA,U,2014-04,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,U,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,U,2015-01,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2014-09,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2014-11,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2015-03,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2015-10,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2017-07,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2017-09,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2018-05,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2018-07,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2018-09,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2018-11,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2018-12,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2019-01,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2019-03,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2019-04,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2019-06,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2019-08,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2020-02,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,E,2022-04,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,E,2005-01,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,E,2010-08,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,E,2012-06,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,E,2012-12,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,E,2014-03,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,E,2014-05,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,E,2014-07,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,E,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,E,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,E,2015-02,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,E,2015-05,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,E,2015-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,E,2016-02,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,E,2016-07,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2012-06,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2014-04,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2014-10,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2015-03,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2015-10,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2017-08,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2018-05,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2018-08,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2018-11,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2018-12,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2019-01,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2019-03,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2019-05,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2019-06,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,A,2020-01,True
+cal60,Chevrolet Bolt battery fires,z0,EWMA,A,2005-02,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,A,2012-10,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,A,2014-03,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,A,2014-05,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,A,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,A,2014-03,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,A,2014-05,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,A,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,A,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,A,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,A,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,A,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,A,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,A,2015-09,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2012-06,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2014-04,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2014-10,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2015-03,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2015-10,False
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2017-05,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2017-08,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2018-05,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2018-08,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2018-10,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2018-11,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2018-12,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2019-01,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2019-03,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2019-05,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2019-06,True
+cal60,Hyundai/Kia engine fires,z0,EWMA,N,2020-01,True
+cal60,Chevrolet Bolt battery fires,z0,EWMA,N,2005-02,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,N,2012-10,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,N,2014-03,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,N,2014-05,False
+cal60,Chevrolet Bolt battery fires,z0,EWMA,N,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,N,2014-03,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,N,2014-05,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,N,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,N,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,N,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,N,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,N,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,N,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",z0,EWMA,N,2015-09,False
+cal60,Hyundai/Kia engine fires,MH,R1,U,2014-05,False
+cal60,Hyundai/Kia engine fires,MH,R1,U,2015-05,False
+cal60,Hyundai/Kia engine fires,MH,R1,U,2015-12,False
+cal60,Hyundai/Kia engine fires,MH,R1,U,2016-01,False
+cal60,Hyundai/Kia engine fires,MH,R1,U,2017-06,True
+cal60,Hyundai/Kia engine fires,MH,R1,U,2017-07,True
+cal60,Hyundai/Kia engine fires,MH,R1,U,2017-08,True
+cal60,Hyundai/Kia engine fires,MH,R1,U,2017-09,True
+cal60,Hyundai/Kia engine fires,MH,R1,U,2018-08,True
+cal60,Hyundai/Kia engine fires,MH,R1,U,2018-09,True
+cal60,Hyundai/Kia engine fires,MH,R1,U,2018-10,True
+cal60,Hyundai/Kia engine fires,MH,R1,U,2018-11,True
+cal60,Hyundai/Kia engine fires,MH,R1,U,2018-12,True
+cal60,Hyundai/Kia engine fires,MH,R1,U,2019-01,True
+cal60,Hyundai/Kia engine fires,MH,R1,U,2019-02,True
+cal60,Hyundai/Kia engine fires,MH,R1,U,2019-03,True
+cal60,Hyundai/Kia engine fires,MH,R1,U,2019-04,True
+cal60,Hyundai/Kia engine fires,MH,R1,U,2019-05,True
+cal60,Hyundai/Kia engine fires,MH,R1,U,2019-06,True
+cal60,Chevrolet Bolt battery fires,MH,R1,U,2014-04,False
+cal60,Chevrolet Bolt battery fires,MH,R1,U,2014-05,False
+cal60,Chevrolet Bolt battery fires,MH,R1,U,2014-06,False
+cal60,Chevrolet Bolt battery fires,MH,R1,U,2014-07,False
+cal60,Chevrolet Bolt battery fires,MH,R1,U,2014-08,False
+cal60,Chevrolet Bolt battery fires,MH,R1,U,2014-09,False
+cal60,Chevrolet Bolt battery fires,MH,R1,U,2014-10,False
+cal60,Chevrolet Bolt battery fires,MH,R1,U,2014-11,False
+cal60,Chevrolet Bolt battery fires,MH,R1,U,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,U,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,U,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,U,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,U,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,U,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,U,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,U,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,U,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,U,2015-02,False
+cal60,Hyundai/Kia engine fires,MH,R1,E,2014-05,False
+cal60,Hyundai/Kia engine fires,MH,R1,E,2014-10,False
+cal60,Hyundai/Kia engine fires,MH,R1,E,2014-11,False
+cal60,Hyundai/Kia engine fires,MH,R1,E,2016-01,False
+cal60,Hyundai/Kia engine fires,MH,R1,E,2017-06,True
+cal60,Hyundai/Kia engine fires,MH,R1,E,2017-07,True
+cal60,Hyundai/Kia engine fires,MH,R1,E,2017-08,True
+cal60,Hyundai/Kia engine fires,MH,R1,E,2017-09,True
+cal60,Hyundai/Kia engine fires,MH,R1,E,2018-08,True
+cal60,Hyundai/Kia engine fires,MH,R1,E,2018-09,True
+cal60,Hyundai/Kia engine fires,MH,R1,E,2018-10,True
+cal60,Hyundai/Kia engine fires,MH,R1,E,2018-11,True
+cal60,Hyundai/Kia engine fires,MH,R1,E,2018-12,True
+cal60,Hyundai/Kia engine fires,MH,R1,E,2019-01,True
+cal60,Hyundai/Kia engine fires,MH,R1,E,2019-02,True
+cal60,Hyundai/Kia engine fires,MH,R1,E,2019-03,True
+cal60,Hyundai/Kia engine fires,MH,R1,E,2019-04,True
+cal60,Hyundai/Kia engine fires,MH,R1,E,2019-05,True
+cal60,Hyundai/Kia engine fires,MH,R1,E,2019-06,True
+cal60,Hyundai/Kia engine fires,MH,R1,E,2019-07,True
+cal60,Chevrolet Bolt battery fires,MH,R1,E,2005-01,False
+cal60,Chevrolet Bolt battery fires,MH,R1,E,2005-02,False
+cal60,Chevrolet Bolt battery fires,MH,R1,E,2013-01,False
+cal60,Chevrolet Bolt battery fires,MH,R1,E,2014-04,False
+cal60,Chevrolet Bolt battery fires,MH,R1,E,2014-05,False
+cal60,Chevrolet Bolt battery fires,MH,R1,E,2014-06,False
+cal60,Chevrolet Bolt battery fires,MH,R1,E,2014-07,False
+cal60,Chevrolet Bolt battery fires,MH,R1,E,2014-08,False
+cal60,Chevrolet Bolt battery fires,MH,R1,E,2014-09,False
+cal60,Chevrolet Bolt battery fires,MH,R1,E,2014-10,False
+cal60,Chevrolet Bolt battery fires,MH,R1,E,2014-12,False
+cal60,Chevrolet Bolt battery fires,MH,R1,E,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,E,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,E,2014-05,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,E,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,E,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,E,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,E,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,E,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,E,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,E,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,E,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,E,2015-02,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,E,2015-03,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,E,2015-04,False
+cal60,Hyundai/Kia engine fires,MH,R1,A,2014-05,False
+cal60,Hyundai/Kia engine fires,MH,R1,A,2016-01,False
+cal60,Hyundai/Kia engine fires,MH,R1,A,2017-06,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2017-07,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2017-08,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2017-09,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2017-10,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2018-08,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2018-09,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2018-10,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2018-11,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2018-12,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2019-01,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2019-02,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2019-03,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2019-04,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2019-05,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2019-06,True
+cal60,Hyundai/Kia engine fires,MH,R1,A,2019-07,True
+cal60,Chevrolet Bolt battery fires,MH,R1,A,2005-01,False
+cal60,Chevrolet Bolt battery fires,MH,R1,A,2005-02,False
+cal60,Chevrolet Bolt battery fires,MH,R1,A,2014-04,False
+cal60,Chevrolet Bolt battery fires,MH,R1,A,2014-05,False
+cal60,Chevrolet Bolt battery fires,MH,R1,A,2014-06,False
+cal60,Chevrolet Bolt battery fires,MH,R1,A,2014-07,False
+cal60,Chevrolet Bolt battery fires,MH,R1,A,2014-08,False
+cal60,Chevrolet Bolt battery fires,MH,R1,A,2014-09,False
+cal60,Chevrolet Bolt battery fires,MH,R1,A,2014-10,False
+cal60,Chevrolet Bolt battery fires,MH,R1,A,2014-11,False
+cal60,Chevrolet Bolt battery fires,MH,R1,A,2014-12,False
+cal60,Chevrolet Bolt battery fires,MH,R1,A,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,A,2005-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,A,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,A,2014-05,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,A,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,A,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,A,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,A,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,A,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,A,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,A,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,A,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,A,2015-02,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,A,2015-03,False
+cal60,Hyundai/Kia engine fires,MH,R1,N,2015-03,False
+cal60,Hyundai/Kia engine fires,MH,R1,N,2015-10,False
+cal60,Hyundai/Kia engine fires,MH,R1,N,2016-01,False
+cal60,Hyundai/Kia engine fires,MH,R1,N,2017-05,True
+cal60,Hyundai/Kia engine fires,MH,R1,N,2017-06,True
+cal60,Hyundai/Kia engine fires,MH,R1,N,2017-07,True
+cal60,Hyundai/Kia engine fires,MH,R1,N,2017-08,True
+cal60,Hyundai/Kia engine fires,MH,R1,N,2017-09,True
+cal60,Hyundai/Kia engine fires,MH,R1,N,2018-08,True
+cal60,Hyundai/Kia engine fires,MH,R1,N,2018-09,True
+cal60,Hyundai/Kia engine fires,MH,R1,N,2018-10,True
+cal60,Hyundai/Kia engine fires,MH,R1,N,2018-11,True
+cal60,Hyundai/Kia engine fires,MH,R1,N,2018-12,True
+cal60,Hyundai/Kia engine fires,MH,R1,N,2019-01,True
+cal60,Hyundai/Kia engine fires,MH,R1,N,2019-02,True
+cal60,Hyundai/Kia engine fires,MH,R1,N,2019-03,True
+cal60,Hyundai/Kia engine fires,MH,R1,N,2019-04,True
+cal60,Hyundai/Kia engine fires,MH,R1,N,2019-05,True
+cal60,Hyundai/Kia engine fires,MH,R1,N,2019-06,True
+cal60,Chevrolet Bolt battery fires,MH,R1,N,2005-01,False
+cal60,Chevrolet Bolt battery fires,MH,R1,N,2005-02,False
+cal60,Chevrolet Bolt battery fires,MH,R1,N,2014-04,False
+cal60,Chevrolet Bolt battery fires,MH,R1,N,2014-05,False
+cal60,Chevrolet Bolt battery fires,MH,R1,N,2014-06,False
+cal60,Chevrolet Bolt battery fires,MH,R1,N,2014-07,False
+cal60,Chevrolet Bolt battery fires,MH,R1,N,2014-08,False
+cal60,Chevrolet Bolt battery fires,MH,R1,N,2014-09,False
+cal60,Chevrolet Bolt battery fires,MH,R1,N,2014-10,False
+cal60,Chevrolet Bolt battery fires,MH,R1,N,2014-11,False
+cal60,Chevrolet Bolt battery fires,MH,R1,N,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,N,2014-03,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,N,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,N,2014-05,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,N,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,N,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,N,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,N,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,N,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,N,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,N,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,N,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,R1,N,2015-02,False
+cal60,Hyundai/Kia engine fires,MH,R2,U,2013-08,False
+cal60,Hyundai/Kia engine fires,MH,R2,U,2014-04,False
+cal60,Hyundai/Kia engine fires,MH,R2,U,2014-11,False
+cal60,Hyundai/Kia engine fires,MH,R2,U,2015-01,False
+cal60,Hyundai/Kia engine fires,MH,R2,U,2015-04,False
+cal60,Hyundai/Kia engine fires,MH,R2,U,2015-06,False
+cal60,Hyundai/Kia engine fires,MH,R2,U,2015-11,False
+cal60,Hyundai/Kia engine fires,MH,R2,U,2016-01,False
+cal60,Hyundai/Kia engine fires,MH,R2,U,2017-06,True
+cal60,Hyundai/Kia engine fires,MH,R2,U,2017-08,True
+cal60,Hyundai/Kia engine fires,MH,R2,U,2017-10,True
+cal60,Hyundai/Kia engine fires,MH,R2,U,2018-09,True
+cal60,Hyundai/Kia engine fires,MH,R2,U,2018-11,True
+cal60,Hyundai/Kia engine fires,MH,R2,U,2019-01,True
+cal60,Hyundai/Kia engine fires,MH,R2,U,2019-03,True
+cal60,Hyundai/Kia engine fires,MH,R2,U,2019-05,True
+cal60,Hyundai/Kia engine fires,MH,R2,U,2019-07,True
+cal60,Chevrolet Bolt battery fires,MH,R2,U,2005-02,False
+cal60,Chevrolet Bolt battery fires,MH,R2,U,2014-05,False
+cal60,Chevrolet Bolt battery fires,MH,R2,U,2014-07,False
+cal60,Chevrolet Bolt battery fires,MH,R2,U,2014-09,False
+cal60,Chevrolet Bolt battery fires,MH,R2,U,2014-11,False
+cal60,Chevrolet Bolt battery fires,MH,R2,U,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,U,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,U,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,U,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,U,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,U,2015-03,False
+cal60,Hyundai/Kia engine fires,MH,R2,E,2013-08,False
+cal60,Hyundai/Kia engine fires,MH,R2,E,2014-05,False
+cal60,Hyundai/Kia engine fires,MH,R2,E,2014-10,False
+cal60,Hyundai/Kia engine fires,MH,R2,E,2014-12,False
+cal60,Hyundai/Kia engine fires,MH,R2,E,2015-04,False
+cal60,Hyundai/Kia engine fires,MH,R2,E,2015-06,False
+cal60,Hyundai/Kia engine fires,MH,R2,E,2015-11,False
+cal60,Hyundai/Kia engine fires,MH,R2,E,2016-01,False
+cal60,Hyundai/Kia engine fires,MH,R2,E,2017-06,True
+cal60,Hyundai/Kia engine fires,MH,R2,E,2017-08,True
+cal60,Hyundai/Kia engine fires,MH,R2,E,2017-10,True
+cal60,Hyundai/Kia engine fires,MH,R2,E,2018-09,True
+cal60,Hyundai/Kia engine fires,MH,R2,E,2018-11,True
+cal60,Hyundai/Kia engine fires,MH,R2,E,2019-01,True
+cal60,Hyundai/Kia engine fires,MH,R2,E,2019-03,True
+cal60,Hyundai/Kia engine fires,MH,R2,E,2019-05,True
+cal60,Hyundai/Kia engine fires,MH,R2,E,2019-07,True
+cal60,Hyundai/Kia engine fires,MH,R2,E,2019-09,True
+cal60,Chevrolet Bolt battery fires,MH,R2,E,2005-02,False
+cal60,Chevrolet Bolt battery fires,MH,R2,E,2005-04,False
+cal60,Chevrolet Bolt battery fires,MH,R2,E,2010-09,False
+cal60,Chevrolet Bolt battery fires,MH,R2,E,2014-05,False
+cal60,Chevrolet Bolt battery fires,MH,R2,E,2014-07,False
+cal60,Chevrolet Bolt battery fires,MH,R2,E,2014-09,False
+cal60,Chevrolet Bolt battery fires,MH,R2,E,2014-11,False
+cal60,Chevrolet Bolt battery fires,MH,R2,E,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,E,2014-05,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,E,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,E,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,E,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,E,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,E,2015-03,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,E,2015-05,False
+cal60,Hyundai/Kia engine fires,MH,R2,A,2013-08,False
+cal60,Hyundai/Kia engine fires,MH,R2,A,2014-04,False
+cal60,Hyundai/Kia engine fires,MH,R2,A,2014-11,False
+cal60,Hyundai/Kia engine fires,MH,R2,A,2015-04,False
+cal60,Hyundai/Kia engine fires,MH,R2,A,2015-06,False
+cal60,Hyundai/Kia engine fires,MH,R2,A,2015-11,False
+cal60,Hyundai/Kia engine fires,MH,R2,A,2016-01,False
+cal60,Hyundai/Kia engine fires,MH,R2,A,2016-03,False
+cal60,Hyundai/Kia engine fires,MH,R2,A,2017-06,True
+cal60,Hyundai/Kia engine fires,MH,R2,A,2017-08,True
+cal60,Hyundai/Kia engine fires,MH,R2,A,2017-10,True
+cal60,Hyundai/Kia engine fires,MH,R2,A,2018-08,True
+cal60,Hyundai/Kia engine fires,MH,R2,A,2018-10,True
+cal60,Hyundai/Kia engine fires,MH,R2,A,2018-12,True
+cal60,Hyundai/Kia engine fires,MH,R2,A,2019-02,True
+cal60,Hyundai/Kia engine fires,MH,R2,A,2019-04,True
+cal60,Hyundai/Kia engine fires,MH,R2,A,2019-06,True
+cal60,Hyundai/Kia engine fires,MH,R2,A,2019-08,True
+cal60,Chevrolet Bolt battery fires,MH,R2,A,2005-02,False
+cal60,Chevrolet Bolt battery fires,MH,R2,A,2005-04,False
+cal60,Chevrolet Bolt battery fires,MH,R2,A,2014-05,False
+cal60,Chevrolet Bolt battery fires,MH,R2,A,2014-07,False
+cal60,Chevrolet Bolt battery fires,MH,R2,A,2014-09,False
+cal60,Chevrolet Bolt battery fires,MH,R2,A,2014-11,False
+cal60,Chevrolet Bolt battery fires,MH,R2,A,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,A,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,A,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,A,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,A,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,A,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,A,2015-02,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,A,2015-04,False
+cal60,Hyundai/Kia engine fires,MH,R2,N,2014-03,False
+cal60,Hyundai/Kia engine fires,MH,R2,N,2014-05,False
+cal60,Hyundai/Kia engine fires,MH,R2,N,2014-10,False
+cal60,Hyundai/Kia engine fires,MH,R2,N,2014-12,False
+cal60,Hyundai/Kia engine fires,MH,R2,N,2015-04,False
+cal60,Hyundai/Kia engine fires,MH,R2,N,2015-11,False
+cal60,Hyundai/Kia engine fires,MH,R2,N,2016-01,False
+cal60,Hyundai/Kia engine fires,MH,R2,N,2017-06,True
+cal60,Hyundai/Kia engine fires,MH,R2,N,2017-08,True
+cal60,Hyundai/Kia engine fires,MH,R2,N,2017-10,True
+cal60,Hyundai/Kia engine fires,MH,R2,N,2018-08,True
+cal60,Hyundai/Kia engine fires,MH,R2,N,2018-10,True
+cal60,Hyundai/Kia engine fires,MH,R2,N,2018-12,True
+cal60,Hyundai/Kia engine fires,MH,R2,N,2019-02,True
+cal60,Hyundai/Kia engine fires,MH,R2,N,2019-04,True
+cal60,Hyundai/Kia engine fires,MH,R2,N,2019-06,True
+cal60,Hyundai/Kia engine fires,MH,R2,N,2019-08,True
+cal60,Chevrolet Bolt battery fires,MH,R2,N,2005-02,False
+cal60,Chevrolet Bolt battery fires,MH,R2,N,2005-04,False
+cal60,Chevrolet Bolt battery fires,MH,R2,N,2014-04,False
+cal60,Chevrolet Bolt battery fires,MH,R2,N,2014-06,False
+cal60,Chevrolet Bolt battery fires,MH,R2,N,2014-08,False
+cal60,Chevrolet Bolt battery fires,MH,R2,N,2014-10,False
+cal60,Chevrolet Bolt battery fires,MH,R2,N,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,N,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,N,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,N,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,N,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,N,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,N,2015-02,False
+cal60,"ARC inflator (all makes, air bags)",MH,R2,N,2015-04,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2013-07,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2014-02,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2014-05,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2014-12,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2015-05,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2015-12,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2017-06,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2017-08,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2017-10,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2018-08,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2018-10,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2018-11,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2018-12,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2019-01,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2019-02,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2019-03,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2019-04,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2019-06,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,U,2019-12,True
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,U,2005-04,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,U,2014-05,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,U,2014-06,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,U,2014-08,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,U,2014-10,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,U,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,U,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,U,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,U,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,U,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,U,2015-04,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2013-10,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2014-05,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2014-11,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2015-04,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2015-11,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2016-03,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2017-06,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2017-08,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2017-11,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2018-07,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2018-10,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2018-12,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2019-01,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2019-02,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2019-03,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2019-04,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2019-06,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,E,2019-09,True
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,E,2005-04,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,E,2013-01,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,E,2014-05,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,E,2014-07,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,E,2014-09,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,E,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2015-02,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2015-04,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2015-11,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2016-09,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2013-08,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2014-04,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2014-11,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2015-05,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2015-12,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2017-05,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2017-07,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2017-09,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2018-04,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2018-09,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2018-11,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2018-12,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2019-01,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2019-03,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2019-05,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,A,2019-09,True
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,A,2005-04,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,A,2014-05,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,A,2014-07,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,A,2014-10,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,A,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,A,2014-05,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,A,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,A,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,A,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,A,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,A,2015-04,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,A,2016-05,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2013-08,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2014-04,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2014-11,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2015-05,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2015-12,False
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2017-06,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2017-08,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2017-11,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2018-08,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2018-10,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2018-11,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2018-12,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2019-01,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2019-03,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2019-05,True
+cal60,Hyundai/Kia engine fires,MH,CUSUM,N,2019-09,True
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,N,2005-04,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,N,2013-01,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,N,2014-05,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,N,2014-07,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,N,2014-10,False
+cal60,Chevrolet Bolt battery fires,MH,CUSUM,N,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,N,2014-05,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,N,2014-07,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,N,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,N,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,N,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,N,2015-05,False
+cal60,"ARC inflator (all makes, air bags)",MH,CUSUM,N,2016-07,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2013-07,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2014-02,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2014-05,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2014-11,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2015-04,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2015-11,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2016-01,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2017-06,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2017-07,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2017-09,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2018-08,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2018-10,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2018-11,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2018-12,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2019-01,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2019-02,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2019-03,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2019-04,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,U,2019-06,True
+cal60,Chevrolet Bolt battery fires,MH,EWMA,U,2005-04,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,U,2014-05,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,U,2014-06,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,U,2014-08,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,U,2014-10,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,U,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,U,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,U,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,U,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,U,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,U,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,U,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,U,2015-04,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2013-08,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2014-04,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2014-10,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2015-01,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2015-05,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2015-11,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2016-02,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2017-06,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2017-07,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2017-08,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2017-10,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2018-04,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2018-09,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2018-10,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2018-11,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2018-12,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2019-01,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2019-02,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2019-03,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2019-04,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2019-05,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,E,2019-07,True
+cal60,Chevrolet Bolt battery fires,MH,EWMA,E,2005-03,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,E,2013-01,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,E,2014-05,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,E,2014-06,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,E,2014-08,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,E,2014-10,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,E,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,E,2014-05,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,E,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,E,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,E,2014-09,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,E,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,E,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,E,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,E,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,E,2015-02,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,E,2015-04,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,E,2016-05,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2013-07,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2014-02,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2014-10,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2015-03,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2015-10,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2016-01,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2017-06,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2017-08,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2017-10,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2018-07,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2018-10,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2018-11,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2018-12,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2019-01,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2019-02,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2019-03,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2019-04,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,A,2019-06,True
+cal60,Chevrolet Bolt battery fires,MH,EWMA,A,2005-03,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,A,2014-05,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,A,2014-06,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,A,2014-08,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,A,2014-10,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,A,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,A,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,A,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,A,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,A,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,A,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,A,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,A,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,A,2015-03,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2013-07,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2014-02,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2014-09,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2015-03,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2015-10,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2016-01,False
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2017-06,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2017-08,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2017-10,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2018-07,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2018-09,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2018-10,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2018-11,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2018-12,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2019-01,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2019-02,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2019-03,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2019-04,True
+cal60,Hyundai/Kia engine fires,MH,EWMA,N,2019-06,True
+cal60,Chevrolet Bolt battery fires,MH,EWMA,N,2005-03,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,N,2014-04,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,N,2014-05,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,N,2014-06,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,N,2014-08,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,N,2014-10,False
+cal60,Chevrolet Bolt battery fires,MH,EWMA,N,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,N,2014-04,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,N,2014-06,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,N,2014-08,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,N,2014-10,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,N,2014-11,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,N,2014-12,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,N,2015-01,False
+cal60,"ARC inflator (all makes, air bags)",MH,EWMA,N,2015-03,False
+strict,Hyundai/Kia engine fires,z0,R1,U,2015-03,False
+strict,Hyundai/Kia engine fires,z0,R1,U,2015-10,False
+strict,Hyundai/Kia engine fires,z0,R1,U,2018-10,True
+strict,Hyundai/Kia engine fires,z0,R1,U,2018-11,True
+strict,Hyundai/Kia engine fires,z0,R1,U,2019-01,True
+strict,Chevrolet Bolt battery fires,z0,R1,U,2014-05,False
+strict,Hyundai/Kia engine fires,z0,R1,E,2015-10,False
+strict,Hyundai/Kia engine fires,z0,R1,E,2018-10,True
+strict,Hyundai/Kia engine fires,z0,R1,E,2018-11,True
+strict,Hyundai/Kia engine fires,z0,R1,E,2018-12,True
+strict,Hyundai/Kia engine fires,z0,R1,E,2019-01,True
+strict,Hyundai/Kia engine fires,z0,R1,E,2019-06,True
+strict,Chevrolet Bolt battery fires,z0,R1,E,2014-05,False
+strict,"ARC inflator (all makes, air bags)",z0,R1,E,2014-06,False
+strict,"ARC inflator (all makes, air bags)",z0,R1,E,2014-09,False
+strict,"ARC inflator (all makes, air bags)",z0,R1,E,2014-10,False
+strict,"ARC inflator (all makes, air bags)",z0,R1,E,2014-11,False
+strict,"ARC inflator (all makes, air bags)",z0,R1,E,2014-12,False
+strict,"ARC inflator (all makes, air bags)",z0,R1,E,2015-01,False
+strict,Hyundai/Kia engine fires,z0,R1,A,2015-03,False
+strict,Hyundai/Kia engine fires,z0,R1,A,2015-10,False
+strict,Hyundai/Kia engine fires,z0,R1,A,2018-10,True
+strict,Hyundai/Kia engine fires,z0,R1,A,2018-11,True
+strict,Hyundai/Kia engine fires,z0,R1,A,2018-12,True
+strict,Hyundai/Kia engine fires,z0,R1,A,2019-01,True
+strict,Chevrolet Bolt battery fires,z0,R1,A,2014-05,False
+strict,"ARC inflator (all makes, air bags)",z0,R1,A,2014-06,False
+strict,"ARC inflator (all makes, air bags)",z0,R1,A,2014-10,False
+strict,"ARC inflator (all makes, air bags)",z0,R1,A,2015-01,False
+strict,Hyundai/Kia engine fires,z0,R1,N,2015-03,False
+strict,Hyundai/Kia engine fires,z0,R1,N,2015-10,False
+strict,Hyundai/Kia engine fires,z0,R1,N,2018-10,True
+strict,Hyundai/Kia engine fires,z0,R1,N,2018-11,True
+strict,Hyundai/Kia engine fires,z0,R1,N,2018-12,True
+strict,Hyundai/Kia engine fires,z0,R1,N,2019-01,True
+strict,Chevrolet Bolt battery fires,z0,R1,N,2014-05,False
+strict,"ARC inflator (all makes, air bags)",z0,R1,N,2014-06,False
+strict,"ARC inflator (all makes, air bags)",z0,R1,N,2014-10,False
+strict,"ARC inflator (all makes, air bags)",z0,R1,N,2015-01,False
+strict,Hyundai/Kia engine fires,z0,R2,U,2017-08,True
+strict,Hyundai/Kia engine fires,z0,R2,U,2018-11,True
+strict,Hyundai/Kia engine fires,z0,R2,U,2019-01,True
+strict,Hyundai/Kia engine fires,z0,R2,U,2019-04,True
+strict,Chevrolet Bolt battery fires,z0,R2,U,2014-04,False
+strict,Hyundai/Kia engine fires,z0,R2,E,2017-05,True
+strict,Hyundai/Kia engine fires,z0,R2,E,2017-08,True
+strict,Hyundai/Kia engine fires,z0,R2,E,2018-08,True
+strict,Hyundai/Kia engine fires,z0,R2,E,2018-10,True
+strict,Hyundai/Kia engine fires,z0,R2,E,2018-12,True
+strict,Hyundai/Kia engine fires,z0,R2,E,2019-02,True
+strict,Hyundai/Kia engine fires,z0,R2,E,2019-04,True
+strict,Hyundai/Kia engine fires,z0,R2,E,2019-07,True
+strict,Chevrolet Bolt battery fires,z0,R2,E,2014-06,False
+strict,"ARC inflator (all makes, air bags)",z0,R2,E,2014-04,False
+strict,"ARC inflator (all makes, air bags)",z0,R2,E,2014-07,False
+strict,"ARC inflator (all makes, air bags)",z0,R2,E,2014-09,False
+strict,"ARC inflator (all makes, air bags)",z0,R2,E,2014-11,False
+strict,"ARC inflator (all makes, air bags)",z0,R2,E,2015-01,False
+strict,Hyundai/Kia engine fires,z0,R2,A,2017-05,True
+strict,Hyundai/Kia engine fires,z0,R2,A,2017-08,True
+strict,Hyundai/Kia engine fires,z0,R2,A,2018-11,True
+strict,Hyundai/Kia engine fires,z0,R2,A,2019-01,True
+strict,Hyundai/Kia engine fires,z0,R2,A,2019-04,True
+strict,Chevrolet Bolt battery fires,z0,R2,A,2014-04,False
+strict,"ARC inflator (all makes, air bags)",z0,R2,A,2014-04,False
+strict,"ARC inflator (all makes, air bags)",z0,R2,A,2014-07,False
+strict,"ARC inflator (all makes, air bags)",z0,R2,A,2014-09,False
+strict,"ARC inflator (all makes, air bags)",z0,R2,A,2014-11,False
+strict,"ARC inflator (all makes, air bags)",z0,R2,A,2015-01,False
+strict,Hyundai/Kia engine fires,z0,R2,N,2017-05,True
+strict,Hyundai/Kia engine fires,z0,R2,N,2017-08,True
+strict,Hyundai/Kia engine fires,z0,R2,N,2018-11,True
+strict,Hyundai/Kia engine fires,z0,R2,N,2019-01,True
+strict,Hyundai/Kia engine fires,z0,R2,N,2019-04,True
+strict,Chevrolet Bolt battery fires,z0,R2,N,2014-04,False
+strict,"ARC inflator (all makes, air bags)",z0,R2,N,2014-04,False
+strict,"ARC inflator (all makes, air bags)",z0,R2,N,2014-07,False
+strict,"ARC inflator (all makes, air bags)",z0,R2,N,2014-09,False
+strict,"ARC inflator (all makes, air bags)",z0,R2,N,2014-11,False
+strict,"ARC inflator (all makes, air bags)",z0,R2,N,2015-01,False
+strict,Hyundai/Kia engine fires,z0,CUSUM,U,2015-03,False
+strict,Hyundai/Kia engine fires,z0,CUSUM,U,2017-08,True
+strict,Hyundai/Kia engine fires,z0,CUSUM,U,2018-10,True
+strict,Hyundai/Kia engine fires,z0,CUSUM,U,2018-12,True
+strict,Hyundai/Kia engine fires,z0,CUSUM,U,2019-03,True
+strict,Chevrolet Bolt battery fires,z0,CUSUM,U,2014-05,False
+strict,Hyundai/Kia engine fires,z0,CUSUM,E,2015-10,False
+strict,Hyundai/Kia engine fires,z0,CUSUM,E,2017-09,True
+strict,Hyundai/Kia engine fires,z0,CUSUM,E,2018-10,True
+strict,Hyundai/Kia engine fires,z0,CUSUM,E,2019-01,True
+strict,Hyundai/Kia engine fires,z0,CUSUM,E,2019-06,True
+strict,Chevrolet Bolt battery fires,z0,CUSUM,E,2014-06,False
+strict,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-07,False
+strict,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2014-11,False
+strict,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2015-01,False
+strict,"ARC inflator (all makes, air bags)",z0,CUSUM,E,2015-12,False
+strict,Hyundai/Kia engine fires,z0,CUSUM,A,2015-03,False
+strict,Hyundai/Kia engine fires,z0,CUSUM,A,2017-11,True
+strict,Hyundai/Kia engine fires,z0,CUSUM,A,2018-10,True
+strict,Hyundai/Kia engine fires,z0,CUSUM,A,2019-01,True
+strict,Hyundai/Kia engine fires,z0,CUSUM,A,2019-10,True
+strict,Chevrolet Bolt battery fires,z0,CUSUM,A,2014-09,False
+strict,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2014-08,False
+strict,"ARC inflator (all makes, air bags)",z0,CUSUM,A,2015-01,False
+strict,Hyundai/Kia engine fires,z0,CUSUM,N,2015-03,False
+strict,Hyundai/Kia engine fires,z0,CUSUM,N,2017-11,True
+strict,Hyundai/Kia engine fires,z0,CUSUM,N,2018-10,True
+strict,Hyundai/Kia engine fires,z0,CUSUM,N,2019-01,True
+strict,Hyundai/Kia engine fires,z0,CUSUM,N,2019-10,True
+strict,Chevrolet Bolt battery fires,z0,CUSUM,N,2014-09,False
+strict,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2014-08,False
+strict,"ARC inflator (all makes, air bags)",z0,CUSUM,N,2015-01,False
+strict,Hyundai/Kia engine fires,z0,EWMA,U,2015-03,False
+strict,Hyundai/Kia engine fires,z0,EWMA,U,2017-08,True
+strict,Hyundai/Kia engine fires,z0,EWMA,U,2018-10,True
+strict,Hyundai/Kia engine fires,z0,EWMA,U,2018-12,True
+strict,Hyundai/Kia engine fires,z0,EWMA,U,2019-03,True
+strict,Chevrolet Bolt battery fires,z0,EWMA,U,2014-05,False
+strict,Hyundai/Kia engine fires,z0,EWMA,E,2015-10,False
+strict,Hyundai/Kia engine fires,z0,EWMA,E,2017-07,True
+strict,Hyundai/Kia engine fires,z0,EWMA,E,2018-08,True
+strict,Hyundai/Kia engine fires,z0,EWMA,E,2018-11,True
+strict,Hyundai/Kia engine fires,z0,EWMA,E,2019-01,True
+strict,Hyundai/Kia engine fires,z0,EWMA,E,2019-04,True
+strict,Hyundai/Kia engine fires,z0,EWMA,E,2019-06,True
+strict,Chevrolet Bolt battery fires,z0,EWMA,E,2014-05,False
+strict,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-06,False
+strict,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-09,False
+strict,"ARC inflator (all makes, air bags)",z0,EWMA,E,2014-11,False
+strict,"ARC inflator (all makes, air bags)",z0,EWMA,E,2015-01,False
+strict,Hyundai/Kia engine fires,z0,EWMA,A,2015-03,False
+strict,Hyundai/Kia engine fires,z0,EWMA,A,2017-08,True
+strict,Hyundai/Kia engine fires,z0,EWMA,A,2018-08,True
+strict,Hyundai/Kia engine fires,z0,EWMA,A,2018-11,True
+strict,Hyundai/Kia engine fires,z0,EWMA,A,2019-01,True
+strict,Hyundai/Kia engine fires,z0,EWMA,A,2019-06,True
+strict,Chevrolet Bolt battery fires,z0,EWMA,A,2014-05,False
+strict,"ARC inflator (all makes, air bags)",z0,EWMA,A,2014-06,False
+strict,"ARC inflator (all makes, air bags)",z0,EWMA,A,2014-09,False
+strict,"ARC inflator (all makes, air bags)",z0,EWMA,A,2014-11,False
+strict,Hyundai/Kia engine fires,z0,EWMA,N,2015-03,False
+strict,Hyundai/Kia engine fires,z0,EWMA,N,2017-08,True
+strict,Hyundai/Kia engine fires,z0,EWMA,N,2018-08,True
+strict,Hyundai/Kia engine fires,z0,EWMA,N,2018-11,True
+strict,Hyundai/Kia engine fires,z0,EWMA,N,2019-01,True
+strict,Hyundai/Kia engine fires,z0,EWMA,N,2019-06,True
+strict,Chevrolet Bolt battery fires,z0,EWMA,N,2014-05,False
+strict,"ARC inflator (all makes, air bags)",z0,EWMA,N,2014-06,False
+strict,"ARC inflator (all makes, air bags)",z0,EWMA,N,2014-09,False
+strict,"ARC inflator (all makes, air bags)",z0,EWMA,N,2014-11,False
+strict,Hyundai/Kia engine fires,MH,R1,U,2017-06,True
+strict,Hyundai/Kia engine fires,MH,R1,U,2017-07,True
+strict,Hyundai/Kia engine fires,MH,R1,U,2017-08,True
+strict,Hyundai/Kia engine fires,MH,R1,U,2018-10,True
+strict,Hyundai/Kia engine fires,MH,R1,U,2018-11,True
+strict,Hyundai/Kia engine fires,MH,R1,U,2018-12,True
+strict,Hyundai/Kia engine fires,MH,R1,U,2019-01,True
+strict,Hyundai/Kia engine fires,MH,R1,U,2019-02,True
+strict,Hyundai/Kia engine fires,MH,R1,U,2019-03,True
+strict,Hyundai/Kia engine fires,MH,R1,U,2019-04,True
+strict,Chevrolet Bolt battery fires,MH,R1,U,2014-05,False
+strict,Chevrolet Bolt battery fires,MH,R1,U,2014-06,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,U,2014-10,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,U,2014-11,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,U,2014-12,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,U,2015-01,False
+strict,Hyundai/Kia engine fires,MH,R1,E,2017-06,True
+strict,Hyundai/Kia engine fires,MH,R1,E,2017-07,True
+strict,Hyundai/Kia engine fires,MH,R1,E,2017-08,True
+strict,Hyundai/Kia engine fires,MH,R1,E,2017-09,True
+strict,Hyundai/Kia engine fires,MH,R1,E,2018-10,True
+strict,Hyundai/Kia engine fires,MH,R1,E,2018-11,True
+strict,Hyundai/Kia engine fires,MH,R1,E,2018-12,True
+strict,Hyundai/Kia engine fires,MH,R1,E,2019-01,True
+strict,Hyundai/Kia engine fires,MH,R1,E,2019-02,True
+strict,Hyundai/Kia engine fires,MH,R1,E,2019-03,True
+strict,Hyundai/Kia engine fires,MH,R1,E,2019-04,True
+strict,Hyundai/Kia engine fires,MH,R1,E,2019-05,True
+strict,Hyundai/Kia engine fires,MH,R1,E,2019-06,True
+strict,Chevrolet Bolt battery fires,MH,R1,E,2014-05,False
+strict,Chevrolet Bolt battery fires,MH,R1,E,2014-06,False
+strict,Chevrolet Bolt battery fires,MH,R1,E,2014-07,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,E,2014-06,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,E,2014-07,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,E,2014-08,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,E,2014-09,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,E,2014-10,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,E,2014-11,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,E,2014-12,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,E,2015-01,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,E,2015-02,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,E,2015-03,False
+strict,Hyundai/Kia engine fires,MH,R1,A,2017-06,True
+strict,Hyundai/Kia engine fires,MH,R1,A,2017-07,True
+strict,Hyundai/Kia engine fires,MH,R1,A,2017-08,True
+strict,Hyundai/Kia engine fires,MH,R1,A,2017-09,True
+strict,Hyundai/Kia engine fires,MH,R1,A,2018-10,True
+strict,Hyundai/Kia engine fires,MH,R1,A,2018-11,True
+strict,Hyundai/Kia engine fires,MH,R1,A,2018-12,True
+strict,Hyundai/Kia engine fires,MH,R1,A,2019-01,True
+strict,Hyundai/Kia engine fires,MH,R1,A,2019-02,True
+strict,Hyundai/Kia engine fires,MH,R1,A,2019-03,True
+strict,Hyundai/Kia engine fires,MH,R1,A,2019-04,True
+strict,Hyundai/Kia engine fires,MH,R1,A,2019-05,True
+strict,Chevrolet Bolt battery fires,MH,R1,A,2014-05,False
+strict,Chevrolet Bolt battery fires,MH,R1,A,2014-06,False
+strict,Chevrolet Bolt battery fires,MH,R1,A,2014-07,False
+strict,Chevrolet Bolt battery fires,MH,R1,A,2014-10,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,A,2014-06,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,A,2014-07,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,A,2014-08,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,A,2014-09,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,A,2014-10,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,A,2014-11,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,A,2014-12,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,A,2015-01,False
+strict,Hyundai/Kia engine fires,MH,R1,N,2017-07,True
+strict,Hyundai/Kia engine fires,MH,R1,N,2017-08,True
+strict,Hyundai/Kia engine fires,MH,R1,N,2018-10,True
+strict,Hyundai/Kia engine fires,MH,R1,N,2018-11,True
+strict,Hyundai/Kia engine fires,MH,R1,N,2018-12,True
+strict,Hyundai/Kia engine fires,MH,R1,N,2019-01,True
+strict,Hyundai/Kia engine fires,MH,R1,N,2019-02,True
+strict,Hyundai/Kia engine fires,MH,R1,N,2019-03,True
+strict,Hyundai/Kia engine fires,MH,R1,N,2019-04,True
+strict,Chevrolet Bolt battery fires,MH,R1,N,2014-05,False
+strict,Chevrolet Bolt battery fires,MH,R1,N,2014-06,False
+strict,Chevrolet Bolt battery fires,MH,R1,N,2014-10,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,N,2014-06,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,N,2014-07,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,N,2014-08,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,N,2014-09,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,N,2014-10,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,N,2014-11,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,N,2014-12,False
+strict,"ARC inflator (all makes, air bags)",MH,R1,N,2015-01,False
+strict,Hyundai/Kia engine fires,MH,R2,U,2017-07,True
+strict,Hyundai/Kia engine fires,MH,R2,U,2017-09,True
+strict,Hyundai/Kia engine fires,MH,R2,U,2018-11,True
+strict,Hyundai/Kia engine fires,MH,R2,U,2019-01,True
+strict,Hyundai/Kia engine fires,MH,R2,U,2019-03,True
+strict,Hyundai/Kia engine fires,MH,R2,U,2019-05,True
+strict,Chevrolet Bolt battery fires,MH,R2,U,2014-06,False
+strict,Chevrolet Bolt battery fires,MH,R2,U,2014-08,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,U,2014-10,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,U,2014-12,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,U,2015-02,False
+strict,Hyundai/Kia engine fires,MH,R2,E,2017-07,True
+strict,Hyundai/Kia engine fires,MH,R2,E,2017-09,True
+strict,Hyundai/Kia engine fires,MH,R2,E,2018-10,True
+strict,Hyundai/Kia engine fires,MH,R2,E,2018-12,True
+strict,Hyundai/Kia engine fires,MH,R2,E,2019-02,True
+strict,Hyundai/Kia engine fires,MH,R2,E,2019-04,True
+strict,Hyundai/Kia engine fires,MH,R2,E,2019-06,True
+strict,Chevrolet Bolt battery fires,MH,R2,E,2014-06,False
+strict,Chevrolet Bolt battery fires,MH,R2,E,2014-08,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,E,2014-07,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,E,2014-09,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,E,2014-11,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,E,2015-01,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,E,2015-03,False
+strict,Hyundai/Kia engine fires,MH,R2,A,2017-07,True
+strict,Hyundai/Kia engine fires,MH,R2,A,2017-09,True
+strict,Hyundai/Kia engine fires,MH,R2,A,2018-11,True
+strict,Hyundai/Kia engine fires,MH,R2,A,2019-01,True
+strict,Hyundai/Kia engine fires,MH,R2,A,2019-03,True
+strict,Hyundai/Kia engine fires,MH,R2,A,2019-05,True
+strict,Chevrolet Bolt battery fires,MH,R2,A,2014-06,False
+strict,Chevrolet Bolt battery fires,MH,R2,A,2014-08,False
+strict,Chevrolet Bolt battery fires,MH,R2,A,2014-10,False
+strict,Chevrolet Bolt battery fires,MH,R2,A,2014-12,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,A,2014-05,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,A,2014-07,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,A,2014-09,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,A,2014-11,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,A,2015-01,False
+strict,Hyundai/Kia engine fires,MH,R2,N,2017-07,True
+strict,Hyundai/Kia engine fires,MH,R2,N,2017-09,True
+strict,Hyundai/Kia engine fires,MH,R2,N,2018-11,True
+strict,Hyundai/Kia engine fires,MH,R2,N,2019-01,True
+strict,Hyundai/Kia engine fires,MH,R2,N,2019-03,True
+strict,Hyundai/Kia engine fires,MH,R2,N,2019-05,True
+strict,Chevrolet Bolt battery fires,MH,R2,N,2014-05,False
+strict,Chevrolet Bolt battery fires,MH,R2,N,2014-07,False
+strict,Chevrolet Bolt battery fires,MH,R2,N,2014-09,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,N,2014-05,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,N,2014-07,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,N,2014-09,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,N,2014-11,False
+strict,"ARC inflator (all makes, air bags)",MH,R2,N,2015-01,False
+strict,Hyundai/Kia engine fires,MH,CUSUM,U,2017-07,True
+strict,Hyundai/Kia engine fires,MH,CUSUM,U,2017-09,True
+strict,Hyundai/Kia engine fires,MH,CUSUM,U,2018-10,True
+strict,Hyundai/Kia engine fires,MH,CUSUM,U,2018-11,True
+strict,Hyundai/Kia engine fires,MH,CUSUM,U,2018-12,True
+strict,Hyundai/Kia engine fires,MH,CUSUM,U,2019-01,True
+strict,Hyundai/Kia engine fires,MH,CUSUM,U,2019-02,True
+strict,Hyundai/Kia engine fires,MH,CUSUM,U,2019-04,True
+strict,Chevrolet Bolt battery fires,MH,CUSUM,U,2014-05,False
+strict,Chevrolet Bolt battery fires,MH,CUSUM,U,2014-07,False
+strict,Chevrolet Bolt battery fires,MH,CUSUM,U,2014-12,False
+strict,"ARC inflator (all makes, air bags)",MH,CUSUM,U,2014-10,False
+strict,"ARC inflator (all makes, air bags)",MH,CUSUM,U,2014-12,False
+strict,Hyundai/Kia engine fires,MH,CUSUM,E,2015-06,False
+strict,Hyundai/Kia engine fires,MH,CUSUM,E,2017-10,True
+strict,Hyundai/Kia engine fires,MH,CUSUM,E,2018-12,True
+strict,Hyundai/Kia engine fires,MH,CUSUM,E,2019-04,True
+strict,Chevrolet Bolt battery fires,MH,CUSUM,E,2014-12,False
+strict,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2014-11,False
+strict,"ARC inflator (all makes, air bags)",MH,CUSUM,E,2015-02,False
+strict,Hyundai/Kia engine fires,MH,CUSUM,A,2015-07,False
+strict,Hyundai/Kia engine fires,MH,CUSUM,A,2017-11,True
+strict,Hyundai/Kia engine fires,MH,CUSUM,A,2019-01,True
+strict,Hyundai/Kia engine fires,MH,CUSUM,A,2021-08,False
+strict,Chevrolet Bolt battery fires,MH,CUSUM,A,2014-12,False
+strict,"ARC inflator (all makes, air bags)",MH,CUSUM,A,2014-11,False
+strict,Hyundai/Kia engine fires,MH,CUSUM,N,2015-10,False
+strict,Hyundai/Kia engine fires,MH,CUSUM,N,2018-05,True
+strict,Hyundai/Kia engine fires,MH,CUSUM,N,2019-01,True
+strict,Chevrolet Bolt battery fires,MH,CUSUM,N,2014-12,False
+strict,"ARC inflator (all makes, air bags)",MH,CUSUM,N,2014-11,False
+strict,Hyundai/Kia engine fires,MH,EWMA,U,2017-07,True
+strict,Hyundai/Kia engine fires,MH,EWMA,U,2017-09,True
+strict,Hyundai/Kia engine fires,MH,EWMA,U,2018-10,True
+strict,Hyundai/Kia engine fires,MH,EWMA,U,2018-11,True
+strict,Hyundai/Kia engine fires,MH,EWMA,U,2018-12,True
+strict,Hyundai/Kia engine fires,MH,EWMA,U,2019-01,True
+strict,Hyundai/Kia engine fires,MH,EWMA,U,2019-02,True
+strict,Hyundai/Kia engine fires,MH,EWMA,U,2019-03,True
+strict,Hyundai/Kia engine fires,MH,EWMA,U,2019-05,True
+strict,Chevrolet Bolt battery fires,MH,EWMA,U,2014-05,False
+strict,Chevrolet Bolt battery fires,MH,EWMA,U,2014-07,False
+strict,Chevrolet Bolt battery fires,MH,EWMA,U,2014-12,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,U,2014-09,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,U,2014-11,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,U,2015-01,False
+strict,Hyundai/Kia engine fires,MH,EWMA,E,2017-07,True
+strict,Hyundai/Kia engine fires,MH,EWMA,E,2018-10,True
+strict,Hyundai/Kia engine fires,MH,EWMA,E,2018-12,True
+strict,Hyundai/Kia engine fires,MH,EWMA,E,2019-02,True
+strict,Hyundai/Kia engine fires,MH,EWMA,E,2019-03,True
+strict,Hyundai/Kia engine fires,MH,EWMA,E,2019-05,True
+strict,Chevrolet Bolt battery fires,MH,EWMA,E,2014-06,False
+strict,Chevrolet Bolt battery fires,MH,EWMA,E,2014-12,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,E,2014-07,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,E,2014-10,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,E,2014-12,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,E,2015-01,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,E,2015-02,False
+strict,Hyundai/Kia engine fires,MH,EWMA,A,2017-07,True
+strict,Hyundai/Kia engine fires,MH,EWMA,A,2018-10,True
+strict,Hyundai/Kia engine fires,MH,EWMA,A,2018-12,True
+strict,Hyundai/Kia engine fires,MH,EWMA,A,2019-02,True
+strict,Hyundai/Kia engine fires,MH,EWMA,A,2019-04,True
+strict,Chevrolet Bolt battery fires,MH,EWMA,A,2014-06,False
+strict,Chevrolet Bolt battery fires,MH,EWMA,A,2014-10,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,A,2014-06,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,A,2014-09,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,A,2014-11,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,A,2015-02,False
+strict,Hyundai/Kia engine fires,MH,EWMA,N,2017-07,True
+strict,Hyundai/Kia engine fires,MH,EWMA,N,2018-10,True
+strict,Hyundai/Kia engine fires,MH,EWMA,N,2018-12,True
+strict,Hyundai/Kia engine fires,MH,EWMA,N,2019-02,True
+strict,Hyundai/Kia engine fires,MH,EWMA,N,2019-05,True
+strict,Chevrolet Bolt battery fires,MH,EWMA,N,2014-06,False
+strict,Chevrolet Bolt battery fires,MH,EWMA,N,2014-10,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,N,2014-06,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,N,2014-09,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,N,2014-11,False
+strict,"ARC inflator (all makes, air bags)",MH,EWMA,N,2015-02,False
+U_nominal,Hyundai/Kia engine fires,z0,R1,U,2015-03,False
+U_nominal,Hyundai/Kia engine fires,z0,R1,U,2015-10,False
+U_nominal,Hyundai/Kia engine fires,z0,R1,U,2018-10,True
+U_nominal,Hyundai/Kia engine fires,z0,R1,U,2018-11,True
+U_nominal,Hyundai/Kia engine fires,z0,R1,U,2018-12,True
+U_nominal,Hyundai/Kia engine fires,z0,R1,U,2019-01,True
+U_nominal,Chevrolet Bolt battery fires,z0,R1,U,2014-05,False
+U_nominal,Hyundai/Kia engine fires,z0,R2,U,2018-11,True
+U_nominal,Hyundai/Kia engine fires,z0,R2,U,2019-01,True
+U_nominal,Hyundai/Kia engine fires,z0,CUSUM,U,2017-08,True
+U_nominal,Hyundai/Kia engine fires,z0,CUSUM,U,2018-10,True
+U_nominal,Hyundai/Kia engine fires,z0,CUSUM,U,2018-12,True
+U_nominal,Hyundai/Kia engine fires,z0,CUSUM,U,2019-03,True
+U_nominal,Chevrolet Bolt battery fires,z0,CUSUM,U,2014-05,False
+U_nominal,Hyundai/Kia engine fires,z0,EWMA,U,2015-10,False
+U_nominal,Hyundai/Kia engine fires,z0,EWMA,U,2017-08,True
+U_nominal,Hyundai/Kia engine fires,z0,EWMA,U,2018-10,True
+U_nominal,Hyundai/Kia engine fires,z0,EWMA,U,2018-12,True
+U_nominal,Hyundai/Kia engine fires,z0,EWMA,U,2019-03,True
+U_nominal,Chevrolet Bolt battery fires,z0,EWMA,U,2014-05,False
+U_nominal,Hyundai/Kia engine fires,MH,R1,U,2016-01,False
+U_nominal,Hyundai/Kia engine fires,MH,R1,U,2017-06,True
+U_nominal,Hyundai/Kia engine fires,MH,R1,U,2017-07,True
+U_nominal,Hyundai/Kia engine fires,MH,R1,U,2017-08,True
+U_nominal,Hyundai/Kia engine fires,MH,R1,U,2017-09,True
+U_nominal,Hyundai/Kia engine fires,MH,R1,U,2018-10,True
+U_nominal,Hyundai/Kia engine fires,MH,R1,U,2018-11,True
+U_nominal,Hyundai/Kia engine fires,MH,R1,U,2018-12,True
+U_nominal,Hyundai/Kia engine fires,MH,R1,U,2019-01,True
+U_nominal,Hyundai/Kia engine fires,MH,R1,U,2019-02,True
+U_nominal,Hyundai/Kia engine fires,MH,R1,U,2019-03,True
+U_nominal,Hyundai/Kia engine fires,MH,R1,U,2019-04,True
+U_nominal,Hyundai/Kia engine fires,MH,R1,U,2019-05,True
+U_nominal,Hyundai/Kia engine fires,MH,R1,U,2019-06,True
+U_nominal,Chevrolet Bolt battery fires,MH,R1,U,2014-05,False
+U_nominal,Chevrolet Bolt battery fires,MH,R1,U,2014-06,False
+U_nominal,Chevrolet Bolt battery fires,MH,R1,U,2014-07,False
+U_nominal,Chevrolet Bolt battery fires,MH,R1,U,2014-08,False
+U_nominal,Chevrolet Bolt battery fires,MH,R1,U,2014-10,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,R1,U,2014-08,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,R1,U,2014-09,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,R1,U,2014-10,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,R1,U,2014-11,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,R1,U,2014-12,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,R1,U,2015-01,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,R1,U,2015-02,False
+U_nominal,Hyundai/Kia engine fires,MH,R2,U,2017-07,True
+U_nominal,Hyundai/Kia engine fires,MH,R2,U,2017-09,True
+U_nominal,Hyundai/Kia engine fires,MH,R2,U,2018-11,True
+U_nominal,Hyundai/Kia engine fires,MH,R2,U,2019-01,True
+U_nominal,Hyundai/Kia engine fires,MH,R2,U,2019-03,True
+U_nominal,Hyundai/Kia engine fires,MH,R2,U,2019-05,True
+U_nominal,Chevrolet Bolt battery fires,MH,R2,U,2014-06,False
+U_nominal,Chevrolet Bolt battery fires,MH,R2,U,2014-08,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,R2,U,2014-09,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,R2,U,2014-11,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,R2,U,2015-01,False
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2013-08,False
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2014-04,False
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2014-12,False
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2015-05,False
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2016-01,False
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2017-06,True
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2017-08,True
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2017-10,True
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2018-09,True
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2018-10,True
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2018-11,True
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2018-12,True
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2019-01,True
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2019-02,True
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2019-03,True
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2019-04,True
+U_nominal,Hyundai/Kia engine fires,MH,CUSUM,U,2019-06,True
+U_nominal,Chevrolet Bolt battery fires,MH,CUSUM,U,2014-05,False
+U_nominal,Chevrolet Bolt battery fires,MH,CUSUM,U,2014-07,False
+U_nominal,Chevrolet Bolt battery fires,MH,CUSUM,U,2014-10,False
+U_nominal,Chevrolet Bolt battery fires,MH,CUSUM,U,2015-01,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,CUSUM,U,2014-07,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,CUSUM,U,2014-09,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,CUSUM,U,2014-11,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,CUSUM,U,2015-01,False
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2013-08,False
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2014-04,False
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2014-12,False
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2015-05,False
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2015-12,False
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2017-06,True
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2017-07,True
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2017-09,True
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2018-08,True
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2018-10,True
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2018-11,True
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2018-12,True
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2019-01,True
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2019-02,True
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2019-03,True
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2019-04,True
+U_nominal,Hyundai/Kia engine fires,MH,EWMA,U,2019-06,True
+U_nominal,Chevrolet Bolt battery fires,MH,EWMA,U,2014-05,False
+U_nominal,Chevrolet Bolt battery fires,MH,EWMA,U,2014-06,False
+U_nominal,Chevrolet Bolt battery fires,MH,EWMA,U,2014-08,False
+U_nominal,Chevrolet Bolt battery fires,MH,EWMA,U,2014-10,False
+U_nominal,Chevrolet Bolt battery fires,MH,EWMA,U,2015-01,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,EWMA,U,2014-07,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,EWMA,U,2014-09,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,EWMA,U,2014-11,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,EWMA,U,2014-12,False
+U_nominal,"ARC inflator (all makes, air bags)",MH,EWMA,U,2015-02,False

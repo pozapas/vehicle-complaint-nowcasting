@@ -1,0 +1,48 @@
+{
+  "evaluated_utc": "2026-11-23T23:54:56+00:00",
+  "rule": "(i) >= 107 of 214 streams with >= 1 combined primary event in 2005-01..2025-06 and (ii) >= 200 combined primary events in that period across the 214 streams",
+  "streams_with_primary_event": 198,
+  "primary_events": 3457,
+  "primary_investigation_events": 701,
+  "primary_recall_events": 2756,
+  "condition_i_pass": true,
+  "condition_ii_pass": true,
+  "gate_passed": true,
+  "descriptive": {
+    "investigation_events_all": 753,
+    "investigation_events_primary": 701,
+    "investigation_events_excluded_post_recall": 52,
+    "recall_events_by_category": {
+      "primary_vehicle_defect": 2756,
+      "compliance_vehicle": 519,
+      "non_vehicle": 129,
+      "vehicle_defect_other_initiator": 1
+    },
+    "streams_with_primary_investigation_event": 172,
+    "streams_with_primary_recall_event": 183,
+    "all_files_investigation_events_any_make": 5994,
+    "all_files_recall_events_any_make": 38882
+  },
+  "zero_row_counts": {
+    "FLAT_INV": {
+      "make": 0,
+      "family": 1,
+      "stream": 16
+    },
+    "FLAT_RCL_PRE_2010": {
+      "make": 1,
+      "family": 3,
+      "stream": 52
+    },
+    "FLAT_RCL_POST_2010": {
+      "make": 1,
+      "family": 0,
+      "stream": 31
+    },
+    "RCL_combined_dedup": {
+      "make": 0,
+      "family": 0,
+      "stream": 10
+    }
+  }
+}

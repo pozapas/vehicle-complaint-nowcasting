@@ -1,0 +1,25 @@
+# Raw NHTSA flat files. Too large to version; see CHECKSUMS.txt and the README.
+# Data/processed/ is versioned: it holds the analysis-ready complaint table.
+/Data/*.txt
+/Data/*.md
+/Data/external/
+data/raw/
+
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini

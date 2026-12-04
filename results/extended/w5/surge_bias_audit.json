@@ -1,0 +1,11 @@
+{
+  "prereg": {
+    "file": "W5_eb.md",
+    "sha256": "47c934206312b1236345a4681cecda1b2ba21e20d46e600186781bbe124b3b42",
+    "frozen_utc": "2026-11-23T22:59:19+00:00",
+    "checked_utc": "2026-11-23T23:46:21+00:00"
+  },
+  "step_size1_h0_gp_minus_cl": -0.28336218878108743,
+  "W12_rule_gp_understates_surges": true,
+  "seconds": 58.0
+}

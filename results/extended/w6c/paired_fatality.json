@@ -1,0 +1,45 @@
+{
+  "prereg": {
+    "file": "W6c_paired.md",
+    "sha256": "d361e3ecac1ce3de1b11637d9227cdd61bc5f09d7c13e07059bec16f93beb3bc",
+    "frozen_utc": "2026-11-28T18:41:40+00:00",
+    "checked_utc": "2026-11-28T18:42:00+00:00"
+  },
+  "n_origins": 28,
+  "pooled_wis": {
+    "gamma_poisson": 0.3638496031746032,
+    "bayes": 0.3629063492063443
+  },
+  "natural": {
+    "primary_b4": {
+      "block_length": 4,
+      "mean": 0.0009432539682589185,
+      "lo": -0.01148635416666183,
+      "hi": 0.013956225198418026,
+      "p": 0.8908,
+      "contains_zero": true
+    },
+    "secondary_b8": {
+      "block_length": 8,
+      "mean": 0.0009432539682589185,
+      "lo": -0.013221527777772833,
+      "hi": 0.014557857142866944,
+      "p": 0.8971,
+      "contains_zero": true
+    },
+    "origins_bayes_lower": 15,
+    "origins_gp_lower": 13
+  },
+  "log": {
+    "primary_b4": {
+      "block_length": 4,
+      "mean": -0.002762963404293075,
+      "lo": -0.006438823867076411,
+      "hi": 0.0007437704297833328,
+      "p": 0.1367,
+      "contains_zero": true
+    }
+  },
+  "branch": "contains_zero",
+  "secondaries_disagreeing": []
+}

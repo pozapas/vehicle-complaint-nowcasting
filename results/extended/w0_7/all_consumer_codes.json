@@ -1,0 +1,20 @@
+{
+  "codes_added": [
+    "MIVQ",
+    "MVOQ",
+    "SVOQ",
+    "LETR",
+    "CON",
+    "CAG"
+  ],
+  "n_base": 1475987,
+  "n_variant": 1520910,
+  "max_abs_delta_F": 0.0034389214267160906,
+  "max_abs_delta_F_by_stream": {
+    "Y0": 0.00021472269157929436,
+    "Y3": 0.0034389214267160906,
+    "severe": 0.00027046110161310644
+  },
+  "max_abs_delta_cov90": 0.01666666666666672,
+  "B_bootstrap": 200
+}
